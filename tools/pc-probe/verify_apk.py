@@ -65,15 +65,24 @@ def attribute_value(raw: str):
         return bool(val) if typ == 0x12 else val
     if raw in ("true", "false"):
         return raw == "true"
+    if re.fullmatch(r"-?[0-9]+", raw):
+        return int(raw, 10)
+    if re.fullmatch(r"0x[0-9a-fA-F]+", raw):
+        return int(raw, 16)
     return raw
 
 
 def parse_manifest_tree(text: str) -> Node:
     stack = []
     root = None
+    namespaces = {"android": "http://schemas.android.com/apk/res/android"}
     for line in text.splitlines():
         indent = len(line) - len(line.lstrip())
         body = line.strip()
+        namespace = re.match(r"N: ([^=\s]+)=([^\s]+)", body)
+        if namespace:
+            namespaces[namespace.group(1)] = namespace.group(2)
+            continue
         element = re.match(r"E: ([^\s(]+)(?:\s|$)", body)
         if element:
             node = Node(element.group(1))
@@ -90,6 +99,15 @@ def parse_manifest_tree(text: str) -> Node:
             match = re.match(r"A: ([^\s=(]+)(?:\([^)]*\))?=(.*)$", body)
             require(match, "Unrecognized aapt2 attribute syntax")
             key, raw = match.groups()
+            # New aapt2 prints full namespace URIs, older versions print prefixes.
+            # Normalize only the actual Android namespace, not arbitrary suffixes.
+            uri = "http://schemas.android.com/apk/res/android"
+            if key.startswith(uri + ":"):
+                key = "android:" + key[len(uri) + 1:]
+            elif ":" in key:
+                prefix, local = key.split(":", 1)
+                if namespaces.get(prefix) == uri:
+                    key = "android:" + local
             require(key not in stack[-1][1].attrs, "Duplicate manifest attribute")
             stack[-1][1].attrs[key] = attribute_value(raw)
     require(root is not None and root.name == "manifest", "No decoded manifest root; binary input is not a text manifest dump")
@@ -101,13 +119,15 @@ def parse_badging(text: str) -> dict:
     values = dict(re.findall(r"([a-zA-Z]+)='([^']*)'", first))
     for key in ("name", "versionCode", "versionName"):
         require(key in values, "Missing aapt2 package/version badging")
-    for field_name in ("sdkVersion", "targetSdkVersion"):
-        match = re.search(r"^" + field_name + r":'([0-9]+)'$", text, re.M)
-        require(match, "Missing SDK badging")
-        values[field_name] = match.group(1)
+    for field_name, pattern in (("sdkVersion", "(?:minSdkVersion|sdkVersion)"), ("targetSdkVersion", "targetSdkVersion")):
+        matches = re.findall(r"^" + pattern + r":'([0-9]+)'$", text, re.M)
+        require(matches and len(set(matches)) == 1, "Missing or conflicting SDK badging")
+        values[field_name] = matches[0]
     match = re.search(r"^native-code:\s*(.+)$", text, re.M)
     values["abis"] = re.findall(r"'([^']+)'", match.group(1)) if match else []
     label = re.search(r"^application-label:'(.*)'$", text, re.M)
+    if not label:
+        label = re.search(r"^application: label='([^']*)'", text, re.M)
     values["label"] = label.group(1) if label else ""
     return values
 

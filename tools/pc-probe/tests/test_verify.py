@@ -64,6 +64,15 @@ class DumpParserTests(unittest.TestCase):
         self.assertIn("arm64-v8a",b["abis"])
         self.assertIn("PC TEST",b["label"])
 
+    def test_real_aapt2_36_badging_fixture(self):
+        b=v.parse_badging((HERE/'tests/fixtures/aapt2-36-control-badging.txt').read_text())
+        self.assertEqual(b['sdkVersion'],'29')
+        self.assertEqual(b['targetSdkVersion'],'36')
+        self.assertEqual(b['label'],'LATCHI GAMEHUB · PC TEST')
+
+    def test_conflicting_minimum_sdk_rejected(self):
+        with self.assertRaises(v.VerificationError):v.parse_badging(BADGING+"minSdkVersion:'30'\n")
+
     def test_badging_rejects_missing_sdk(self):
         with self.assertRaises(v.VerificationError): v.parse_badging("package: name='x' versionCode='1' versionName='1'")
 
@@ -77,6 +86,24 @@ class DumpParserTests(unittest.TestCase):
         app=next(n for n in root.children if n.name=="application")
         self.assertIs(app.get("android:allowBackup"),False)
         self.assertEqual(len(app.children),3)
+
+    def test_real_aapt2_36_namespace_URI_fixture(self):
+        tree=(HERE/'tests/fixtures/aapt2-36-control-tree.txt').read_text()
+        root=v.parse_manifest_tree(tree)
+        result=v.compare_scope(root,copy.deepcopy(EXPECTED))
+        self.assertEqual(result['extra_exported_components'],[v.DIAGNOSTIC])
+
+    def test_namespace_alias_normalized(self):
+        root=v.parse_manifest_tree(TREE.replace('N: android=','N: a=').replace('A: android:','A: a:'))
+        self.assertEqual(v.compare_scope(root,copy.deepcopy(EXPECTED))['permissions_added'],[])
+
+    def test_namespace_duplicate_cannot_override(self):
+        text='E: manifest (line=1)\n  A: android:name="a"\n  A: http://schemas.android.com/apk/res/android:name="b"'
+        with self.assertRaises(v.VerificationError):v.parse_manifest_tree(text)
+
+    def test_raw_integer_values(self):
+        self.assertEqual(v.attribute_value('147'),147)
+        self.assertEqual(v.attribute_value('0x93'),147)
 
     def test_binary_manifest_not_accepted_as_text(self):
         with self.assertRaises(v.VerificationError): v.parse_manifest_tree('\x03\x00\x08\x00package="dz.latchi.gamehub"')
