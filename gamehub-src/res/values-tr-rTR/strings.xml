@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Başlatma parametresi hatası</string>
+    <string name="Error_000002">Oyun parametresi hatası</string>
+    <string name="Error_000003">Başlatma tamamlanmadı</string>
+    <string name="Error_000004">Çözünürlük yapılandırma hatası</string>
+    <string name="haima_hmcp_cid_error">Cloud gaming uygulaması başarısız oldu</string>
+    <string name="haima_hmcp_countly_error">Cloud gaming sunucusu yapılandırma anormallikleri</string>
+    <string name="haima_hmcp_did_error">Cloud gaming başlatma başarısız oldu</string>
+    <string name="haima_hmcp_errorMsg_null">Parametre hatası</string>
+    <string name="haima_hmcp_input_content_empty">Giriş içeriği boş olamaz!</string>
+    <string name="haima_hmcp_message_send_fail">Mesaj gönderme başarısız oldu</string>
+    <string name="haima_hmcp_net_error">Ağ bağlantısı yok, lütfen daha sonra tekrar deneyin</string>
+    <string name="haima_hmcp_net_timeout">Ağ isteği zaman aşımına uğradı</string>
+    <string name="haima_hmcp_network_no_data">Sunucuda şu anda veri yok</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Sanırım ağınızda bir sorun var…</string>
+    <string name="haima_hmcp_network_weak">Mevcut ağ ortamı zayıf</string>
+    <string name="haima_hmcp_parameter_error">Parametre hatası</string>
+    <string name="haima_hmcp_parse_error">Sunucu verileri ayrıştırılamadı</string>
+    <string name="haima_hmcp_pin_code_error">Yetkilendirme kodu hatası</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Ağ anormallik, lütfen daha sonra tekrar deneyin</string>
+    <string name="haima_hmcp_saas_ws_error">Cloud gaming bağlantı parametresi hatası</string>
+    <string name="haima_hmcp_sdk_params_error">Parametre hatası</string>
+    <string name="haima_hmcp_send">Göndermek</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Lütfen veri raporlamayı etkinleştirin ve yeniden başlatmadan sonra yeniden deneyin</string>
+    <string name="hmcp_init_fail_by_no_data_report">Başlatma başarısız oldu, lütfen veri raporlamayı etkinleştirdikten sonra tekrar deneyin</string>
+</resources>

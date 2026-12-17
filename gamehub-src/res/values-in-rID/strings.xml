@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Kesalahan parameter inisialisasi</string>
+    <string name="Error_000002">Kesalahan parameter permainan</string>
+    <string name="Error_000003">Inisialisasi tidak selesai</string>
+    <string name="Error_000004">Kesalahan konfigurasi ketajaman</string>
+    <string name="haima_hmcp_cid_error">Aplikasi game cloud gagal</string>
+    <string name="haima_hmcp_countly_error">Pengecualian konfigurasi server game cloud</string>
+    <string name="haima_hmcp_did_error">Inisialisasi game cloud gagal</string>
+    <string name="haima_hmcp_errorMsg_null">Kesalahan parameter</string>
+    <string name="haima_hmcp_input_content_empty">Konten masukan tidak boleh kosong!</string>
+    <string name="haima_hmcp_message_send_fail">Pengiriman pesan gagal</string>
+    <string name="haima_hmcp_net_error">Tidak ada koneksi jaringan, silakan coba lagi nanti</string>
+    <string name="haima_hmcp_net_timeout">Batas waktu permintaan jaringan</string>
+    <string name="haima_hmcp_network_no_data">Server tidak memiliki data</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Sepertinya ada masalah dengan jaringan Anda…</string>
+    <string name="haima_hmcp_network_weak">Lingkungan jaringan saat ini tidak bagus</string>
+    <string name="haima_hmcp_parameter_error">Kesalahan parameter</string>
+    <string name="haima_hmcp_parse_error">Penguraian data server gagal</string>
+    <string name="haima_hmcp_pin_code_error">Kesalahan kode otorisasi</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Kelainan jaringan, coba lagi nanti</string>
+    <string name="haima_hmcp_saas_ws_error">Kesalahan parameter koneksi game cloud</string>
+    <string name="haima_hmcp_sdk_params_error">Kesalahan parameter</string>
+    <string name="haima_hmcp_send">Kirim</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Silakan aktifkan pelaporan data dan inisialisasi ulang lalu coba lagi</string>
+    <string name="hmcp_init_fail_by_no_data_report">Inisialisasi gagal, harap aktifkan pelaporan data dan coba lagi</string>
+</resources>

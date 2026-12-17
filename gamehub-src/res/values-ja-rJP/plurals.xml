@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="features_home_free_widget_available">
+        <item quantity="other">配布中 %1$s 本</item>
+    </plurals>
+    <plurals name="features_home_free_widget_days">
+        <item quantity="other">%1$d 日</item>
+    </plurals>
+    <plurals name="features_home_free_widget_hours">
+        <item quantity="other">%1$d 時間</item>
+    </plurals>
+</resources>

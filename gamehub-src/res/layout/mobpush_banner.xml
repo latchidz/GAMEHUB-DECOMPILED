@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/transparent" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/mobpush_banner" android:background="@drawable/mopush_banner_background_circle" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/mobpush_banner_bg_view" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/mobpush_banner_content" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/mobpush_banner_image_small" android:visibility="gone" android:layout_width="45.0dip" android:layout_height="45.0dip" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_marginStart="10.0dip" />
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff242e42" android:ellipsize="end" android:id="@id/mobpush_banner_text_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginBottom="10.0dip" android:maxLines="1" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" android:layout_toEndOf="@id/mobpush_banner_image_small" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff242e42" android:ellipsize="end" android:id="@id/mobpush_banner_text_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:maxLines="2" android:layout_below="@id/mobpush_banner_text_title" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" android:layout_toEndOf="@id/mobpush_banner_image_small" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <ImageView android:id="@id/mobpush_banner_image_only" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
+        <ImageView android:id="@id/mobpush_banner_image_close" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/mobpush_close_circle" android:scaleType="fitXY" android:layout_marginEnd="8.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

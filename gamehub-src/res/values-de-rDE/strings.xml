@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Initialisierungsparameter Fehler</string>
+    <string name="Error_000002">Spielparameter Fehler</string>
+    <string name="Error_000003">Initialisierung nicht abgeschlossen</string>
+    <string name="Error_000004">Bildqualität Konfigurationsfehler</string>
+    <string name="haima_hmcp_cid_error">Cloud-Spielanfrage fehlgeschlagen</string>
+    <string name="haima_hmcp_countly_error">Fehlerhafte Konfiguration des Cloud-Spiel-Servers</string>
+    <string name="haima_hmcp_did_error">Initialisierung des Cloud-Spiels fehlgeschlagen</string>
+    <string name="haima_hmcp_errorMsg_null">Parameter Fehler</string>
+    <string name="haima_hmcp_input_content_empty">Der Eingabeinhalt darf nicht leer sein!</string>
+    <string name="haima_hmcp_message_send_fail">Fehler beim Senden der Nachricht</string>
+    <string name="haima_hmcp_net_error">Keine Netzwerkverbindung. Bitte versuchen Sie es später erneut</string>
+    <string name="haima_hmcp_net_timeout">Netzwerk-Anforderungstimeout</string>
+    <string name="haima_hmcp_network_no_data">Keine Daten auf dem Server verfügbar</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Es besteht ein Problem mit Ihrer Netzwerkverbindung…</string>
+    <string name="haima_hmcp_network_weak">Die aktuelle Netzwerkumgebung ist schlecht</string>
+    <string name="haima_hmcp_parameter_error">Parameterfehler</string>
+    <string name="haima_hmcp_parse_error">Serverdaten konnten nicht analysiert werden</string>
+    <string name="haima_hmcp_pin_code_error">Fehler im Autorisierungscode</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Netzwerkfehler. Bitte versuchen Sie es später erneut</string>
+    <string name="haima_hmcp_saas_ws_error">Cloud-Gaming Verbindungsparameter Fehler</string>
+    <string name="haima_hmcp_sdk_params_error">Parameter Fehler</string>
+    <string name="haima_hmcp_send">Senden</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Bitte aktivieren Sie die Datenberichterstattung und versuchen Sie die Initialisierung erneut</string>
+    <string name="hmcp_init_fail_by_no_data_report">Initialisierung fehlgeschlagen. Bitte aktivieren Sie die Datenberichterstattung und versuchen Sie es erneut</string>
+</resources>

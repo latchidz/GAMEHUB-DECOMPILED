@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Incorrect initialization parameter</string>
+    <string name="Error_000002">Incorrect game parameter</string>
+    <string name="Error_000003">"Initialization wasn't completed"</string>
+    <string name="Error_000004">Incorrect resolution settings</string>
+    <string name="haima_hmcp_cid_error">"Couldn't request game"</string>
+    <string name="haima_hmcp_countly_error">Game server settings error</string>
+    <string name="haima_hmcp_did_error">"Couldn't initialize game"</string>
+    <string name="haima_hmcp_errorMsg_null">Incorrect parameter</string>
+    <string name="haima_hmcp_full_keyboard_back">Back</string>
+    <string name="haima_hmcp_full_keyboard_backspace">Backspace</string>
+    <string name="haima_hmcp_full_keyboard_caps">Caps</string>
+    <string name="haima_hmcp_full_keyboard_caps_lock">Caps</string>
+    <string name="haima_hmcp_full_keyboard_caps_unlock">Caps</string>
+    <string name="haima_hmcp_full_keyboard_delete">Delete</string>
+    <string name="haima_hmcp_full_keyboard_next">PgDn</string>
+    <string name="haima_hmcp_full_keyboard_num_char">Num/Char</string>
+    <string name="haima_hmcp_full_keyboard_prior">PgUp</string>
+    <string name="haima_hmcp_full_keyboard_return">Return</string>
+    <string name="haima_hmcp_full_keyboard_space">Space</string>
+    <string name="haima_hmcp_full_keyboard_tab">Tab</string>
+    <string name="haima_hmcp_full_keyboard_win_space">En</string>
+    <string name="haima_hmcp_input_content_empty">The input can not be empty!</string>
+    <string name="haima_hmcp_message_send_fail">Message send fail</string>
+    <string name="haima_hmcp_net_error">"Couldn't connect to the network. Wait a minute or two and try again."</string>
+    <string name="haima_hmcp_net_timeout">Network connection timed out</string>
+    <string name="haima_hmcp_network_no_data">"Couldn't get server data"</string>
+    <string name="haima_hmcp_network_unavailable_prompt">A network error occurred</string>
+    <string name="haima_hmcp_network_weak">The network environment is weak</string>
+    <string name="haima_hmcp_parameter_error">Parameter is not valid</string>
+    <string name="haima_hmcp_parse_error">"Couldn't parse server data"</string>
+    <string name="haima_hmcp_pin_code_error">Pin code error</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">A network error occurred. Wait a minute or two and try again.</string>
+    <string name="haima_hmcp_saas_ws_error">Game connection error occurred</string>
+    <string name="haima_hmcp_sdk_params_error">Incorrect parameter</string>
+    <string name="haima_hmcp_send">Send</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Allow reporting errors and try initializing again</string>
+    <string name="hmcp_init_fail_by_no_data_report">"Couldn't complete initialization. Allow reporting this error and try again."</string>
+</resources>

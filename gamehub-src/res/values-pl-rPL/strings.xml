@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Błąd parametru inicjalizacji</string>
+    <string name="Error_000002">Błąd parametru gry</string>
+    <string name="Error_000003">Inicjalizacja niekompletna</string>
+    <string name="Error_000004">Błąd konfiguracji rozdzielczości</string>
+    <string name="haima_hmcp_cid_error">Aplikacja cloud gaming nie powiodła się</string>
+    <string name="haima_hmcp_countly_error">Nieprawidłowa konfiguracja serwera cloud gaming</string>
+    <string name="haima_hmcp_did_error">Inicjacja cloud gaming nie powiodła się</string>
+    <string name="haima_hmcp_errorMsg_null">Błąd parametru</string>
+    <string name="haima_hmcp_input_content_empty">Treść nie może być pusta!</string>
+    <string name="haima_hmcp_message_send_fail">Wysyłanie wiadomości nie powiodło się</string>
+    <string name="haima_hmcp_net_error">Brak połączenia sieciowego, spróbuj ponownie później</string>
+    <string name="haima_hmcp_net_timeout">Przekroczono limit czasu żądania sieciowego</string>
+    <string name="haima_hmcp_network_no_data">Serwer obecnie nie ma danych</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Wydaje się, że jest problem z Twoją siecią...</string>
+    <string name="haima_hmcp_network_weak">Obecne środowisko sieciowe jest słabe</string>
+    <string name="haima_hmcp_parameter_error">Błąd parametru</string>
+    <string name="haima_hmcp_parse_error">Nie udało się przetworzyć danych serwera</string>
+    <string name="haima_hmcp_pin_code_error">Błąd kodu autoryzacji</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Anomalia sieci, spróbuj ponownie później</string>
+    <string name="haima_hmcp_saas_ws_error">Cloud gaming błąd parametru połączenia</string>
+    <string name="haima_hmcp_sdk_params_error">Błąd parametru</string>
+    <string name="haima_hmcp_send">Wysłać</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Proszę włączyć raportowanie danych i ponownie spróbować po ponownej inicjalizacji</string>
+    <string name="hmcp_init_fail_by_no_data_report">Inicjalizacja nie powiodła się, spróbuj ponownie po włączeniu raportowania danych</string>
+</resources>

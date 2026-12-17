@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">"Erreur de paramètres d'initialisation"</string>
+    <string name="Error_000002">Erreur de paramètres du jeu</string>
+    <string name="Error_000003">Initialisation non terminée</string>
+    <string name="Error_000004">"Erreur de configuration de la qualité d'image"</string>
+    <string name="haima_hmcp_cid_error">Échec de la demande de jeu en nuage</string>
+    <string name="haima_hmcp_countly_error">Configuration anormale du serveur de jeu en nuage</string>
+    <string name="haima_hmcp_did_error">"Échec de l'initialisation du jeu en nuage"</string>
+    <string name="haima_hmcp_errorMsg_null">Erreur de paramètres</string>
+    <string name="haima_hmcp_input_content_empty">"Le contenu d'entrée ne peut pas être vide!"</string>
+    <string name="haima_hmcp_message_send_fail">"Échec de l'envoi du message"</string>
+    <string name="haima_hmcp_net_error">Pas de connexion réseau. Veuillez réessayer plus tard</string>
+    <string name="haima_hmcp_net_timeout">Délai de demande réseau dépassé</string>
+    <string name="haima_hmcp_network_no_data">Pas de données disponibles sur le serveur</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Il semble y avoir un problème avec votre connexion réseau…</string>
+    <string name="haima_hmcp_network_weak">Mauvais environnement réseau actuel</string>
+    <string name="haima_hmcp_parameter_error">Erreur de paramètres</string>
+    <string name="haima_hmcp_parse_error">"Échec d'analyse des données du serveur"</string>
+    <string name="haima_hmcp_pin_code_error">"Erreur dans le Code d'autorisation"</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Erreur réseau. Veuillez réessayer plus tard</string>
+    <string name="haima_hmcp_saas_ws_error">Erreur de paramètres de connexion au jeu en nuage</string>
+    <string name="haima_hmcp_sdk_params_error">Erreur de paramètres</string>
+    <string name="haima_hmcp_send">Envoyer</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Veuillez activer le rapport de données et réinitialiser avant de réessayer</string>
+    <string name="hmcp_init_fail_by_no_data_report">"Échec de l'initialisation. Veuillez activer le rapport de données et réessayer"</string>
+</resources>

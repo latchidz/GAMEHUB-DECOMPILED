@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="features_home_free_widget_available">
+        <item quantity="other">%1$s disponíveis</item>
+        <item quantity="one">%1$s disponível</item>
+    </plurals>
+    <plurals name="features_home_free_widget_days">
+        <item quantity="other">%1$d dias</item>
+        <item quantity="one">%1$d dia</item>
+    </plurals>
+    <plurals name="features_home_free_widget_hours">
+        <item quantity="other">%1$d horas</item>
+        <item quantity="one">%1$d hora</item>
+    </plurals>
+</resources>

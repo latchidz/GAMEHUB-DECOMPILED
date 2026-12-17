@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="download_notif_progress_fill">#ffd2ff30</color>
+    <color name="download_notif_progress_track">#26ffffff</color>
+    <color name="download_notif_secondary">#99ffffff</color>
+    <color name="download_notif_title">#ffffffff</color>
+    <color name="mobpush_notification_title_font">#ffc3c1c1</color>
+    <color name="emui_color_gray_1">#ff262626</color>
+    <color name="emui_color_gray_10">#ffe6e6e6</color>
+    <color name="emui_color_gray_7">#ff808080</color>
+</resources>

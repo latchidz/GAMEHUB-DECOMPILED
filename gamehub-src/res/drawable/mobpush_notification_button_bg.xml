@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="1.0px" android:color="@color/mobpush_black" />
+    <corners android:topLeftRadius="@dimen/mobpush_radius" android:topRightRadius="@dimen/mobpush_radius" android:bottomLeftRadius="@dimen/mobpush_radius" android:bottomRightRadius="@dimen/mobpush_radius" /> /> </shape>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">May pagkakamali sa mga parametro ng initialization</string>
+    <string name="Error_000002">May pagkakamali sa mga parametro ng initialization</string>
+    <string name="Error_000003">May problema sa parameter ng laro</string>
+    <string name="Error_000004">hindi natapos ang initialization</string>
+    <string name="haima_hmcp_cid_error">Nabigo ang cloud game application</string>
+    <string name="haima_hmcp_countly_error">Maliban sa configuration ng cloud game server</string>
+    <string name="haima_hmcp_did_error">Nabigo ang pag-initialization ng cloud game</string>
+    <string name="haima_hmcp_errorMsg_null">May problema sa parameter</string>
+    <string name="haima_hmcp_input_content_empty">Ang input nilalaman ay hindi maaaring walang laman!</string>
+    <string name="haima_hmcp_message_send_fail">Nabigo ang pagsisimula, mangyaring buksan ang pagulat ng datos at subukan muli</string>
+    <string name="haima_hmcp_net_error">Walang network connection, mangyaring subukan muli mamaya</string>
+    <string name="haima_hmcp_net_timeout">Timeout para sa network request</string>
+    <string name="haima_hmcp_network_no_data">Walang datos ang server ngayon</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Mukhang may problem a sa inyong network…</string>
+    <string name="haima_hmcp_network_weak">Ang kasalukuyang kapaligiran ng network ay mahirap</string>
+    <string name="haima_hmcp_parameter_error">May problema sa parameter</string>
+    <string name="haima_hmcp_parse_error">Nabigo ang pagparse ng mga server data</string>
+    <string name="haima_hmcp_pin_code_error">May problema sa authorisation code</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Abnormality ng network, mangyaring subukan muli mamaya</string>
+    <string name="haima_hmcp_saas_ws_error">May problema sa parametro ng koneksyon sa cloud game</string>
+    <string name="haima_hmcp_sdk_params_error">May problema sa parameter</string>
+    <string name="haima_hmcp_send">ipadala</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">May problema sa sistema</string>
+    <string name="hmcp_init_fail_by_no_data_report">Ang laki ng file ay lumalabas sa limitasyon</string>
+</resources>

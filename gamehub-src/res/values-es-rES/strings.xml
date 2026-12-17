@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Error de parámetros de inicialización</string>
+    <string name="Error_000002">Error de parámetros de juego</string>
+    <string name="Error_000003">Inicialización no completada</string>
+    <string name="Error_000004">Error de configuración de calidad</string>
+    <string name="haima_hmcp_cid_error">Error al solicitar el juego en la nube</string>
+    <string name="haima_hmcp_countly_error">Error en la configuración del servidor de juegos en la nube</string>
+    <string name="haima_hmcp_did_error">Error en la inicialización del juego en la nube</string>
+    <string name="haima_hmcp_errorMsg_null">Error de parámetros</string>
+    <string name="haima_hmcp_input_content_empty">El contenido de entrada no puede estar vacío!</string>
+    <string name="haima_hmcp_message_send_fail">Error al enviar el mensaje</string>
+    <string name="haima_hmcp_net_error">Sin conexión de red. Por favor, espera e intenta de nuevo más tarde.</string>
+    <string name="haima_hmcp_net_timeout">Tiempo de espera de la solicitud de red agotado</string>
+    <string name="haima_hmcp_network_no_data">No hay datos disponibles en el servidor</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Parece que hay un problema con tu conexión de red…</string>
+    <string name="haima_hmcp_network_weak">El entorno actual de la red no es bueno.</string>
+    <string name="haima_hmcp_parameter_error">Error de parámetros</string>
+    <string name="haima_hmcp_parse_error">Error al analizar los datos del servidor</string>
+    <string name="haima_hmcp_pin_code_error">Error en el Código de autorización</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Error de red. Por favor, intenta de nuevo más tarde.</string>
+    <string name="haima_hmcp_saas_ws_error">Error de parámetros de conexión de juego en la nube</string>
+    <string name="haima_hmcp_sdk_params_error">Error de parámetros</string>
+    <string name="haima_hmcp_send">Enviar</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Por favor, activa el informe de datos y vuelve a iniciar para intentarlo de nuevo</string>
+    <string name="hmcp_init_fail_by_no_data_report">Fallo en la inicialización. Por favor, activa el informe de datos e inténtalo de nuevo</string>
+</resources>

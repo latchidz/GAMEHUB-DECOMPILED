@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Помилка параметра ініціалізації</string>
+    <string name="Error_000002">Помилка параметра гри</string>
+    <string name="Error_000003">Ініціалізація неповна</string>
+    <string name="Error_000004">Помилка конфігурації роздільної здатності</string>
+    <string name="haima_hmcp_cid_error">Не вдалося застосування cloud gaming</string>
+    <string name="haima_hmcp_countly_error">Аномалія конфігурації сервера cloud gaming</string>
+    <string name="haima_hmcp_did_error">Ініціалізація cloud gaming не вдалася</string>
+    <string name="haima_hmcp_errorMsg_null">Помилка параметра</string>
+    <string name="haima_hmcp_input_content_empty">Введене вміст не може бути порожнім!</string>
+    <string name="haima_hmcp_message_send_fail">Повідомлення не вдалося відправити</string>
+    <string name="haima_hmcp_net_error">Немає підключення до мережі, спробуйте ще раз пізніше</string>
+    <string name="haima_hmcp_net_timeout">Час вичерпаного запиту мережі</string>
+    <string name="haima_hmcp_network_no_data">На даний момент сервер не має даних</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Схоже, що є проблема з вашою мережею...</string>
+    <string name="haima_hmcp_network_weak">Поточне мережеве середовище погане</string>
+    <string name="haima_hmcp_parameter_error">Помилка параметра</string>
+    <string name="haima_hmcp_parse_error">Не вдалося розпарсити дані сервера</string>
+    <string name="haima_hmcp_pin_code_error">Помилка коду авторизації</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Мережева аномалія, спробуйте ще раз пізніше</string>
+    <string name="haima_hmcp_saas_ws_error">Cloud gaming помилка параметра підключення</string>
+    <string name="haima_hmcp_sdk_params_error">Помилка параметра</string>
+    <string name="haima_hmcp_send">Відправити</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Будь ласка, увімкніть звітність даних і повторно спробуйте після повторної ініціалізації</string>
+    <string name="hmcp_init_fail_by_no_data_report">Ініціалізація не вдалася, будь ласка, спробуйте ще раз після активації звітності даних</string>
+</resources>

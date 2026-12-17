@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">พารามิเตอร์ผิดพลาด</string>
+    <string name="Error_000002">พารามิเตอร์เริ่มต้นผิดพลาด</string>
+    <string name="Error_000003">พารามิเตอร์เกมผิดพลาด</string>
+    <string name="Error_000004">การเริ่มต้นใช้งานยังไม่เสร็จสิ้น</string>
+    <string name="haima_hmcp_cid_error">แอปพลิเคชันคลาวด์เกมล้มเหลว</string>
+    <string name="haima_hmcp_countly_error">การกำหนดค่าเซิร์ฟเวอร์เกมคลาวด์ผิดปกติ</string>
+    <string name="haima_hmcp_did_error">การเริ่มต้นเกมคลาวด์ล้มเหลว</string>
+    <string name="haima_hmcp_errorMsg_null">พารามิเตอร์ผิดพลาด</string>
+    <string name="haima_hmcp_input_content_empty">ป้อนเนื้อหาต้องไม่ว่างเปล่า!</string>
+    <string name="haima_hmcp_message_send_fail">การเริ่มใช้งานล้มเหลว โปรดลองใหม่อีกครั้งหลังจากเปิดข้อมูลรายงาน</string>
+    <string name="haima_hmcp_net_error">ไม่มีการเชื่อมต่อเครือข่ายโปรดรอสักครู่เพื่อลองอีกครั้ง</string>
+    <string name="haima_hmcp_net_timeout">หมดเวลาการร้องขอเครือข่าย</string>
+    <string name="haima_hmcp_network_no_data">เซิร์ฟเวอร์ไม่มีข้อมูลชั่วคราว</string>
+    <string name="haima_hmcp_network_unavailable_prompt">ดูเหมือนว่ามีบางอย่างผิดปกติกับเครือข่ายของคุณ ...</string>
+    <string name="haima_hmcp_network_weak">สภาพแวดล้อมเครือข่ายในปัจจุบันไม่ดี</string>
+    <string name="haima_hmcp_parameter_error">พารามิเตอร์ผิดพลาด</string>
+    <string name="haima_hmcp_parse_error">การแยกวิเคราะห์ข้อมูลของเซิร์ฟเวอร์ล้มเหลว</string>
+    <string name="haima_hmcp_pin_code_error">รหัสการอนุญาตไม่ถูกต้อง</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">ความผิดปกติของเครือข่ายโปรดลองอีกครั้งในภายหลัง</string>
+    <string name="haima_hmcp_saas_ws_error">พารามิเตอร์การเชื่อมต่อเกมคลาวด์ผิดพลาด</string>
+    <string name="haima_hmcp_sdk_params_error">พารามิเตอร์ผิดพลาด</string>
+    <string name="haima_hmcp_send">ส่ง</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">ข้อผิดพลาดของระบบ</string>
+    <string name="hmcp_init_fail_by_no_data_report">ขนาดไฟล์เกินขีด จำกัด</string>
+</resources>

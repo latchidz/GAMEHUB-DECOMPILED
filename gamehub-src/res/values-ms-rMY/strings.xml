@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Ralat parameter</string>
+    <string name="Error_000002">Ralat dalam parameter awal</string>
+    <string name="Error_000003">Ralat parameter permainan</string>
+    <string name="Error_000004">penginisialisasi tidak selesai</string>
+    <string name="haima_hmcp_cid_error">Aplikasi permainan awan gagal</string>
+    <string name="haima_hmcp_countly_error">Kecualian konfigurasi pelayan permainan awan</string>
+    <string name="haima_hmcp_did_error">Pengawalan permainan awan gagal</string>
+    <string name="haima_hmcp_errorMsg_null">Ralat parameter</string>
+    <string name="haima_hmcp_input_content_empty">Kandungan input tidak boleh kosong!</string>
+    <string name="haima_hmcp_message_send_fail">Pengawalan gagal, sila buka laporan data dan cuba lagi</string>
+    <string name="haima_hmcp_net_error">Tiada sambungan rangkaian, sila cuba lagi kemudian</string>
+    <string name="haima_hmcp_net_timeout">Masa tamat permintaan rangkaian</string>
+    <string name="haima_hmcp_network_no_data">Pelayan semasa tiada data</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Nampaknya ada masalah dengan rangkaian anda</string>
+    <string name="haima_hmcp_network_weak">Persekitaran rangkaian semasa lemah</string>
+    <string name="haima_hmcp_parameter_error">Ralat parameter</string>
+    <string name="haima_hmcp_parse_error">Penghuraian data pelayan gagal</string>
+    <string name="haima_hmcp_pin_code_error">Ralat kod kebenaran</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Abnormaliti rangkaian, sila cuba lagi kemudian</string>
+    <string name="haima_hmcp_saas_ws_error">Ralat parameter sambungan permainan awan</string>
+    <string name="haima_hmcp_sdk_params_error">Ralat parameter</string>
+    <string name="haima_hmcp_send">hantar</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Ralat sistem</string>
+    <string name="hmcp_init_fail_by_no_data_report">Saiz fail melebihi had</string>
+</resources>

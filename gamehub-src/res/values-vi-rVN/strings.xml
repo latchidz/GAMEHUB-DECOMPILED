@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">Lỗi tham số khởi tạo</string>
+    <string name="Error_000002">Lỗi tham số trò chơi</string>
+    <string name="Error_000003">Quá trình khởi tạo chưa hoàn tất</string>
+    <string name="Error_000004">Lỗi cấu hình độ sắc nét</string>
+    <string name="haima_hmcp_cid_error">Ứng dụng trò chơi trên đám mây bị lỗi</string>
+    <string name="haima_hmcp_countly_error">Ngoại lệ cấu hình máy chủ trò chơi trên đám mây</string>
+    <string name="haima_hmcp_did_error">Khởi tạo trò chơi trên đám mây không thành công</string>
+    <string name="haima_hmcp_errorMsg_null">Lỗi tham số</string>
+    <string name="haima_hmcp_input_content_empty">Nội dung đầu vào không được để trống!</string>
+    <string name="haima_hmcp_message_send_fail">Gửi tin nhắn không thành công</string>
+    <string name="haima_hmcp_net_error">Không có kết nối mạng, vui lòng thử lại sau</string>
+    <string name="haima_hmcp_net_timeout">Hết thời gian chờ yêu cầu mạng</string>
+    <string name="haima_hmcp_network_no_data">Máy chủ không có dữ liệu</string>
+    <string name="haima_hmcp_network_unavailable_prompt">Có vẻ như mạng của bạn có vấn đề…</string>
+    <string name="haima_hmcp_network_weak">Môi trường mạng hiện tại không tốt</string>
+    <string name="haima_hmcp_parameter_error">Lỗi tham số</string>
+    <string name="haima_hmcp_parse_error">Phân tích dữ liệu máy chủ không thành công</string>
+    <string name="haima_hmcp_pin_code_error">Lỗi mã ủy quyền</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">Mạng bất thường, vui lòng thử lại sau</string>
+    <string name="haima_hmcp_saas_ws_error">Lỗi tham số kết nối trò chơi trên đám mây</string>
+    <string name="haima_hmcp_sdk_params_error">Lỗi tham số</string>
+    <string name="haima_hmcp_send">Gửi</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">Vui lòng bật báo cáo dữ liệu và khởi tạo lại rồi thử lại</string>
+    <string name="hmcp_init_fail_by_no_data_report">Khởi tạo không thành công, vui lòng bật báo cáo dữ liệu và thử lại</string>
+</resources>

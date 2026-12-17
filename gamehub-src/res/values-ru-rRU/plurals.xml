@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="features_home_free_widget_available">
+        <item quantity="other">Доступно %1$s</item>
+        <item quantity="one">Доступно %1$s</item>
+        <item quantity="few">Доступно %1$s</item>
+        <item quantity="many">Доступно %1$s</item>
+    </plurals>
+    <plurals name="features_home_free_widget_days">
+        <item quantity="other">%1$d дня</item>
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дня</item>
+        <item quantity="many">%1$d дней</item>
+    </plurals>
+    <plurals name="features_home_free_widget_hours">
+        <item quantity="other">%1$d часа</item>
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+    </plurals>
+</resources>

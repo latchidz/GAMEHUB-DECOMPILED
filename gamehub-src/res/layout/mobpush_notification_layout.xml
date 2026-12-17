@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/notification_item" android:paddingLeft="@dimen/mobpush_notification_padding_rl" android:paddingTop="@dimen/mobpush_notification_padding_tb" android:paddingRight="@dimen/mobpush_notification_padding_rl" android:paddingBottom="@dimen/mobpush_notification_padding_tb" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/mobpush_small_icon" android:layout_width="@dimen/mobpush_notification_small_icon_size" android:layout_height="@dimen/mobpush_notification_small_icon_size" />
+        <TextView android:textSize="@dimen/mobpush_notification_appname_size" android:textColor="@color/mobpush_notification_title_font" android:gravity="center_vertical" android:id="@id/mobpush_app_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mobpush_notification_small_icon_margin" />
+        <TextView android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/mobpush_notification_title_margin" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mobpush_notification_title_margin">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/mobpush_content_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/mobpush_notification_title_size" android:textStyle="bold" android:textColor="@color/mobpush_notification_title_font" android:id="@id/mobpush_notification_title_tv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:id="@id/mobpush_place_hold" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/mobpush_notification_title_margin" />
+            <TextView android:textSize="@dimen/mobpush_notification_subtitle_size" android:textColor="@color/mobpush_notification_title_font" android:ellipsize="end" android:id="@id/mobpush_notification_subtitle_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+        <ImageView android:id="@id/mobpush_notification_close_iv" android:layout_width="@dimen/mobpush_notification_close_size" android:layout_height="@dimen/mobpush_notification_close_size" android:layout_marginRight="@dimen/mobpush_notification_close_margin" android:src="@drawable/mobpush_ic_notification_close" android:layout_weight="0.0" />
+    </LinearLayout>
+</LinearLayout>

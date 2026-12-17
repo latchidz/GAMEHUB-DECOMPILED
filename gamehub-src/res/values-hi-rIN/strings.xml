@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_features_auth_agreement_alert_agree">सहमत</string>
+    <string name="android_features_auth_agreement_alert_before">आपके अधिकारों की बेहतर सुरक्षा के लिए, कृपया</string>
+    <string name="android_features_auth_agreement_alert_disagree">असहमत</string>
+    <string name="android_features_auth_agreement_alert_end">पढ़ें और उनसे सहमत हों</string>
+    <string name="android_features_auth_agreement_alert_title">सेवा की शर्तें और गोपनीयता सुरक्षा</string>
+    <string name="android_features_auth_guest_mode_entry">अतिथि मोड का प्रयास करें</string>
+    <string name="android_features_auth_more_login">अधिक साइन-इन विकल्प</string>
+    <string name="android_features_auth_need_agree">कृपया पहले समझौतों को स्वीकार करें</string>
+    <string name="android_features_auth_one_key_login_btn">इस फ़ोन नंबर के साथ साइन इन करें</string>
+    <string name="android_features_auth_privacy_before">साइन इन करके, आप पुष्टि करते हैं कि आपने पढ़ा है और सहमत हैं</string>
+    <string name="android_features_auth_privacy_policy">गोपनीयता नीति</string>
+    <string name="android_features_auth_privacy_prefix" />
+    <string name="android_features_auth_privacy_suffix" />
+    <string name="android_features_auth_user_agreement">उपयोगकर्ता समझौता</string>
+    <string name="app_name">LATCHI GAMEHUB</string>
+    <string name="common_steam_client_guard_notification_channel">Steam में साइन इन</string>
+    <string name="common_steam_client_guard_notification_waiting">Steam में साइन इन हो रहा है</string>
+    <string name="download_time_format_hours">%1$d घंटे</string>
+    <string name="download_time_format_hours_minutes">%1$d घंटे %2$d मिनट</string>
+    <string name="download_time_format_minutes">%1$d मिनट</string>
+    <string name="features_home_free_widget_deadline_format">%1$s %2$s</string>
+    <string name="features_home_free_widget_deadline_label">शेष</string>
+    <string name="features_home_free_widget_empty">कोई गेम उपलब्ध नहीं है</string>
+    <string name="features_home_free_widget_ending_soon">जल्द समाप्त</string>
+    <string name="features_home_free_widget_failed">अभी अपडेट नहीं हो सका</string>
+    <string name="features_home_free_widget_loading">अपडेट हो रहा है…</string>
+    <string name="features_home_free_widget_title">GameHub मुफ़्त गेम</string>
+    <string name="native_ad_sponsored_content">प्रायोजित सामग्री</string>
+    <string name="pc_engine_launch_failure_search_query">शुरू नहीं हो सका</string>
+</resources>

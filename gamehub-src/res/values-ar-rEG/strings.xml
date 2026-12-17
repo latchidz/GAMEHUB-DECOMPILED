@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Error_000001">خطأ في معلمة التهيئة</string>
+    <string name="Error_000002">خطأ في معلمة اللعبة</string>
+    <string name="Error_000003">لم تكتمل التهيئة</string>
+    <string name="Error_000004">خطأ في تكوين الحدة</string>
+    <string name="haima_hmcp_cid_error">فشل تطبيق اللعبة السحابية</string>
+    <string name="haima_hmcp_countly_error">استثناء تكوين خادم اللعبة السحابية</string>
+    <string name="haima_hmcp_did_error">فشلت تهيئة اللعبة السحابية</string>
+    <string name="haima_hmcp_errorMsg_null">خطأ في المعلمة</string>
+    <string name="haima_hmcp_input_content_empty">لا يمكن أن يكون محتوى الإدخال فارغًا!</string>
+    <string name="haima_hmcp_message_send_fail">فشل إرسال الرسالة</string>
+    <string name="haima_hmcp_net_error">لا يوجد اتصال بالشبكة، يرجى إعادة المحاولة لاحقًا</string>
+    <string name="haima_hmcp_net_timeout">مهلة طلب الشبكة</string>
+    <string name="haima_hmcp_network_no_data">لا يحتوي الخادم على بيانات</string>
+    <string name="haima_hmcp_network_unavailable_prompt">يبدو أن هناك مشكلة في شبكتك…</string>
+    <string name="haima_hmcp_network_weak">بيئة الشبكة الحالية ليست جيدة</string>
+    <string name="haima_hmcp_parameter_error">خطأ في المعلمة</string>
+    <string name="haima_hmcp_parse_error">فشل تحليل بيانات الخادم</string>
+    <string name="haima_hmcp_pin_code_error">خطأ في رمز التفويض</string>
+    <string name="haima_hmcp_refresh_stoken_over_max">خلل في الشبكة، الرجاء إعادة المحاولة لاحقًا</string>
+    <string name="haima_hmcp_saas_ws_error">خطأ في معلمة اتصال اللعبة السحابية</string>
+    <string name="haima_hmcp_sdk_params_error">خطأ في المعلمة</string>
+    <string name="haima_hmcp_send">إرسال</string>
+    <string name="hmcp_fail_msg_with_disable_data_report">يُرجى تشغيل تقارير البيانات وإعادة التهيئة والمحاولة مرة أخرى</string>
+    <string name="hmcp_init_fail_by_no_data_report">فشلت التهيئة، يرجى تمكين إعداد تقارير البيانات والمحاولة مرة أخرى</string>
+</resources>

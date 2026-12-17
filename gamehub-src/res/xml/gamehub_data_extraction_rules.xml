@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="plugin_manager_cutover" />
+        <exclude domain="file" path="plugin_manager" />
+        <exclude domain="file" path="plugins.xml" />
+        <exclude domain="file" path="plugins.xml.bak" />
+        <exclude domain="file" path="plugins.xml.tmp" />
+        <exclude domain="file" path="plugins.xml.transaction_restore" />
+        <exclude domain="file" path="plugins" />
+        <exclude domain="file" path="plugins.transaction_restore" />
+        <exclude domain="file" path="plugin_packages" />
+        <exclude domain="file" path="pc_engine_plugin_manager_journal.json" />
+        <exclude domain="file" path="pc_engine_plugin_operation_results" />
+        <exclude domain="file" path="pc_engine_init_error.txt" />
+        <exclude domain="file" path="pc_engine_active_plugin_identity" />
+        <exclude domain="file" path="pc_engine_plugin_recovery" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="plugin_manager_cutover" />
+        <exclude domain="file" path="plugin_manager" />
+        <exclude domain="file" path="plugins.xml" />
+        <exclude domain="file" path="plugins.xml.bak" />
+        <exclude domain="file" path="plugins.xml.tmp" />
+        <exclude domain="file" path="plugins.xml.transaction_restore" />
+        <exclude domain="file" path="plugins" />
+        <exclude domain="file" path="plugins.transaction_restore" />
+        <exclude domain="file" path="plugin_packages" />
+        <exclude domain="file" path="pc_engine_plugin_manager_journal.json" />
+        <exclude domain="file" path="pc_engine_plugin_operation_results" />
+        <exclude domain="file" path="pc_engine_init_error.txt" />
+        <exclude domain="file" path="pc_engine_active_plugin_identity" />
+        <exclude domain="file" path="pc_engine_plugin_recovery" />
+    </device-transfer>
+</data-extraction-rules>

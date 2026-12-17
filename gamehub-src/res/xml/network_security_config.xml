@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config>
+        <domain includeSubdomains="true">steampowered.com</domain>
+        <domain includeSubdomains="true">steamcommunity.com</domain>
+        <domain includeSubdomains="true">steamstatic.com</domain>
+        <domain includeSubdomains="true">steamusercontent.com</domain>
+        <domain includeSubdomains="true">st.dl.eccdnx.com</domain>
+        <domain includeSubdomains="false">steamcdn-a.akamaihd.net</domain>
+        <domain includeSubdomains="false">steamuserimages-a.akamaihd.net</domain>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/host_steam_accelerator_ca" />
+        </trust-anchors>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>
