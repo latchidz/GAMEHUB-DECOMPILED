@@ -1,0 +1,6 @@
+dist/
+tools/
+*.log
+gamehub-src/build/
+gamehub-src-original/
+.DS_Store
