@@ -185,6 +185,13 @@ class DiagnosticSourceContractTests(unittest.TestCase):
                           'DexClassLoader(', 'System.loadLibrary(', 'setComponentEnabledSetting(']:
             self.assertNotIn(forbidden,source)
 
+    def test_build_tools_version_pinned(self):
+        script=(HERE/'build-probe.sh').read_text()
+        self.assertIn('BT="$SDK/build-tools/36.0.0"',script)
+        self.assertIn('ANDROID_JAR="$SDK/platforms/android-36/android.jar"',script)
+        self.assertNotIn('sort -V',script)
+        self.assertIn('DEBUG-MANIFEST-TREE.txt',script)
+
     def test_signing_password_file_read_only_once(self):
         script=(HERE/'build-probe.sh').read_text()
         self.assertEqual(script.count('file:signing/latchi-gamehub-release.password'),1)

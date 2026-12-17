@@ -11,11 +11,16 @@ fi
 cd "$ROOT"
 python3 tools/pc-probe/check_source_scope.py
 SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
-ANDROID_JAR="$(find "$SDK/platforms" -mindepth 2 -maxdepth 2 -name android.jar | sort -V | tail -1)"
-BT="$(find "$SDK/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)"
+# Match the official tool version used by the live binary-manifest controls.
+# Do not silently select a future/preview SDK with a different output grammar.
+ANDROID_JAR="$SDK/platforms/android-36/android.jar"
+BT="$SDK/build-tools/36.0.0"
 for tool in "$ANDROID_JAR" "$BT/d8" "$BT/zipalign" "$BT/apksigner" "$BT/aapt2"; do
   [[ -f "$tool" ]] || { echo 'Android platform/build tools unavailable; no signing attempted.' >&2; exit 1; }
 done
+printf '%s\n' 'Using Android platform36 / build-tools36.0.0'
+"$BT/aapt2" version
+"$BT/apksigner" version
 APKTOOL="${APKTOOL:-$ROOT/tools/apktool_2.12.1.jar}"
 [[ -f "$APKTOOL" ]] || { echo 'Pinned apktool is missing.' >&2; exit 1; }
 printf '%s  %s\n' '66cf4524a4a45a7f56567d08b2c9b6ec237bcdd78cee69fd4a59c8a0243aeafa' "$APKTOOL" | sha256sum --check --status
@@ -53,10 +58,18 @@ SIGNED="$OUT/LATCHI-GAMEHUB-7.0.3-pcprobe1.apk"
   --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true \
   --out "$SIGNED" "$UNSIGNED"
 "$BT/apksigner" verify --verbose --print-certs "$SIGNED" > "$OUT/SIGNATURE-PCPROBE.txt"
+# Public certificate fingerprints only, never the key/password or certificate DN.
+grep -E 'certificate SHA-256 digest: [0-9a-fA-F:]+$|^Number of signers:' "$OUT/SIGNATURE-PCPROBE.txt" || true
 "$BT/zipalign" -c -P 16 -v 4 "$SIGNED" > "$WORK/alignment.txt"
 "$BT/aapt2" dump badging "$SIGNED" > "$WORK/badging.txt"
 "$BT/aapt2" dump xmltree "$SIGNED" --file AndroidManifest.xml > "$WORK/manifest-tree.txt"
-python3 tools/pc-probe/verify_apk.py "$SIGNED" "$WORK/badging.txt" "$WORK/manifest-tree.txt" "$OUT/SIGNATURE-PCPROBE.txt"
+if ! python3 tools/pc-probe/verify_apk.py "$SIGNED" "$WORK/badging.txt" "$WORK/manifest-tree.txt" "$OUT/SIGNATURE-PCPROBE.txt"; then
+  # Safe internal diagnostic artifacts if a checker fails; no APK is uploaded
+  # by that failure-only step and no signing material is ever included.
+  cp "$WORK/badging.txt" "$OUT/DEBUG-BADGING.txt"
+  cp "$WORK/manifest-tree.txt" "$OUT/DEBUG-MANIFEST-TREE.txt"
+  exit 1
+fi
 cp tools/pc-probe/OWNER-TEST-AR.md "$OUT/OWNER-TEST-AR.md"
 cp tools/pc-probe/README.md "$OUT/DIAGNOSTIC-SCOPE.md"
 (cd "$OUT" && sha256sum *.apk *.json *.txt *.md > SHA256SUMS)

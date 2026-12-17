@@ -58,3 +58,15 @@ jobs:
             dist/DIAGNOSTIC-SCOPE.md
           if-no-files-found: error
           retention-days: 14
+
+      - name: Keep only public static checker inputs on failure (no APK or secrets)
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: PCPROBE-STATIC-CHECK-DEBUG
+          path: |
+            dist/DEBUG-BADGING.txt
+            dist/DEBUG-MANIFEST-TREE.txt
+            dist/SIGNATURE-PCPROBE.txt
+          if-no-files-found: warn
+          retention-days: 3
