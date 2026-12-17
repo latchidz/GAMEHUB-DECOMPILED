@@ -1,0 +1,19 @@
+.class public final Lq600;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+# interfaces
+.implements Ljava/lang/Iterable;
+
+
+# virtual methods
+.method public final iterator()Ljava/util/Iterator;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lby70;->g:Lu600;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method

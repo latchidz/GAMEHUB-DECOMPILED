@@ -1,0 +1,72 @@
+.class public final Landroidx/compose/foundation/layout/j;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+# interfaces
+.implements Landroidx/compose/foundation/layout/Arrangement$Horizontal;
+
+
+# virtual methods
+.method public final c(Landroidx/compose/ui/unit/Density;I[ILandroidx/compose/ui/unit/LayoutDirection;[I)V
+    .locals 0
+
+    .line 1
+    sget-object p0, Landroidx/compose/ui/unit/LayoutDirection;->Ltr:Landroidx/compose/ui/unit/LayoutDirection;
+
+    .line 2
+    .line 3
+    if-ne p4, p0, :cond_0
+
+    .line 4
+    .line 5
+    sget-object p0, Landroidx/compose/foundation/layout/Arrangement;->INSTANCE:Landroidx/compose/foundation/layout/Arrangement;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    const/4 p0, 0x0
+
+    .line 11
+    invoke-static {p3, p5, p0}, Landroidx/compose/foundation/layout/Arrangement;->b([I[IZ)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+
+    .line 15
+    :cond_0
+    sget-object p0, Landroidx/compose/foundation/layout/Arrangement;->INSTANCE:Landroidx/compose/foundation/layout/Arrangement;
+
+    .line 16
+    .line 17
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 p0, 0x1
+
+    .line 21
+    invoke-static {p2, p3, p5, p0}, Landroidx/compose/foundation/layout/Arrangement;->c(I[I[IZ)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "Arrangement#Start"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
