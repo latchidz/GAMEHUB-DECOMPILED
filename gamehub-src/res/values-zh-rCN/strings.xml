@@ -45,7 +45,7 @@
     <string name="android_features_auth_privacy_prefix">《</string>
     <string name="android_features_auth_privacy_suffix">》</string>
     <string name="android_features_auth_user_agreement">《用户协议》</string>
-    <string name="app_name">LATCHI GAMEHUB</string>
+    <string name="app_name">LATCHI GAMEHUB · PC TEST</string>
     <string name="common_google_play_services_enable_button">启用</string>
     <string name="common_google_play_services_enable_text">您必须先启用 Google Play 服务，然后才能运行%1$s。</string>
     <string name="common_google_play_services_enable_title">启用 Google Play 服务</string>

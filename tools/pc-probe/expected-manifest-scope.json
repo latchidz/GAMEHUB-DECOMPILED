@@ -1,0 +1,185 @@
+{
+  "baseline_commit": "c5513e62961a32800b0948d1225b7fef7f2a664b",
+  "application_properties": {
+    "android:allowBackup": true,
+    "android:usesCleartextTraffic": true,
+    "android:extractNativeLibs": true,
+    "android:supportsRtl": false
+  },
+  "providers": [
+    {
+      "name": "androidx.core.content.FileProvider",
+      "authorities": "dz.latchi.gamehub.fileprovider"
+    },
+    {
+      "name": "androidx.startup.InitializationProvider",
+      "authorities": "dz.latchi.gamehub.androidx-startup"
+    },
+    {
+      "name": "com.huawei.hms.support.api.push.PushProvider",
+      "authorities": "dz.latchi.gamehub.huawei.push.provider"
+    },
+    {
+      "name": "com.sina.weibo.sdk.content.FileProviderV2",
+      "authorities": "dz.latchi.gamehub.fileprovider"
+    },
+    {
+      "name": "com.sina.weibo.sdk.content.WeiboSDKFileProvider",
+      "authorities": "dz.latchi.gamehub.wbsdk.fileprovider"
+    },
+    {
+      "name": "com.xiaoji.egggame.LegacyFileKitFileProvider",
+      "authorities": "dz.latchi.gamehub.filekit.fileprovider"
+    },
+    {
+      "name": "com.xiaoji.egggame.common.bi.FirebaseAnalyticsRelayProvider",
+      "authorities": "dz.latchi.gamehub.firebase.analytics.relay"
+    },
+    {
+      "name": "io.github.vinceglb.filekit.dialogs.fileprovider.FileKitFileProvider",
+      "authorities": "dz.latchi.gamehub.FileKitFileProvider"
+    },
+    {
+      "name": "org.jetbrains.compose.resources.AndroidContextProvider",
+      "authorities": "dz.latchi.gamehub.resources.AndroidContextProvider"
+    }
+  ],
+  "used_permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.BLUETOOTH",
+    "android.permission.BLUETOOTH_ADMIN",
+    "android.permission.BLUETOOTH_ADVERTISE",
+    "android.permission.BLUETOOTH_CONNECT",
+    "android.permission.BLUETOOTH_SCAN",
+    "android.permission.CAMERA",
+    "android.permission.CHANGE_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+    "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+    "android.permission.INTERNET",
+    "android.permission.KILL_BACKGROUND_PROCESSES",
+    "android.permission.MANAGE_EXTERNAL_STORAGE",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.NEARBY_DEVICES",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_BASIC_PHONE_STATE",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_MEDIA_AUDIO",
+    "android.permission.READ_MEDIA_IMAGES",
+    "android.permission.READ_MEDIA_VIDEO",
+    "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.REORDER_TASKS",
+    "android.permission.REQUEST_INSTALL_PACKAGES",
+    "android.permission.RUN_USER_INITIATED_JOBS",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.WRITE_MEDIA_STORAGE",
+    "android.permission.WRITE_SETTINGS",
+    "com.android.launcher.permission.INSTALL_SHORTCUT",
+    "com.android.launcher.permission.READ_SETTINGS",
+    "com.android.launcher.permission.UNINSTALL_SHORTCUT",
+    "com.android.launcher.permission.WRITE_SETTINGS",
+    "com.android.permission.GET_INSTALLED_APPS",
+    "com.bbk.launcher2.permission.READ_SETTINGS",
+    "com.bbk.launcher2.permission.WRITE_SETTINGS",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES",
+    "com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO",
+    "com.meizu.c2dm.permission.RECEIVE",
+    "com.meizu.flyme.permission.PUSH",
+    "com.meizu.flyme.push.permission.RECEIVE",
+    "com.oplus.ocs.permission.third",
+    "dz.latchi.gamehub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "dz.latchi.gamehub.permission.C2D_MESSAGE",
+    "dz.latchi.gamehub.permission.MIPUSH_RECEIVE",
+    "dz.latchi.gamehub.permission.PROCESS_PUSH_MSG",
+    "dz.latchi.gamehub.permission.PUSH_PROVIDER",
+    "dz.latchi.gamehub.permission.STEAM_RETURN",
+    "dz.latchi.gamehub.push.permission.MESSAGE"
+  ],
+  "declared_permissions": [
+    "dz.latchi.gamehub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "dz.latchi.gamehub.permission.C2D_MESSAGE",
+    "dz.latchi.gamehub.permission.MIPUSH_RECEIVE",
+    "dz.latchi.gamehub.permission.PROCESS_PUSH_MSG",
+    "dz.latchi.gamehub.permission.PUSH_PROVIDER",
+    "dz.latchi.gamehub.permission.PUSH_WRITE_PROVIDER",
+    "dz.latchi.gamehub.permission.STEAM_RETURN",
+    "dz.latchi.gamehub.push.permission.MESSAGE"
+  ],
+  "task_affinities": [
+    [
+      "com.xiaoji.egggame.DeepLinkActivity",
+      ""
+    ],
+    [
+      "com.xiaoji.egggame.features.auth.data.tencentopenapi.QqQrcodeEntryActivity",
+      "dz.latchi.gamehub"
+    ],
+    [
+      "com.xiaoji.egggame.features.auth.data.tencentopenapi.TencentEntryActivity",
+      "dz.latchi.gamehub"
+    ],
+    [
+      "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginHostActivity",
+      "dz.latchi.gamehub.pcengine"
+    ],
+    [
+      "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginHostActivityB",
+      "dz.latchi.gamehub.pcengine_b"
+    ],
+    [
+      "com.xiaoji.egggame.wxapi.WXEntryActivity",
+      "dz.latchi.gamehub"
+    ]
+  ],
+  "activity_count": 58,
+  "exported_components": [
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "androidx.work.impl.background.systemjob.SystemJobService",
+    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+    "cn.fly.id.FlyIDActivity",
+    "cn.fly.id.FlyIDService",
+    "com.alipay.sdk.app.AlipayResultActivity",
+    "com.alipay.sdk.app.PayResultActivity",
+    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+    "com.google.firebase.auth.internal.GenericIdpActivity",
+    "com.google.firebase.auth.internal.RecaptchaActivity",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+    "com.huawei.hms.support.api.push.PushMsgReceiver",
+    "com.huawei.hms.support.api.push.PushProvider",
+    "com.huawei.hms.support.api.push.PushReceiver",
+    "com.huawei.hms.support.api.push.service.HmsMsgService",
+    "com.mob.id.MobIDActivity",
+    "com.mob.id.MobIDService",
+    "com.mob.pushsdk.plugins.fcm.FCMFireMessagingReceiver",
+    "com.mob.pushsdk.plugins.fcm.FCMFirebaseInstanceIdService",
+    "com.mob.pushsdk.plugins.huawei.PushHaiWeiRevicer",
+    "com.mob.pushsdk.plugins.meizu.PushMeiZuRevicer",
+    "com.mob.pushsdk.plugins.oppo.CompatibleOppoService",
+    "com.mob.pushsdk.plugins.oppo.OppoService",
+    "com.mob.pushsdk.plugins.vivo.PushVivoReceiver",
+    "com.mob.pushsdk.plugins.xiaomi.PushXiaoMiRevicer",
+    "com.sina.weibo.sdk.share.ShareTransActivity",
+    "com.tencent.tauth.AuthActivity",
+    "com.vivo.push.sdk.service.CommandClientService",
+    "com.xiaoji.egggame.DeepLinkActivity",
+    "com.xiaoji.egggame.MainActivity",
+    "com.xiaoji.egggame.home.widget.FreeOffersWidgetRefreshService",
+    "com.xiaoji.egggame.wxapi.WXEntryActivity",
+    "com.xiaoji.egggame.wxapi.WXPayEntryActivity",
+    "com.xiaomi.mipush.sdk.NotificationClickedActivity",
+    "com.xiaomi.mipush.sdk.PushMessageHandler",
+    "org.jetbrains.androidx.compose.ui.tooling.PreviewActivity"
+  ]
+}

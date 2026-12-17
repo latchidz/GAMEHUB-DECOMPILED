@@ -18,7 +18,7 @@
     <string name="android_features_auth_privacy_prefix">「</string>
     <string name="android_features_auth_privacy_suffix">」</string>
     <string name="android_features_auth_user_agreement">利用規約</string>
-    <string name="app_name">LATCHI GAMEHUB</string>
+    <string name="app_name">LATCHI GAMEHUB · PC TEST</string>
     <string name="common_steam_client_guard_notification_channel">Steam へのログイン</string>
     <string name="common_steam_client_guard_notification_waiting">Steam にサインインしています</string>
     <string name="download_time_format_hours">%1$d時間</string>

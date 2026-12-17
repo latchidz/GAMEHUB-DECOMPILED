@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="latchi_pc_engine_diagnostic" android:enabled="true" android:icon="@drawable/latchi_pc_probe_icon" android:shortcutShortLabel="@string/latchi_pc_probe_short" android:shortcutLongLabel="@string/latchi_pc_probe_long">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="dz.latchi.gamehub" android:targetClass="dz.latchi.pcprobe.PcDiagnosticsActivity"/>
+    </shortcut>
+</shortcuts>

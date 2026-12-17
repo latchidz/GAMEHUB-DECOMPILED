@@ -14,7 +14,7 @@
     <string name="android_features_auth_privacy_prefix" />
     <string name="android_features_auth_privacy_suffix" />
     <string name="android_features_auth_user_agreement">उपयोगकर्ता समझौता</string>
-    <string name="app_name">LATCHI GAMEHUB</string>
+    <string name="app_name">LATCHI GAMEHUB · PC TEST</string>
     <string name="common_steam_client_guard_notification_channel">Steam में साइन इन</string>
     <string name="common_steam_client_guard_notification_waiting">Steam में साइन इन हो रहा है</string>
     <string name="download_time_format_hours">%1$d घंटे</string>

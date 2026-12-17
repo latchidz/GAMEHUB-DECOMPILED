@@ -10,8 +10,8 @@ packageInfo:
   forcedPackageId: 127
   renameManifestPackage: dz.latchi.gamehub
 versionInfo:
-  versionCode: 146
-  versionName: 7.0.2-LATCHI
+  versionCode: 147
+  versionName: 7.0.3-PCPROBE1
 doNotCompress:
 - arsc
 - gif

@@ -164,6 +164,7 @@
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/latchi_pc_probe_shortcuts" />
         </activity>
         <activity android:excludeFromRecents="true" android:exported="true" android:name="com.xiaoji.egggame.DeepLinkActivity" android:noHistory="true" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar">
             <intent-filter>
@@ -633,5 +634,7 @@
             <meta-data android:name="distractionOptimized" android:value="true"/>
         </activity>
         <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.huawei.hms.activity.EnableServiceActivity"/>
+            <!-- Explicit, consent-gated diagnostic; no remote gameplay claim or URI input. -->
+        <activity android:name="dz.latchi.pcprobe.PcDiagnosticsActivity" android:exported="true" android:label="@string/latchi_pc_probe_short" android:theme="@android:style/Theme.Material.NoActionBar" />
     </application>
 </manifest>

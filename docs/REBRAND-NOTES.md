@@ -13,7 +13,7 @@ Decoded with apktool 2.12.1 (`scripts/decompile-from-apk.sh` reproduces the pris
      `dz.latchi.gamehub` while `resources.arsc` keeps package `com.xiaoji.egggame`.
      Resource IDs, `R` classes in the dex and all resource lookups are therefore untouched —
      **zero smali edits were required for the rename**.
-   - Result: installs side-by-side with the original GameHub (no conflict).
+   - Static package configuration is independent. An actual install beside the original, including providers and vendor plugins, is a separate device acceptance test.
 
 2. **Version** — `apktool.yml` `versionInfo`: `145 → 146`, `7.0.1 → 7.0.2-LATCHI`.
 
@@ -63,7 +63,7 @@ Decoded with apktool 2.12.1 (`scripts/decompile-from-apk.sh` reproduces the pris
   - 0 authority/permission strings of this app in smali
   - 0 `content://com.xiaoji.egggame…` URIs (all content URIs in code target third-party
     providers: Huawei/HMS, Vivo, Meizu, Nubia, telephony, media)
-  - 0 signature checks (`GET_SIGNATURES` absent) → app runs fine with the new certificate
+  - A missing literal `GET_SIGNATURES` is not proof of signature independence. The host also validates plugin signers/schema/native-library sets; runtime compatibility must be tested, without bypassing those checks.
 - `resources.arsc` package name stays `com.xiaoji.egggame` (see §1).
 - `assets/composeResources/com.xiaoji.egggame.common.vjoy/**` paths (asset paths, not the app id).
 
@@ -72,5 +72,9 @@ Decoded with apktool 2.12.1 (`scripts/decompile-from-apk.sh` reproduces the pris
 - Vendor push channels (Xiaomi MIPUSH, Huawei HMS, Mob/OPPO/VIVO, Firebase) and
   WeChat / QQ / Tencent login cannot register for the new app id — those registrations are
   tied to the original package + signature on each vendor console. Core functionality
-  (game library, PC engine, Steam client, streaming, virtual controls) is unaffected.
+  (game library, PC engine, Steam client, streaming, virtual controls) has **not** been validated with the independent package/signature. Do not claim it is unaffected.
 - First launch is a fresh install; no data is migrated from the original GameHub.
+
+## PC diagnostic branch (supersedes untested functionality claims)
+
+See [PC-DIRECT-PLAY-STATUS.md](PC-DIRECT-PLAY-STATUS.md). Version 7.0.3-PCPROBE1 is a diagnostic only, not the requested remote game filesystem or a tested game-playing release. No original smali, native engine, plugin trust, login or licensing code is patched.

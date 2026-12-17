@@ -1,6 +1,8 @@
 dist/
-tools/
+tools/*
+!tools/pc-probe/
 *.log
 gamehub-src/build/
 gamehub-src-original/
 .DS_Store
+.pc-probe-work/
