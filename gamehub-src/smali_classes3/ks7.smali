@@ -1,0 +1,63 @@
+.class public final Lks7;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+
+# instance fields
+.field public final a:Landroidx/compose/runtime/MutableState;
+
+.field public final b:Landroidx/compose/runtime/MutableState;
+
+.field public c:Z
+
+
+# direct methods
+.method public constructor <init>(Z)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    const/4 v1, 0x2
+
+    .line 10
+    invoke-static {p1, v0, v1, v0}, Landroidx/compose/runtime/SnapshotStateKt;->mutableStateOf$default(Ljava/lang/Object;Landroidx/compose/runtime/SnapshotMutationPolicy;ILjava/lang/Object;)Landroidx/compose/runtime/MutableState;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    iput-object p1, p0, Lks7;->a:Landroidx/compose/runtime/MutableState;
+
+    .line 15
+    .line 16
+    invoke-static {v0, v0, v1, v0}, Landroidx/compose/runtime/SnapshotStateKt;->mutableStateOf$default(Ljava/lang/Object;Landroidx/compose/runtime/SnapshotMutationPolicy;ILjava/lang/Object;)Landroidx/compose/runtime/MutableState;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    iput-object p1, p0, Lks7;->b:Landroidx/compose/runtime/MutableState;
+
+    .line 21
+    .line 22
+    return-void
+.end method

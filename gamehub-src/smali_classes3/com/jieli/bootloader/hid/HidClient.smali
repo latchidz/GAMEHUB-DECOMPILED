@@ -1,0 +1,213 @@
+.class public abstract Lcom/jieli/bootloader/hid/HidClient;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+
+# instance fields
+.field private nativeAddress:J
+
+.field private final tag:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    const-string v0, "JieLiUsbOta"
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    invoke-virtual {v0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    iput-object v0, p0, Lcom/jieli/bootloader/hid/HidClient;->tag:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method private native nativeDestroy(J)V
+.end method
+
+.method private native nativeInit()J
+.end method
+
+.method private native nativeStartUpgrade(J[B)Z
+.end method
+
+
+# virtual methods
+.method public finalize()V
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Throwable;
+        }
+    .end annotation
+
+    .line 1
+    :try_start_0
+    iget-wide v0, p0, Lcom/jieli/bootloader/hid/HidClient;->nativeAddress:J
+
+    .line 2
+    .line 3
+    const-wide/16 v2, 0x0
+
+    .line 4
+    .line 5
+    cmp-long v2, v0, v2
+
+    .line 6
+    .line 7
+    if-eqz v2, :cond_0
+
+    .line 8
+    .line 9
+    invoke-direct {p0, v0, v1}, Lcom/jieli/bootloader/hid/HidClient;->nativeDestroy(J)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 10
+    .line 11
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :catchall_0
+    move-exception v0
+
+    .line 14
+    goto :goto_1
+
+    .line 15
+    :cond_0
+    :goto_0
+    invoke-super {p0}, Ljava/lang/Object;->finalize()V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :goto_1
+    invoke-super {p0}, Ljava/lang/Object;->finalize()V
+
+    .line 20
+    .line 21
+    .line 22
+    throw v0
+.end method
+
+.method public abstract onProgress(F)V
+.end method
+
+.method public abstract readFromHid()[B
+.end method
+
+.method public tryToUpgrade([B)Z
+    .locals 5
+
+    .line 1
+    invoke-direct {p0}, Lcom/jieli/bootloader/hid/HidClient;->nativeInit()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    iput-wide v0, p0, Lcom/jieli/bootloader/hid/HidClient;->nativeAddress:J
+
+    .line 6
+    .line 7
+    const-wide/16 v2, 0x0
+
+    .line 8
+    .line 9
+    cmp-long v4, v0, v2
+
+    .line 10
+    .line 11
+    if-nez v4, :cond_0
+
+    .line 12
+    .line 13
+    iget-object p0, p0, Lcom/jieli/bootloader/hid/HidClient;->tag:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    const-string p1, "Native error"
+
+    .line 16
+    .line 17
+    invoke-static {p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 p0, 0x0
+
+    .line 21
+    return p0
+
+    .line 22
+    :cond_0
+    invoke-direct {p0, v0, v1, p1}, Lcom/jieli/bootloader/hid/HidClient;->nativeStartUpgrade(J[B)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    iget-wide v0, p0, Lcom/jieli/bootloader/hid/HidClient;->nativeAddress:J
+
+    .line 27
+    .line 28
+    invoke-direct {p0, v0, v1}, Lcom/jieli/bootloader/hid/HidClient;->nativeDestroy(J)V
+
+    .line 29
+    .line 30
+    .line 31
+    iput-wide v2, p0, Lcom/jieli/bootloader/hid/HidClient;->nativeAddress:J
+
+    .line 32
+    .line 33
+    return p1
+.end method
+
+.method public abstract writeToHid([B)V
+.end method
