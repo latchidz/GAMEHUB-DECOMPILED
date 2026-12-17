@@ -158,6 +158,14 @@ class DiagnosticSourceContractTests(unittest.TestCase):
                           'DexClassLoader(', 'System.loadLibrary(', 'setComponentEnabledSetting(']:
             self.assertNotIn(forbidden,source)
 
+    def test_signing_password_file_read_only_once(self):
+        script=(HERE/'build-probe.sh').read_text()
+        self.assertEqual(script.count('file:signing/latchi-gamehub-release.password'),1)
+        self.assertNotIn('--key-pass file:',script)
+        self.assertIn('--ks-pass file:signing/latchi-gamehub-release.password',script)
+        self.assertNotIn('keytool -genkey',script)
+        self.assertNotIn('--ks-pass pass:',script)
+
     def test_local_export_is_explicit_and_staged(self):
         source=(HERE/'android-src/dz/latchi/pcprobe/PcDiagnosticsActivity.java').read_text()
         for required in ['Intent.ACTION_CREATE_DOCUMENT','setPositiveButton(', 'staged.add(snapshot(a))',

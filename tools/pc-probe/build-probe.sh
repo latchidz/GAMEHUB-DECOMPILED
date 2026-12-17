@@ -45,8 +45,11 @@ SIGNED="$OUT/LATCHI-GAMEHUB-7.0.3-pcprobe1.apk"
 "$BT/zipalign" -P 16 -f 4 "$WORK/base-unsigned.apk" "$UNSIGNED"
 # Use the existing independent GameHub signer. Never the official/vendor signer,
 # the older Winlator-based HUB signer, or a newly generated replacement key.
+# Read the single-line password file ONCE. apksigner reuses the store password
+# for the key by default; specifying that same file twice consumes a second
+# (nonexistent) line. Never change/regenerate the existing signer to fix this.
 "$BT/apksigner" sign --ks signing/latchi-gamehub-release.jks --ks-key-alias latchi-gamehub \
-  --ks-pass file:signing/latchi-gamehub-release.password --key-pass file:signing/latchi-gamehub-release.password \
+  --ks-pass file:signing/latchi-gamehub-release.password \
   --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true \
   --out "$SIGNED" "$UNSIGNED"
 "$BT/apksigner" verify --verbose --print-certs "$SIGNED" > "$OUT/SIGNATURE-PCPROBE.txt"
