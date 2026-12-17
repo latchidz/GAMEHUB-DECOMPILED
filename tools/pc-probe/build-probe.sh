@@ -57,7 +57,16 @@ SIGNED="$OUT/LATCHI-GAMEHUB-7.0.3-pcprobe1.apk"
   --ks-pass file:signing/latchi-gamehub-release.password \
   --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true \
   --out "$SIGNED" "$UNSIGNED"
-"$BT/apksigner" verify --verbose --print-certs "$SIGNED" > "$OUT/SIGNATURE-PCPROBE.txt"
+# The manifest remains minSDK29. Explicit ranges below select cryptographic
+# schemes only; they do NOT claim this APK installs on older Android versions.
+{
+  printf '%s\n' '=== LATCHI default Android29+ verification ==='
+  "$BT/apksigner" verify --verbose --print-certs "$SIGNED"
+  printf '%s\n' '=== LATCHI v2 crypto range24-27; APK min SDK remains29 ==='
+  "$BT/apksigner" verify --min-sdk-version 24 --max-sdk-version 27 --verbose --print-certs "$SIGNED"
+  printf '%s\n' '=== LATCHI v1 crypto range21-23; APK min SDK remains29 ==='
+  "$BT/apksigner" verify --min-sdk-version 21 --max-sdk-version 23 --verbose --print-certs "$SIGNED"
+} > "$OUT/SIGNATURE-PCPROBE.txt"
 # Public certificate fingerprints only, never the key/password or certificate DN.
 grep -E 'certificate SHA-256 digest: [0-9a-fA-F:]+$|^Number of signers:' "$OUT/SIGNATURE-PCPROBE.txt" || true
 "$BT/zipalign" -c -P 16 -v 4 "$SIGNED" > "$WORK/alignment.txt"

@@ -30,9 +30,9 @@ If the normal vendor acquisition works in the independent app, this diagnostic l
 
 ## Build and checks
 
-From the complete private `GAMEHUB-DECOMPILED` checkout, use `tools/pc-probe/build-probe.sh`. Requires an existing Android SDK and JDK, plus apktool 2.12.1 verified against its pinned SHA-256. The private signing key stays in its existing location and is read only by the signing tool using a password **file**, never a printed command-line password.
+From the complete private `GAMEHUB-DECOMPILED` checkout, use `tools/pc-probe/build-probe.sh`. Requires JDK plus Android platform36/build-tools36.0.0, and apktool 2.12.1 verified against its pinned SHA-256. The private signing key stays in its existing location and is read only by the signing tool using a password **file**, never a printed command-line password.
 
-`test.sh` runs host-side export-policy tests and verifier negative tests. The APK build verifies the actual binary manifest with **aapt2**, ZIP/DEX integrity, version/package, v2/v3 signatures and the existing certificate, provider/permission/task namespaces and the exact exported-component delta. It does not grep an undecoded binary manifest as XML.
+`test.sh` runs host-side export-policy tests and verifier negative tests. The APK build verifies the actual binary manifest with **aapt2**, ZIP/DEX integrity, version/package, v1/v2/v3 signatures **separately** and the existing certificate in each scheme, provider/permission/task namespaces and the exact exported-component delta. The explicit cryptographic verification ranges select the v1/v2 schemes; they do not change the APK minimum of Android API29 or promise installation on older versions. It does not grep an undecoded binary manifest as XML.
 
 The dedicated private workflow is manual only. It uploads the signed diagnostic, static verification, hash list and test instructions as an Actions artifact; it does **not** create a release, change the Mirror package, or claim gameplay success.
 

@@ -48,12 +48,13 @@ EXPECTED = {
     "task_affinities": [], "activity_count": 1,
     "exported_components": ["com.xiaoji.egggame.MainActivity"],
 }
-SIGNATURE = "\n".join([
-    "Verifies", "Verified using v1 scheme (JAR signing): true",
-    "Verified using v2 scheme (APK Signature Scheme v2): true",
-    "Verified using v3 scheme (APK Signature Scheme v3): true",
-    "Signer #1 certificate SHA-256 digest: " + v.CERT_SHA256,
-])
+def signature_block(header, selected):
+    return "\n".join([header, "Verifies"] +
+        ["Verified using v%d scheme (APK Signature Scheme v%d): %s" % (n,n,"true" if n==selected else "false") for n in (1,2,3)] +
+        ["Number of signers: 1", "Signer #1 certificate SHA-256 digest: " + v.CERT_SHA256]) + "\n"
+
+SIGNATURE = signature_block(v.SIGN_DEFAULT,3) + signature_block(v.SIGN_V2,2) + signature_block(v.SIGN_V1,1)
+
 
 
 class DumpParserTests(unittest.TestCase):
@@ -155,6 +156,16 @@ class ScopeTests(unittest.TestCase):
     def test_diagnostic_input_filter_rejected(self):
         self.check_rejected(TREE+'        E: intent-filter (line=10)\n')
 
+    def test_empty_task_affinity_is_no_affinity_not_an_official_namespace(self):
+        text=TREE.replace('      E: provider','      A: android:taskAffinity(0x01010012)=""\n      E: provider')
+        expected=copy.deepcopy(EXPECTED);expected['task_affinities']=[["com.xiaoji.egggame.AndroidApp",""]]
+        self.assertEqual(v.compare_scope(v.parse_manifest_tree(text),expected)['shared_uid'],False)
+
+    def test_real_official_affinity_rejected_even_if_expected_altered(self):
+        text=TREE.replace('      E: provider','      A: android:taskAffinity(0x01010012)="com.xiaoji.egggame"\n      E: provider')
+        expected=copy.deepcopy(EXPECTED);expected['task_affinities']=[["com.xiaoji.egggame.AndroidApp","com.xiaoji.egggame"]]
+        self.check_rejected(text,expected)
+
     def test_missing_shortcut_rejected(self):
         self.check_rejected(TREE.replace('android.app.shortcuts','unrelated.metadata'))
 
@@ -172,6 +183,19 @@ class SignatureTests(unittest.TestCase):
 
     def test_missing_scheme_rejected(self):
         with self.assertRaises(v.VerificationError):v.signature_digest(SIGNATURE.replace('Scheme v2): true','Scheme v2): false'))
+
+    def test_default_skips_v2_but_explicit_range_verifies_it(self):
+        self.assertIn('Scheme v2): false',SIGNATURE)
+        self.assertEqual(v.signature_digest(SIGNATURE),v.CERT_SHA256)
+
+    def test_missing_explicit_scheme_section_rejected(self):
+        with self.assertRaises(v.VerificationError):v.signature_digest(signature_block(v.SIGN_DEFAULT,3))
+
+    def test_signer_count_two_rejected_even_with_one_digest(self):
+        with self.assertRaises(v.VerificationError):v.signature_digest(SIGNATURE.replace('Number of signers: 1','Number of signers: 2',1))
+
+    def test_changed_certificate_in_one_scheme_rejected(self):
+        with self.assertRaises(v.VerificationError):v.signature_digest(SIGNATURE.replace(v.CERT_SHA256,'00'*32,1))
 
     def test_multiple_signers_rejected(self):
         with self.assertRaises(v.VerificationError):v.signature_digest(SIGNATURE+'\nSigner #2 certificate SHA-256 digest: '+v.CERT_SHA256)

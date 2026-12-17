@@ -22,6 +22,9 @@ CERT_SHA256 = "65920d44ec639a3c5cb14267949aa68622a0d503a2859c03c11ad6073330a55d"
 VERSION_CODE = "147"
 VERSION_NAME = "7.0.3-PCPROBE1"
 ANDROID = "android:"
+SIGN_DEFAULT = "=== LATCHI default Android29+ verification ==="
+SIGN_V2 = "=== LATCHI v2 crypto range24-27; APK min SDK remains29 ==="
+SIGN_V1 = "=== LATCHI v1 crypto range21-23; APK min SDK remains29 ==="
 
 
 class VerificationError(ValueError):
@@ -133,14 +136,25 @@ def parse_badging(text: str) -> dict:
 
 
 def signature_digest(text: str) -> str:
-    found = re.findall(r"^Signer #[0-9]+ certificate SHA-256 digest: ([a-fA-F0-9:]+)$", text, re.M)
-    require(len(found) == 1, "Exactly one APK signer is required")
-    digest = found[0].replace(":", "").lower()
-    require(re.fullmatch(r"[0-9a-f]{64}", digest), "Malformed certificate fingerprint")
-    require(digest == CERT_SHA256, "Signer differs from the existing independent GameHub certificate")
-    for version in (2, 3):
-        require(re.search(r"^Verified using v" + str(version) + r" scheme .*: true$", text, re.M), "APK signature scheme not verified")
-    return digest
+    # Since minSDK29, apksigner normally checks v3 only and labels v1/v2
+    # "false" (not selected), even if those blocks are present and valid.
+    # Require separate tool verifications of each scheme; do not merely change
+    # "false" to "true", ignore it, or lower the APK's manifest SDK requirement.
+    require(text.startswith(SIGN_DEFAULT + "\n"), "Missing default signature verification section")
+    require(all(text.count(header) == 1 for header in (SIGN_DEFAULT, SIGN_V2, SIGN_V1)),
+            "Missing or duplicate explicit signature verification section")
+    default, rest = text[len(SIGN_DEFAULT) + 1:].split(SIGN_V2 + "\n", 1)
+    v2, v1 = rest.split(SIGN_V1 + "\n", 1)
+    for block, version in ((default, 3), (v2, 2), (v1, 1)):
+        found = re.findall(r"^Signer #[0-9]+ certificate SHA-256 digest: ([a-fA-F0-9:]+)$", block, re.M)
+        counts = re.findall(r"^Number of signers: ([0-9]+)$", block, re.M)
+        require(len(found) == 1 and counts == ["1"], "Exactly one APK signer is required per verified scheme")
+        digest = found[0].replace(":", "").lower()
+        require(re.fullmatch(r"[0-9a-f]{64}", digest), "Malformed certificate fingerprint")
+        require(digest == CERT_SHA256, "Signer differs from the existing independent GameHub certificate")
+        require(re.search(r"^Verified using v" + str(version) + r" scheme .*: true$", block, re.M),
+                "APK signature scheme not verified in its explicit range")
+    return CERT_SHA256
 
 
 def compare_scope(manifest: Node, expected: dict) -> dict:
@@ -170,7 +184,7 @@ def compare_scope(manifest: Node, expected: dict) -> dict:
     affinities = sorted((n.get("android:name", n.name), n.get("android:taskAffinity"))
                         for n in nodes if "android:taskAffinity" in n.attrs)
     require([list(x) for x in affinities] == expected["task_affinities"], "Task affinities changed")
-    require(all(value == PACKAGE or value.startswith(PACKAGE + ".") for _, value in affinities), "Official task affinity reused")
+    require(all(value == "" or value == PACKAGE or value.startswith(PACKAGE + ".") for _, value in affinities), "Official task affinity reused")
     activities = [n for n in nodes if n.name == "activity"]
     require(len(activities) == expected["activity_count"] + 1, "Unexpected added/removed activity")
     diag = [n for n in activities if n.get("android:name") == DIAGNOSTIC]
@@ -221,6 +235,8 @@ def verify(apk: Path, badging_file: Path, manifest_file: Path, signature_file: P
         "apk": apk.name, "bytes": apk.stat().st_size, "sha256": digest.hexdigest(),
         "package": PACKAGE, "version_code": int(VERSION_CODE), "version_name": VERSION_NAME,
         "certificate_sha256": cert, "existing_independent_signer_preserved": True,
+        "signature_schemes_individually_verified": ["v1", "v2", "v3"],
+        "crypto_range_overrides_do_not_lower_APK_manifest_min_sdk": True,
         "min_sdk": 29, "target_sdk": 36, "bundled_native_abis": badges["abis"],
         "static_coexistence_namespace": scope,
         "direct_play_implemented": False,
