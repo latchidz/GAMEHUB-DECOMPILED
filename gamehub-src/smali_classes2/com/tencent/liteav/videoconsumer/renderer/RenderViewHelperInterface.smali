@@ -1,0 +1,485 @@
+.class public abstract Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+
+# annotations
+.annotation runtime Lcom/tencent/liteav/base/annotations/JNINamespace;
+    value = "liteav::video"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$RenderViewListener;
+    }
+.end annotation
+
+
+# static fields
+.field private static final TAG:Ljava/lang/String; = "RenderViewHelperInterface"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static create(Lcom/tencent/liteav/videobase/videobase/DisplayTarget;Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$RenderViewListener;)Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface;
+    .locals 1
+
+    .line 125
+    const-string v0, ""
+
+    invoke-static {v0, p0, p1}, Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface;->create(Ljava/lang/String;Lcom/tencent/liteav/videobase/videobase/DisplayTarget;Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$RenderViewListener;)Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static create(Ljava/lang/String;Lcom/tencent/liteav/videobase/videobase/DisplayTarget;Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$RenderViewListener;)Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface;
+    .locals 5
+
+    .line 1
+    const-string v0, "RenderViewHelperInterface"
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz p1, :cond_8
+
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getType()Lcom/tencent/liteav/videobase/videobase/DisplayTarget$a;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v2
+
+    .line 10
+    if-nez v2, :cond_0
+
+    .line 11
+    .line 12
+    goto/16 :goto_3
+
+    .line 13
+    .line 14
+    :cond_0
+    sget-object v2, Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$1;->a:[I
+
+    .line 15
+    .line 16
+    invoke-virtual {p1}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getType()Lcom/tencent/liteav/videobase/videobase/DisplayTarget$a;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v3
+
+    .line 20
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v3
+
+    .line 24
+    aget v2, v2, v3
+
+    .line 25
+    .line 26
+    const/4 v3, 0x1
+
+    .line 27
+    if-eq v2, v3, :cond_4
+
+    .line 28
+    .line 29
+    const/4 v3, 0x2
+
+    .line 30
+    if-eq v2, v3, :cond_3
+
+    .line 31
+    .line 32
+    const/4 v3, 0x3
+
+    .line 33
+    if-eq v2, v3, :cond_2
+
+    .line 34
+    .line 35
+    const/4 v3, 0x4
+
+    .line 36
+    if-eq v2, v3, :cond_1
+
+    .line 37
+    .line 38
+    :goto_0
+    move-object v2, v1
+
+    .line 39
+    move-object v3, v2
+
+    .line 40
+    :goto_1
+    move-object v4, v3
+
+    .line 41
+    goto :goto_2
+
+    .line 42
+    :cond_1
+    invoke-virtual {p1}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getTXCloudVideoView()Lcom/tencent/rtmp/ui/TXCloudVideoView;
+
+    .line 43
+    .line 44
+    .line 45
+    const-string v2, "txCloudVideoView is null."
+
+    .line 46
+    .line 47
+    invoke-static {v0, v2}, Lcom/tencent/liteav/base/util/LiteavLog;->w(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_2
+    invoke-virtual {p1}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getSurface()Landroid/view/Surface;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v2
+
+    .line 55
+    move-object v3, v1
+
+    .line 56
+    move-object v4, v2
+
+    .line 57
+    move-object v2, v3
+
+    .line 58
+    goto :goto_2
+
+    .line 59
+    :cond_3
+    invoke-virtual {p1}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getTextureView()Landroid/view/TextureView;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v2
+
+    .line 63
+    move-object v4, v1
+
+    .line 64
+    move-object v3, v2
+
+    .line 65
+    move-object v2, v4
+
+    .line 66
+    goto :goto_2
+
+    .line 67
+    :cond_4
+    invoke-virtual {p1}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getSurfaceView()Landroid/view/SurfaceView;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v2
+
+    .line 71
+    move-object v3, v1
+
+    .line 72
+    goto :goto_1
+
+    .line 73
+    :goto_2
+    if-eqz v2, :cond_5
+
+    .line 74
+    .line 75
+    new-instance p1, Lcom/tencent/liteav/videoconsumer/renderer/e;
+
+    .line 76
+    .line 77
+    invoke-direct {p1, p0, v2, p2}, Lcom/tencent/liteav/videoconsumer/renderer/e;-><init>(Ljava/lang/String;Landroid/view/SurfaceView;Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$RenderViewListener;)V
+
+    .line 78
+    .line 79
+    .line 80
+    return-object p1
+
+    .line 81
+    :cond_5
+    if-eqz v3, :cond_6
+
+    .line 82
+    .line 83
+    new-instance p1, Lcom/tencent/liteav/videoconsumer/renderer/j;
+
+    .line 84
+    .line 85
+    invoke-direct {p1, p0, v3, p2}, Lcom/tencent/liteav/videoconsumer/renderer/j;-><init>(Ljava/lang/String;Landroid/view/TextureView;Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$RenderViewListener;)V
+
+    .line 86
+    .line 87
+    .line 88
+    return-object p1
+
+    .line 89
+    :cond_6
+    if-eqz v4, :cond_7
+
+    .line 90
+    .line 91
+    new-instance p1, Lcom/tencent/liteav/videoconsumer/renderer/a;
+
+    .line 92
+    .line 93
+    invoke-direct {p1, p0, v4, p2}, Lcom/tencent/liteav/videoconsumer/renderer/a;-><init>(Ljava/lang/String;Landroid/view/Surface;Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$RenderViewListener;)V
+
+    .line 94
+    .line 95
+    .line 96
+    return-object p1
+
+    .line 97
+    :cond_7
+    const-string p0, "RenderViewHelper not created. displayTarget="
+
+    .line 98
+    .line 99
+    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 100
+    .line 101
+    .line 102
+    move-result-object p1
+
+    .line 103
+    invoke-virtual {p0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object p0
+
+    .line 107
+    invoke-static {v0, p0}, Lcom/tencent/liteav/base/util/LiteavLog;->w(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 108
+    .line 109
+    .line 110
+    return-object v1
+
+    .line 111
+    :cond_8
+    :goto_3
+    const-string p0, "displayTarget or type is null. displayTarget="
+
+    .line 112
+    .line 113
+    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object p1
+
+    .line 117
+    invoke-virtual {p0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object p0
+
+    .line 121
+    invoke-static {v0, p0}, Lcom/tencent/liteav/base/util/LiteavLog;->w(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 122
+    .line 123
+    .line 124
+    return-object v1
+.end method
+
+.method public static createScaleType(I)Lcom/tencent/liteav/videobase/base/GLConstants$GLScaleType;
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Lcom/tencent/liteav/videobase/base/GLConstants$GLScaleType;->a(I)Lcom/tencent/liteav/videobase/base/GLConstants$GLScaleType;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static releaseSurface(Landroid/view/Surface;)V
+    .locals 0
+
+    .line 1
+    if-eqz p0, :cond_0
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/Surface;->release()V
+
+    .line 4
+    .line 5
+    .line 6
+    :cond_0
+    return-void
+.end method
+
+.method public static setBackgroundColor(Lcom/tencent/liteav/videobase/videobase/DisplayTarget;I)V
+    .locals 1
+
+    .line 1
+    if-eqz p0, :cond_2
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getType()Lcom/tencent/liteav/videobase/videobase/DisplayTarget$a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    if-nez p1, :cond_0
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    sget-object p1, Lcom/tencent/liteav/videoconsumer/renderer/RenderViewHelperInterface$1;->a:[I
+
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getType()Lcom/tencent/liteav/videobase/videobase/DisplayTarget$a;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v0
+
+    .line 20
+    aget p1, p1, v0
+
+    .line 21
+    .line 22
+    const/4 v0, 0x4
+
+    .line 23
+    if-eq p1, v0, :cond_1
+
+    .line 24
+    .line 25
+    return-void
+
+    .line 26
+    :cond_1
+    invoke-virtual {p0}, Lcom/tencent/liteav/videobase/videobase/DisplayTarget;->getTXCloudVideoView()Lcom/tencent/rtmp/ui/TXCloudVideoView;
+
+    .line 27
+    .line 28
+    .line 29
+    return-void
+
+    .line 30
+    :cond_2
+    :goto_0
+    const-string p1, "displayTarget or type is null. displayTarget="
+
+    .line 31
+    .line 32
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    invoke-virtual {p1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p0
+
+    .line 40
+    const-string p1, "RenderViewHelperInterface"
+
+    .line 41
+    .line 42
+    invoke-static {p1, p0}, Lcom/tencent/liteav/base/util/LiteavLog;->w(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 43
+    .line 44
+    .line 45
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract checkViewAvailability()V
+.end method
+
+.method public abstract enableNonUniformScale(Z)V
+.end method
+
+.method public abstract getTransformMatrix(II)Landroid/graphics/Matrix;
+.end method
+
+.method public abstract isUsingTextureView()Z
+.end method
+
+.method public abstract isVisible()Z
+.end method
+
+.method public abstract release(Z)V
+.end method
+
+.method public abstract updateVideoFrameInfo(Lcom/tencent/liteav/videobase/base/GLConstants$GLScaleType;IIZ)V
+.end method
