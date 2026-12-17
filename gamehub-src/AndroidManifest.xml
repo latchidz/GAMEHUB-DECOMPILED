@@ -285,11 +285,8 @@
         </receiver>
         <service android:exported="false" android:name="com.xiaoji.egggame.common.gamepadota.ble.gamesirg6.dfu.G6DfuService"/>
         <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.xiaoji.egggame.common.mediapreview.ui.fullscreen.FullscreenVideoActivity" android:theme="@style/Theme.FullscreenVideo"/>
-        <meta-data android:name="com.mob.mobpush.debugLevel" android:value="4"/>
         <meta-data android:name="custom-Https" android:value="yes"/>
-        <meta-data android:name="Mob-AppKey" android:value="3c6b95af4f2d9"/>
-        <meta-data android:name="Mob-AppSecret" android:value="cf3278233114174960f9e5bdee042f15"/>
-        <receiver android:exported="true" android:name="com.mob.pushsdk.plugins.xiaomi.PushXiaoMiRevicer">
+        <receiver android:exported="true" android:enabled="false" android:name="com.mob.pushsdk.plugins.xiaomi.PushXiaoMiRevicer">
             <intent-filter>
                 <action android:name="com.xiaomi.mipush.RECEIVE_MESSAGE"/>
             </intent-filter>
@@ -300,10 +297,8 @@
                 <action android:name="com.xiaomi.mipush.ERROR"/>
             </intent-filter>
         </receiver>
-        <meta-data android:name="com.mob.push.xiaomi.appid" android:value="\ 2882303761520453217"/>
-        <meta-data android:name="com.mob.push.xiaomi.appkey" android:value="\ 5252045341217"/>
         <meta-data android:name="com.huawei.hms.client.appid" android:value="117218631"/>
-        <receiver android:exported="true" android:name="com.mob.pushsdk.plugins.huawei.PushHaiWeiRevicer">
+        <receiver android:exported="true" android:enabled="false" android:name="com.mob.pushsdk.plugins.huawei.PushHaiWeiRevicer">
             <intent-filter>
                 <action android:name="com.huawei.android.push.intent.REGISTRATION"/>
                 <action android:name="com.huawei.android.push.intent.RECEIVE"/>
@@ -311,34 +306,32 @@
                 <action android:name="com.huawei.intent.action.PUSH_STATE"/>
             </intent-filter>
         </receiver>
-        <meta-data android:name="com.mob.push.oppo.appkey" android:value="7962de90e2e44b98b844683f6a6ecfd2"/>
-        <meta-data android:name="com.mob.push.oppo.appsecret" android:value="3f83ec291f3a43d6b89f690f1b918a3f"/>
-        <service android:exported="true" android:name="com.mob.pushsdk.plugins.oppo.OppoService" android:permission="com.heytap.mcs.permission.SEND_PUSH_MESSAGE">
+        <service android:exported="true" android:enabled="false" android:name="com.mob.pushsdk.plugins.oppo.OppoService" android:permission="com.heytap.mcs.permission.SEND_PUSH_MESSAGE">
             <intent-filter>
                 <action android:name="com.heytap.mcs.action.RECEIVE_MCS_MESSAGE"/>
                 <action android:name="com.heytap.msp.push.RECEIVE_MCS_MESSAGE"/>
             </intent-filter>
         </service>
-        <service android:exported="true" android:name="com.mob.pushsdk.plugins.oppo.CompatibleOppoService" android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE">
+        <service android:exported="true" android:enabled="false" android:name="com.mob.pushsdk.plugins.oppo.CompatibleOppoService" android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE">
             <intent-filter>
                 <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
             </intent-filter>
         </service>
         <meta-data android:name="com.hihonor.push.app_id" android:value="104521308"/>
-        <service android:exported="false" android:name="com.mob.pushsdk.plugins.honor.HonorPushService">
+        <service android:exported="false" android:enabled="false" android:name="com.mob.pushsdk.plugins.honor.HonorPushService">
             <intent-filter>
                 <action android:name="com.hihonor.push.action.MESSAGING_EVENT"/>
             </intent-filter>
         </service>
         <service android:exported="true" android:name="com.vivo.push.sdk.service.CommandClientService" android:permission="com.push.permission.UPSTAGESERVICE"/>
-        <receiver android:exported="true" android:name="com.mob.pushsdk.plugins.vivo.PushVivoReceiver">
+        <receiver android:exported="true" android:enabled="false" android:name="com.mob.pushsdk.plugins.vivo.PushVivoReceiver">
             <intent-filter>
                 <action android:name="com.vivo.pushclient.action.RECEIVE"/>
             </intent-filter>
         </receiver>
         <meta-data android:name="com.vivo.push.api_key" android:value="0cda0b7a0094ac29232e2365f502df16"/>
         <meta-data android:name="com.vivo.push.app_id" android:value="105963925"/>
-        <receiver android:exported="true" android:name="com.mob.pushsdk.plugins.meizu.PushMeiZuRevicer">
+        <receiver android:exported="true" android:enabled="false" android:name="com.mob.pushsdk.plugins.meizu.PushMeiZuRevicer">
             <intent-filter>
                 <action android:name="com.meizu.flyme.push.intent.MESSAGE"/>
                 <action android:name="com.meizu.flyme.push.intent.REGISTER.FEEDBACK"/>
@@ -348,8 +341,6 @@
                 <category android:name="com.xiaoji.egggame"/>
             </intent-filter>
         </receiver>
-        <meta-data android:name="com.mob.push.meizu.appid" android:value="156995"/>
-        <meta-data android:name="com.mob.push.meizu.appkey" android:value="9c09871db2244a30a5c479942ad9ce16"/>
         <provider android:authorities="dz.latchi.gamehub.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
         </provider>
@@ -365,27 +356,25 @@
                 <action android:name="cn.fly.intent.FLY_ID_SERVICE"/>
             </intent-filter>
         </service>
-        <activity android:exported="true" android:name="com.mob.id.MobIDActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
+        <activity android:exported="true" android:enabled="false" android:name="com.mob.id.MobIDActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
             <intent-filter>
                 <action android:name="com.mob.id.app_30000"/>
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
         </activity>
-        <service android:enabled="true" android:exported="true" android:name="com.mob.id.MobIDService">
+        <service android:enabled="false" android:exported="true" android:name="com.mob.id.MobIDService">
             <intent-filter>
                 <action android:name="com.mob.intent.MOB_ID_SERVICE"/>
             </intent-filter>
         </service>
-        <meta-data android:name="mob_id_ver" android:value="30000"/>
-        <meta-data android:name="MobPushTag" android:value="2"/>
-        <service android:exported="false" android:name="com.mob.pushsdk.impl.MobPushJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <activity android:exported="false" android:name="com.mob.pushsdk.impl.MobPushActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <receiver android:exported="false" android:name="com.mob.pushsdk.impl.MobLReceiver" android:process=":p0">
+        <service android:exported="false" android:enabled="false" android:name="com.mob.pushsdk.impl.MobPushJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:enabled="false" android:name="com.mob.pushsdk.impl.MobPushActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:exported="false" android:enabled="false" android:name="com.mob.pushsdk.impl.MobLReceiver" android:process=":p0">
             <intent-filter>
                 <action android:name="action_rc_kpl"/>
             </intent-filter>
         </receiver>
-        <receiver android:exported="false" android:name="com.mob.pushsdk.impl.NotifyActionReceiver">
+        <receiver android:exported="false" android:enabled="false" android:name="com.mob.pushsdk.impl.NotifyActionReceiver">
             <intent-filter>
                 <action android:name="com.mob.push.intent.NOTIFICATION_OPENED"/>
                 <action android:name="com.mob.push.intent.NOTIFICATION_DELETE"/>
@@ -405,7 +394,7 @@
         <activity android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.xiaomi.mipush.sdk.NotificationClickedActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
             <meta-data android:name="supportStyle" android:value="scene|voip"/>
         </activity>
-        <service android:exported="false" android:name="com.mob.pushsdk.plugins.huawei.HuaweiPushService">
+        <service android:exported="false" android:enabled="false" android:name="com.mob.pushsdk.plugins.huawei.HuaweiPushService">
             <intent-filter>
                 <action android:name="com.huawei.push.action.MESSAGING_EVENT"/>
             </intent-filter>
@@ -420,12 +409,12 @@
                 <action android:name="com.meizu.flyme.push.intent.PUSH_SYSTEM"/>
             </intent-filter>
         </receiver>
-        <service android:exported="true" android:name="com.mob.pushsdk.plugins.fcm.FCMFirebaseInstanceIdService">
+        <service android:exported="true" android:enabled="false" android:name="com.mob.pushsdk.plugins.fcm.FCMFirebaseInstanceIdService">
             <intent-filter>
                 <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
             </intent-filter>
         </service>
-        <receiver android:exported="true" android:name="com.mob.pushsdk.plugins.fcm.FCMFireMessagingReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+        <receiver android:exported="true" android:enabled="false" android:name="com.mob.pushsdk.plugins.fcm.FCMFireMessagingReceiver" android:permission="com.google.android.c2dm.permission.SEND">
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
             </intent-filter>

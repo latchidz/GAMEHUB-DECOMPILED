@@ -784,7 +784,7 @@
     .line 104
     :cond_6
     :try_start_0
-    invoke-static {}, Lcom/mob/pushsdk/MobPush;->stopPush()V
+    invoke-static {}, Ldz/latchi/pcprobe/OptionalServices;->noteMobDisabled()V
 
     .line 105
     .line 106

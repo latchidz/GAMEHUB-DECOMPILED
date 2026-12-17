@@ -2652,7 +2652,7 @@
     .line 54
     .line 55
     :try_start_0
-    invoke-static {}, Lcom/mob/pushsdk/MobPush;->stopPush()V
+    invoke-static {}, Ldz/latchi/pcprobe/OptionalServices;->noteMobDisabled()V
 
     .line 56
     .line 57
@@ -2866,7 +2866,7 @@
     .line 156
     .line 157
     :try_start_1
-    invoke-static {}, Lcom/mob/pushsdk/MobPush;->stopPush()V
+    invoke-static {}, Ldz/latchi/pcprobe/OptionalServices;->noteMobDisabled()V
 
     .line 158
     .line 159
@@ -3017,7 +3017,7 @@
     .line 228
     .line 229
     :try_start_2
-    invoke-static {}, Lcom/mob/pushsdk/MobPush;->stopPush()V
+    invoke-static {}, Ldz/latchi/pcprobe/OptionalServices;->noteMobDisabled()V
 
     .line 230
     .line 231

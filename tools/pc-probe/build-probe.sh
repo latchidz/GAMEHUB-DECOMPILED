@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build a clearly labelled diagnostic, NOT a remote-gameplay release.
+# Build the evidence-backed optional-Mob startup fix, NOT remote gameplay.
 set -euo pipefail
 set +x
 umask 077
@@ -27,9 +27,11 @@ printf '%s  %s\n' '66cf4524a4a45a7f56567d08b2c9b6ec237bcdd78cee69fd4a59c8a0243ae
 OUT="$ROOT/dist"
 WORK="$ROOT/.pc-probe-work"
 [[ ! -e "$OUT" && ! -e "$WORK" ]] || { echo 'Output already exists; inspect it instead of overwriting.' >&2; exit 1; }
-mkdir -p "$OUT" "$WORK/classes" "$WORK/dex"
+mkdir -p "$OUT" "$WORK/classes" "$WORK/dex" "$WORK/checker"
+javac --release 8 -cp "$APKTOOL" -d "$WORK/checker" tools/pc-probe/VerifyStartupDex.java
 
-# No Kotlin/Compose/library replacement. The original six DEX trees remain as-is.
+# No Kotlin/Compose/runtime replacement. Exactly six host adapter smali files
+# have the deterministic optional-Mob delta enforced by check_source_scope.py.
 find tools/pc-probe/android-src -name '*.java' -print > "$WORK/java-sources.txt"
 javac --release 8 -encoding UTF-8 -cp "$ANDROID_JAR" -d "$WORK/classes" @"$WORK/java-sources.txt"
 jar cf "$WORK/probe-classes.jar" -C "$WORK/classes" .
@@ -46,7 +48,7 @@ with zipfile.ZipFile(apk,'a',compression=zipfile.ZIP_STORED) as z:
     z.writestr('classes7.dex',dex.read_bytes())
 PY
 UNSIGNED="$WORK/aligned.apk"
-SIGNED="$OUT/LATCHI-GAMEHUB-7.0.3-pcprobe1.apk"
+SIGNED="$OUT/LATCHI-GAMEHUB-7.0.4-startfix1.apk"
 "$BT/zipalign" -P 16 -f 4 "$WORK/base-unsigned.apk" "$UNSIGNED"
 # Use the existing independent GameHub signer. Never the official/vendor signer,
 # the older Winlator-based HUB signer, or a newly generated replacement key.
@@ -72,6 +74,7 @@ grep -E 'certificate SHA-256 digest: [0-9a-fA-F:]+$|^Number of signers:' "$OUT/S
 "$BT/zipalign" -c -P 16 -v 4 "$SIGNED" > "$WORK/alignment.txt"
 "$BT/aapt2" dump badging "$SIGNED" > "$WORK/badging.txt"
 "$BT/aapt2" dump xmltree "$SIGNED" --file AndroidManifest.xml > "$WORK/manifest-tree.txt"
+java -Xmx1g -cp "$APKTOOL:$WORK/checker" VerifyStartupDex "$SIGNED" > "$OUT/STARTUP-DEX-CHECK.json"
 if ! python3 tools/pc-probe/verify_apk.py "$SIGNED" "$WORK/badging.txt" "$WORK/manifest-tree.txt" "$OUT/SIGNATURE-PCPROBE.txt"; then
   # Safe internal diagnostic artifacts if a checker fails; no APK is uploaded
   # by that failure-only step and no signing material is ever included.
@@ -82,4 +85,4 @@ fi
 cp tools/pc-probe/OWNER-TEST-AR.md "$OUT/OWNER-TEST-AR.md"
 cp tools/pc-probe/README.md "$OUT/DIAGNOSTIC-SCOPE.md"
 (cd "$OUT" && sha256sum *.apk *.json *.txt *.md > SHA256SUMS)
-echo 'Diagnostic APK built and statically verified. Remote gameplay is NOT implemented; no physical device test has run.'
+echo 'Startup adapter fix built and statically verified, including actual DEX instructions. Phone launch and direct gameplay still require separate tests.'

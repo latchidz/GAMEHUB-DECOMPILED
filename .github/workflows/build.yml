@@ -1,4 +1,4 @@
-name: PC engine diagnostic (NOT remote gameplay)
+name: Startup Mob dependency fix (NOT remote gameplay)
 
 on:
   workflow_dispatch:
@@ -7,7 +7,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: pc-engine-probe-${{ github.ref }}
+  group: startup-mobfix-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -45,13 +45,14 @@ jobs:
         shell: bash
         run: bash tools/pc-probe/build-probe.sh
 
-      - name: Upload diagnostic only; no release or PC update
+      - name: Upload startup fix only; no remote-gameplay release or PC update
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: LATCHI-GAMEHUB-PCPROBE1-NOT-DIRECT-PLAY
+          name: LATCHI-GAMEHUB-STARTFIX1-NOT-DIRECT-PLAY
           path: |
-            dist/LATCHI-GAMEHUB-7.0.3-pcprobe1.apk
+            dist/LATCHI-GAMEHUB-7.0.4-startfix1.apk
             dist/VERIFICATION-PCPROBE.json
+            dist/STARTUP-DEX-CHECK.json
             dist/SIGNATURE-PCPROBE.txt
             dist/SHA256SUMS
             dist/OWNER-TEST-AR.md

@@ -96,7 +96,7 @@ public final class PcDiagnosticsActivity extends Activity {
         label(box,"PC ENGINE · COMPATIBILITY PROBE",12,Color.rgb(160,176,198));
         TextView notice = label(box,
             "هذه نسخة تشخيص لتطوير القراءة من فلاشة الحاسوب دون نسخ اللعبة كاملة. " +
-            "ميزة تشغيل الألعاب عن بُعد لم تُضف بعد. الفحص لا يصل إلى أقراص حاسوبك ولا إلى بيانات التطبيق الأصلي.",
+            "هذه نسخة إصلاح لاستدعاء MobPush الناقص؛ تشغيل الألعاب عن بُعد لم يُضف بعد. الفحص لا يصل إلى أقراص حاسوبك ولا إلى بيانات التطبيق الأصلي.",
             16,Color.rgb(242,210,142));
         notice.setBackground(surface(panel)); notice.setPadding(dp(15),dp(14),dp(15),dp(14));
         scanButton = button(box,"1  ·  فحص النسخة الحالية",v -> runScan());
@@ -108,7 +108,7 @@ public final class PcDiagnosticsActivity extends Activity {
             intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
             startActivity(intent);
         });
-        result=label(box,"الفحص اختياري. أداة الفحص نفسها لا ترفع ملفات ولا تفتح اتصالات؛ تبقى اتصالات GameHub الأصلية كما هي.\n\n"+
+        result=label(box,"الفحص اختياري. أداة الفحص نفسها لا ترفع ملفات ولا تفتح اتصالات؛ تم تعطيل تكامل MobPush الاختياري فقط؛ قد تبقى اتصالات GameHub الأخرى.\n\n"+
             "إذا لم تجد الأداة المحرك، افتح GameHub في هذه النسخة المستقلة وأكمل تنزيل محرك PC من واجهته المعتادة، ثم أعد الفحص. " +
             "لا يلزم تسجيل حساب ألعاب لمجرد تشغيل أداة الفحص؛ متطلبات تنزيل المحرك نفسه يحددها التطبيق الأصلي.",
             15,Color.rgb(205,215,230));
@@ -124,12 +124,14 @@ public final class PcDiagnosticsActivity extends Activity {
             JSONObject out = new JSONObject(); List<Artifact> found = new ArrayList<>();
             try {
                 out.put("format",1); out.put("purpose","PC-engine integration diagnostic; NOT remote gameplay");
-                out.put("app_package",getPackageName()); out.put("diagnostic_version","7.0.3-PCPROBE1");
+                out.put("app_package",getPackageName()); out.put("diagnostic_version","7.0.4-STARTFIX1");
                 out.put("android_api",Build.VERSION.SDK_INT);
                 out.put("physical_PC_network_gameplay_performance_tested",false);
                 out.put("game_full_download_implemented",false);
                 out.put("account_data_hardware_model_serial_and_credentials_included",false);
-                out.put("original_GameHub_network_functions_unmodified",true);
+                out.put("original_GameHub_network_functions_unmodified",false);
+                out.put("mob_push_integration_disabled",true);
+                out.put("app_consent_and_plugin_integrity_checks_unmodified",true);
                 out.put("diagnostic_module_opens_network_connections",false);
                 out.put("proxy_fd",probeProxy());
                 out.put("runtime_search",findRuntime(found));

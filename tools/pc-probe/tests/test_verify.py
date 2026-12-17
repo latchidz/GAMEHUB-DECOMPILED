@@ -11,10 +11,10 @@ v = importlib.util.module_from_spec(spec)
 sys.modules[spec.name] = v
 spec.loader.exec_module(v)
 
-BADGING = """package: name='dz.latchi.gamehub' versionCode='147' versionName='7.0.3-PCPROBE1' platformBuildVersionName='16'
+BADGING = """package: name='dz.latchi.gamehub' versionCode='148' versionName='7.0.4-STARTFIX1' platformBuildVersionName='16'
 sdkVersion:'29'
 targetSdkVersion:'36'
-application-label:'LATCHI GAMEHUB · PC TEST'
+application-label:'LATCHI GAMEHUB · START FIX'
 native-code: 'arm64-v8a' 'armeabi-v7a'
 """
 TREE = """N: android=http://schemas.android.com/apk/res/android
@@ -63,7 +63,7 @@ class DumpParserTests(unittest.TestCase):
         self.assertEqual(b["name"], v.PACKAGE)
         self.assertEqual(b["sdkVersion"], "29")
         self.assertIn("arm64-v8a",b["abis"])
-        self.assertIn("PC TEST",b["label"])
+        self.assertIn("START FIX",b["label"])
 
     def test_real_aapt2_36_badging_fixture(self):
         b=v.parse_badging((HERE/'tests/fixtures/aapt2-36-control-badging.txt').read_text())

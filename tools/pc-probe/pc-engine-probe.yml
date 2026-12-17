@@ -1,0 +1,73 @@
+name: Startup Mob dependency fix (NOT remote gameplay)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: startup-mobfix-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout private diagnostic branch
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Java 21
+        uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00 # v4.7.1
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Fetch and verify pinned apktool
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p tools
+          curl --proto '=https' --tlsv1.2 --fail --location --silent --show-error \
+            --output tools/apktool_2.12.1.jar \
+            https://github.com/iBotPeaches/Apktool/releases/download/v2.12.1/apktool_2.12.1.jar
+          echo '66cf4524a4a45a7f56567d08b2c9b6ec237bcdd78cee69fd4a59c8a0243aeafa  tools/apktool_2.12.1.jar' | sha256sum --check --status
+
+      - name: Host-side policy and negative verifier tests
+        shell: bash
+        run: bash tools/pc-probe/test.sh
+
+      - name: Build and statically verify diagnostic with existing independent signer
+        shell: bash
+        run: bash tools/pc-probe/build-probe.sh
+
+      - name: Upload startup fix only; no remote-gameplay release or PC update
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: LATCHI-GAMEHUB-STARTFIX1-NOT-DIRECT-PLAY
+          path: |
+            dist/LATCHI-GAMEHUB-7.0.4-startfix1.apk
+            dist/VERIFICATION-PCPROBE.json
+            dist/STARTUP-DEX-CHECK.json
+            dist/SIGNATURE-PCPROBE.txt
+            dist/SHA256SUMS
+            dist/OWNER-TEST-AR.md
+            dist/DIAGNOSTIC-SCOPE.md
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Keep only public static checker inputs on failure (no APK or secrets)
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: PCPROBE-STATIC-CHECK-DEBUG
+          path: |
+            dist/DEBUG-BADGING.txt
+            dist/DEBUG-MANIFEST-TREE.txt
+            dist/SIGNATURE-PCPROBE.txt
+          if-no-files-found: warn
+          retention-days: 3

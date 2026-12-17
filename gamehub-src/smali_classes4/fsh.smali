@@ -2395,7 +2395,7 @@
     .line 1081
     :cond_1e
     :try_start_c
-    invoke-static {v0}, Lcom/mob/pushsdk/MobPush;->setAlias(Ljava/lang/String;)V
+    invoke-static {}, Ldz/latchi/pcprobe/OptionalServices;->noteMobDisabled()V
 
     .line 1082
     .line 1083

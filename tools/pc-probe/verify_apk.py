@@ -19,8 +19,8 @@ PACKAGE = "dz.latchi.gamehub"
 DIAGNOSTIC = "dz.latchi.pcprobe.PcDiagnosticsActivity"
 MAIN = "com.xiaoji.egggame.MainActivity"
 CERT_SHA256 = "65920d44ec639a3c5cb14267949aa68622a0d503a2859c03c11ad6073330a55d"
-VERSION_CODE = "147"
-VERSION_NAME = "7.0.3-PCPROBE1"
+VERSION_CODE = "148"
+VERSION_NAME = "7.0.4-STARTFIX1"
 ANDROID = "android:"
 SIGN_DEFAULT = "=== LATCHI default Android29+ verification ==="
 SIGN_V2 = "=== LATCHI v2 crypto range24-27; APK min SDK remains29 ==="
@@ -197,10 +197,23 @@ def compare_scope(manifest: Node, expected: dict) -> dict:
     exported = sorted(n.get("android:name") for n in nodes if n.name in ("activity", "activity-alias", "service", "provider", "receiver")
                       and n.get("android:exported") is True)
     require(exported == sorted(expected["exported_components"] + [DIAGNOSTIC]), "Unexpected exported component delta")
+    disabled = expected.get("disabled_optional_components", [])
+    if "component_enabled" in expected:
+        components = [n for n in nodes if n.name in ("activity", "activity-alias", "service", "provider", "receiver")]
+        actual = {n.get("android:name"): n.get("android:enabled", True) for n in components}
+        require(len(actual) == len(components), "Duplicate component class identity")
+        prior = expected["component_enabled"]
+        require(set(actual) == set(prior) | {DIAGNOSTIC}, "Unexpected component inventory change")
+        require(sorted(n for n in prior if n.startswith("com.mob.")) == disabled, "Unexpected optional SDK disable allowlist")
+        for name, enabled in actual.items():
+            wanted = False if name in disabled else prior.get(name, True)
+            require(type(enabled) is type(wanted) and enabled == wanted, "Component enabled state changed outside optional Mob services")
+        metadata = {n.get("android:name") for n in nodes if n.name == "meta-data"}
+        require(not (metadata & set(expected.get("removed_Mob_metadata_names", []))), "Disabled optional SDK credentials/metadata remain")
     return {"provider_count": len(providers), "declared_permission_count": len(declared),
             "permissions_added": [], "extra_exported_components": [DIAGNOSTIC],
             "baseline_duplicate_authorities_preserved": sorted({a for a in authorities if authorities.count(a) > 1}),
-            "shared_uid": False}
+            "shared_uid": False, "disabled_optional_Mob_components": disabled}
 
 
 def verify(apk: Path, badging_file: Path, manifest_file: Path, signature_file: Path, scope_file: Path) -> dict:
@@ -209,10 +222,13 @@ def verify(apk: Path, badging_file: Path, manifest_file: Path, signature_file: P
             "Unexpected APK package/version")
     require(badges["sdkVersion"] == "29" and badges["targetSdkVersion"] == "36", "SDK bounds changed")
     require("arm64-v8a" in badges["abis"], "Original arm64 native support absent")
-    require("PC TEST" in badges["label"], "Diagnostic label must be explicit")
+    require("START FIX" in badges["label"], "Limited startup-fix label must be explicit")
     cert = signature_digest(signature_file.read_text())
     manifest = parse_manifest_tree(manifest_file.read_text())
-    scope = compare_scope(manifest, json.loads(scope_file.read_text()))
+    expected = json.loads(scope_file.read_text())
+    require("component_enabled" in expected and len(expected.get("disabled_optional_components", [])) == 16,
+            "Production startup fix needs its exact disabled-component policy")
+    scope = compare_scope(manifest, expected)
     with zipfile.ZipFile(apk) as archive:
         names = archive.namelist()
         require(len(names) == len(set(names)), "Duplicate ZIP entries")
@@ -221,7 +237,7 @@ def verify(apk: Path, badging_file: Path, manifest_file: Path, signature_file: P
         require(dex_names == sorted(["classes.dex"] + ["classes%d.dex" % n for n in range(2, 8)]), "Expected six original DEX files plus one diagnostic DEX")
         dex = archive.read("classes7.dex")
         require(dex.startswith(b"dex\n"), "Diagnostic DEX magic invalid")
-        for cls in (b"Ldz/latchi/pcprobe/PcDiagnosticsActivity;", b"Ldz/latchi/pcprobe/ExportPolicy;"):
+        for cls in (b"Ldz/latchi/pcprobe/PcDiagnosticsActivity;", b"Ldz/latchi/pcprobe/ExportPolicy;", b"Ldz/latchi/pcprobe/OptionalServices;"):
             require(cls in dex, "Diagnostic class missing")
         require(all(not n.startswith("signing/") and not n.endswith((".jks", ".password")) for n in names), "Signing material must never enter the APK")
         require("AndroidManifest.xml" in names, "APK manifest absent")
@@ -230,7 +246,7 @@ def verify(apk: Path, badging_file: Path, manifest_file: Path, signature_file: P
         for block in iter(lambda: handle.read(1048576), b""):
             digest.update(block)
     return {
-        "status": "PASS-build-signature-and-static-isolation-only",
+        "status": "PASS-startup-adapter-build-and-static-isolation-only",
         "baseline_commit": BASE,
         "apk": apk.name, "bytes": apk.stat().st_size, "sha256": digest.hexdigest(),
         "package": PACKAGE, "version_code": int(VERSION_CODE), "version_name": VERSION_NAME,
@@ -242,7 +258,11 @@ def verify(apk: Path, badging_file: Path, manifest_file: Path, signature_file: P
         "direct_play_implemented": False,
         "PC_Mirror_release_changed": False,
         "diagnostic_added_network_client_or_Android_permissions": False,
-        "original_GameHub_network_functions_unmodified": True,
+        "original_GameHub_network_functions_unmodified": False,
+        "optional_Mob_startup_push_ID_integration_disabled": True,
+        "no_fake_Mob_classes_policy_grant_auth_or_license_result": True,
+        "Google_login_removed_or_fixed": False,
+        "startup_fix_physical_phone_launch_verified": False,
         "not_tested": ["physical Android installation and side-by-side coexistence", "vendor login or plugin integrity/compatibility",
                        "on-phone proxy callback and pathname reopening", "whole-directory remote filesystem and mmap",
                        "actual PC/USB reads, game execution, saves, latency and performance"],
@@ -255,7 +275,7 @@ def main():
     report = verify(apk, badges, manifest, signature, Path(__file__).with_name("expected-manifest-scope.json"))
     destination = apk.parent / "VERIFICATION-PCPROBE.json"
     destination.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-    print("PASS: signed diagnostic APK package/version/archive/static namespace. Physical coexistence and remote gameplay are NOT verified.")
+    print("PASS: signed startup-fix APK package/version/archive/static namespace. Physical coexistence and remote gameplay are NOT verified.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,64 @@
+{
+  "baseline_commit": "c5513e62961a32800b0948d1225b7fef7f2a664b",
+  "parent_commit": "da87bfcd3ef5b83511ad2b3ec71505cf9c938a2a",
+  "scope": "optional MobPush host integrations only; NOT direct gameplay",
+  "patched_smali": {
+    "smali/im3.smali": {
+      "baseline_sha256": "8b0d0b1081afd864325e40b5038892b88431b773c52e7f8e0017de08c0bbf13e",
+      "patched_sha256": "0483bc4df199fcab3a8249f9b724c9dfaa2962a6145d528f27d9575f8c57b55d"
+    },
+    "smali/q70.smali": {
+      "baseline_sha256": "bf846195f99397e08a73f3a985577cd6b9bdf925ff6bf6830e519a3fa5c90e8b",
+      "patched_sha256": "c29062c250747a38e459f82d6315a85d8ca8c496bbe09a34e8346e1b2150e9a7"
+    },
+    "smali/zf2.smali": {
+      "baseline_sha256": "5513fe1ce0f4cdac055a15378c5e105a297a85f701889ab447bb3e72d4b8f749",
+      "patched_sha256": "c30f297f10b102d542fc265aa7c5e8eff3a0bb929bfa659054edfb35479fc2d8"
+    },
+    "smali_classes4/a4q.smali": {
+      "baseline_sha256": "cd133227ca45b1d82f84e45618bcbc44f040bfdc1a6dd98bb28d02fe131a51e8",
+      "patched_sha256": "e34b1096b43c24436060df49c45b1494e125fe8c15843b44c627122de92fb718"
+    },
+    "smali_classes4/az1.smali": {
+      "baseline_sha256": "7b123352852e297b48a465c78eb05ceaae738b6cfc00bf493a2694c22ee6331d",
+      "patched_sha256": "14795ca962d2e201c933bc898d21ecc0c4a7817ee71ff37ad23dfd0cefe8863a"
+    },
+    "smali_classes4/fsh.smali": {
+      "baseline_sha256": "e160a3b0408ed13942af0e15b98de8a37f7f37e55538cf0518088e5ad62abece",
+      "patched_sha256": "1563c7471da809e5113ed5b3bd16382e87d4a78a95c60026e788c4e6a25ced1a"
+    }
+  },
+  "no_fabricated_SDK_classes_auth_results_or_policy_grant": true,
+  "plugin_contracts_native_signing_and_app_consent_unchanged": true,
+  "disabled_optional_components": [
+    "com.mob.id.MobIDActivity",
+    "com.mob.id.MobIDService",
+    "com.mob.pushsdk.impl.MobLReceiver",
+    "com.mob.pushsdk.impl.MobPushActivity",
+    "com.mob.pushsdk.impl.MobPushJobService",
+    "com.mob.pushsdk.impl.NotifyActionReceiver",
+    "com.mob.pushsdk.plugins.fcm.FCMFireMessagingReceiver",
+    "com.mob.pushsdk.plugins.fcm.FCMFirebaseInstanceIdService",
+    "com.mob.pushsdk.plugins.honor.HonorPushService",
+    "com.mob.pushsdk.plugins.huawei.HuaweiPushService",
+    "com.mob.pushsdk.plugins.huawei.PushHaiWeiRevicer",
+    "com.mob.pushsdk.plugins.meizu.PushMeiZuRevicer",
+    "com.mob.pushsdk.plugins.oppo.CompatibleOppoService",
+    "com.mob.pushsdk.plugins.oppo.OppoService",
+    "com.mob.pushsdk.plugins.vivo.PushVivoReceiver",
+    "com.mob.pushsdk.plugins.xiaomi.PushXiaoMiRevicer"
+  ],
+  "removed_Mob_metadata_names": [
+    "Mob-AppKey",
+    "Mob-AppSecret",
+    "MobPushTag",
+    "com.mob.mobpush.debugLevel",
+    "com.mob.push.meizu.appid",
+    "com.mob.push.meizu.appkey",
+    "com.mob.push.oppo.appkey",
+    "com.mob.push.oppo.appsecret",
+    "com.mob.push.xiaomi.appid",
+    "com.mob.push.xiaomi.appkey",
+    "mob_id_ver"
+  ]
+}
