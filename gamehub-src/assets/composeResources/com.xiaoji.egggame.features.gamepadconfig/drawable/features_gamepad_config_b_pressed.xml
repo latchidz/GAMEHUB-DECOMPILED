@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="42dp"
+    android:height="42dp"
+    android:viewportWidth="42"
+    android:viewportHeight="42">
+    <path android:name="input_accent_fill"
+        android:fillColor="#0073E6"
+        android:pathData="M21,21m-21,0a21,21 0,1 1,42 0a21,21 0,1 1,-42 0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21,21m-19.5,0a19.5,19.5 0,1 1,39 0a19.5,19.5 0,1 1,-39 0"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.7"
+        android:strokeColor="#F2F2F2" />
+    <path android:name="input_on_accent_fill"
+        android:fillColor="#E6E6E6"
+        android:fillType="evenOdd"
+        android:pathData="M25.589,13C26.566,13 27.418,13.335 28.128,14.004C28.839,14.674 29.21,15.497 29.211,16.457V19.183C29.211,19.631 29.118,20.061 28.947,20.476C29.619,21.177 30,21.924 30,22.724V25.521C30,26.494 29.629,27.323 28.918,27.994C28.213,28.666 27.361,29 26.377,29H12V13L25.589,13ZM25.6,16.499C25.308,16.224 24.957,16.087 24.548,16.087H15.164V25.975H25.567C25.968,25.975 26.311,25.841 26.596,25.573C26.838,25.344 26.975,25.07 27.006,24.751L27.012,24.614V23.736C27.012,23.351 26.866,23.021 26.574,22.745C26.282,22.47 25.935,22.331 25.533,22.331H17.989L17.978,22.311L16.445,19.659H24.548L24.839,19.634C25.12,19.585 25.37,19.462 25.589,19.266C25.888,19.005 26.048,18.684 26.07,18.306V17.531C26.048,17.118 25.891,16.774 25.6,16.499Z" />
+</vector>

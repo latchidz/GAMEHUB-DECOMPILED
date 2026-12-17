@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <!-- 由设计稿 16×16 SVG 原样转换：保留图形自带的内边距，Icon 会按 tint 着色，这里的颜色与透明度仅保留设计值。 原 SVG 外层 clip 为整框矩形（空操作），已省略。 -->
+    <path
+        android:pathData="M3.54297 10.1055C3.54308 10.8319 4.11832 11.4207 4.82812 11.4209H11V13H4.82812C3.26622 12.9998 2.00011 11.7039 2 10.1055V8H0L3 5L6 8H3.54297V10.1055Z"
+        android:fillColor="#F2F2F2"
+        android:fillAlpha="0.5" />
+    <path
+        android:pathData="M13 11L10 8H12.457V5.89453C12.4569 5.16809 11.8817 4.57935 11.1719 4.5791H5V3H11.1719C12.7338 3.00025 13.9999 4.29606 14 5.89453V8H16L13 11Z"
+        android:fillColor="#F2F2F2"
+        android:fillAlpha="0.5" />
+</vector>

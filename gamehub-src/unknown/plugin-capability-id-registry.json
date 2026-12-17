@@ -1,0 +1,1038 @@
+{
+  "formatVersion": 1,
+  "baselineId": "pc-bridge-2026-08-12-001",
+  "plugins": [
+    {
+      "id": "com.xiaoji.egggame.plugin.pcengine",
+      "storageKey": "pcengine",
+      "defaultDomain": "PC_ENGINE",
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.egggame.plugin.gamelibrary",
+      "storageKey": "gamelibrary",
+      "defaultDomain": "GAME_LIBRARY",
+      "status": "active"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "com.xiaoji.host.pc-engine-preparation",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.host",
+      "methods": {
+        "2": "prepare"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.host.runtime-info",
+      "major": 1,
+      "owner": "HOST",
+      "methods": {
+        "1": "getSnapshot"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.host.settings",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.host",
+      "methods": {
+        "1": "get",
+        "2": "put",
+        "3": "remove",
+        "4": "compareAndSet",
+        "5": "edit"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.host.navigation",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.host",
+      "methods": {
+        "1": "open"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.host.pc-settings",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.host",
+      "methods": {
+        "1": "consume"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.host.invite",
+      "major": 2,
+      "owner": "com.xiaoji.egggame.plugin.host",
+      "methods": {
+        "1": "getChannels",
+        "2": "createInviteLink"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.pcengine.runtime",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.pcengine",
+      "methods": {
+        "1": "getEngineInfo",
+        "2": "prepareLaunch",
+        "3": "start",
+        "4": "stop",
+        "5": "events",
+        "6": "sendInput",
+        "7": "parseExeIcon",
+        "8": "getCloudSaveContext",
+        "9": "startAndAwaitReady",
+        "10": "getSteamLaunchPreference",
+        "11": "setSteamLaunchPreference",
+        "12": "getSteamRuntimeStatus",
+        "13": "getCompatibilityLayers",
+        "14": "removeCompatibilityLayer",
+        "15": "prepareEnvironment",
+        "16": "executeSteam",
+        "17": "configureSteamGame",
+        "18": "prepareSteamLaunch",
+        "19": "applyCompatibilityConfig",
+        "20": "requestSteamExit",
+        "21": "checkCompatibilityConfig",
+        "22": "getCompatibilityLayerStorage",
+        "23": "deleteGameRuntimeData",
+        "24": "listInstalledGameExtensions",
+        "25": "installGameExtension",
+        "26": "listManagedGameExtensions",
+        "27": "manageGameExtension",
+        "28": "gameCompletion"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.pcengine.mods",
+      "major": 1,
+      "minor": 1,
+      "owner": "com.xiaoji.egggame.plugin.pcengine",
+      "methods": {
+        "1": "getCapabilities",
+        "2": "getStorageInfo",
+        "3": "recover",
+        "4": "install",
+        "5": "setEnabled",
+        "6": "uninstall",
+        "7": "finalizeMutation",
+        "8": "rollbackMutation",
+        "9": "deleteGameStorage",
+        "10": "recoverWithDirectories"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.epic.auth",
+      "major": 2,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "statusSnapshot",
+        "2": "listSessions",
+        "3": "authenticateWithAuthorizationCode",
+        "4": "authenticateWithExchangeCode",
+        "5": "authenticateWithRefreshToken",
+        "6": "validateSession",
+        "7": "selectSession",
+        "8": "removeSession",
+        "9": "clearSessions",
+        "10": "buildLoginPageUrl",
+        "11": "stateChanges",
+        "17": "getDesktopCredentials"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.epic.library",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "listAssets",
+        "2": "listCachedAssets",
+        "3": "syncMetadata",
+        "4": "listInstalled",
+        "5": "getInstalled",
+        "6": "removeInstalled",
+        "7": "getPlaytime",
+        "8": "infoForApp",
+        "9": "getStoreDetails",
+        "10": "verifyInstalledApp",
+        "11": "estimateInstallSizeForApp",
+        "12": "resolveManifestForApp",
+        "13": "analyzeDownloadForApp",
+        "14": "getCatalogOffersByNamespace",
+        "15": "getCatalogOffers",
+        "16": "getCatalogOffersForIdentity",
+        "17": "resolveCatalogOffer",
+        "18": "getAllCachedOfferIds",
+        "19": "isOfferIdOwned",
+        "20": "resolveAppNameByIdentifiers",
+        "21": "resolveSlugByAppName"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.epic.download",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "setDownloadLimits",
+        "2": "createJob",
+        "3": "startJob",
+        "4": "observeJob",
+        "5": "pauseJob",
+        "6": "resumeJob",
+        "7": "cancelJob",
+        "8": "getJob",
+        "9": "listJobs",
+        "10": "recoverInterruptedJobs",
+        "11": "deleteJob",
+        "12": "cleanupLocalCache"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.epic.cloud",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "listCloudSaves",
+        "2": "downloadCloudSaves",
+        "3": "uploadCloudSaves",
+        "4": "syncCloudSaves",
+        "5": "cleanupCloudSaves"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.epic.launch",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "prepareLaunch",
+        "2": "activateApp",
+        "3": "resolveEosOverlay",
+        "4": "downloadEosOverlay",
+        "5": "removeEosOverlay",
+        "6": "createLaunchGrant",
+        "7": "redeemLaunchGrant",
+        "8": "revokeLaunchGrant"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.gog.auth",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "beginWebLogin",
+        "2": "loginWithAuthorizationCode",
+        "3": "loginWithRefreshToken",
+        "4": "sessionStatus",
+        "5": "logout",
+        "6": "persona",
+        "7": "setNetworkStatus",
+        "8": "sessionEvents",
+        "9": "tokenRefreshedEvents",
+        "10": "cancelWebLogin",
+        "11": "getDesktopCredentials"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.gog.library",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "ownedProductIds",
+        "2": "galaxyLibrary",
+        "3": "productDetails",
+        "4": "getInstalled",
+        "5": "listInstalled"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.gog.download",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "preflightInstall",
+        "2": "createInstallTask",
+        "3": "startInstall",
+        "4": "startTask",
+        "5": "getTask",
+        "6": "listTasks",
+        "7": "pauseTask",
+        "8": "resumeTask",
+        "9": "cancelTask",
+        "10": "removeTask",
+        "11": "recoverTasks",
+        "12": "removeInstalled",
+        "13": "downloadTaskEvents"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.gog.launch",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "launchOptions"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.profile",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "snapshot",
+        "2": "snapshots",
+        "3": "refresh",
+        "4": "logout",
+        "5": "relogin",
+        "6": "friendMessageNotices",
+        "7": "friendMessagePreviews",
+        "8": "recoverSession",
+        "9": "deferSession"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.product-keys",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "activate"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.session",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "ensureReady",
+        "2": "ensureReadyForDownload"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.account-transfer",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "currentAccount",
+        "2": "loginWithToken"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.content",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "query",
+        "2": "changes"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.host.steam-business",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.host",
+      "methods": {
+        "1": "state",
+        "2": "games",
+        "3": "covers",
+        "4": "lookupGame",
+        "5": "isImported",
+        "6": "importNativeInstallation",
+        "7": "openPcSettings",
+        "8": "removalInvalidations",
+        "9": "importNativeDownload",
+        "10": "markImportedAppInstalled",
+        "11": "activeOwner",
+        "12": "openHome",
+        "13": "recordGameStarted",
+        "14": "contentPreparation",
+        "15": "reconcileImportedInstallation",
+        "16": "removeUninstalledSteamApp",
+        "17": "trackUiEvent",
+        "18": "recordsChanged",
+        "21": "isChinaRegion",
+        "22": "launchLocalGame"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.library",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "status",
+        "2": "snapshots",
+        "3": "read",
+        "4": "refresh",
+        "5": "stats",
+        "6": "cacheEvents",
+        "7": "invalidations",
+        "8": "localGameStates",
+        "9": "refreshLocalGames",
+        "10": "setLocalGameVisible",
+        "11": "setLocalGameTakeover",
+        "12": "launchLocalGame"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.downloads",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "observe",
+        "2": "list",
+        "3": "get",
+        "4": "recover",
+        "5": "install",
+        "6": "update",
+        "7": "verify",
+        "8": "pause",
+        "9": "resume",
+        "10": "cancel",
+        "11": "remove",
+        "12": "clearTask",
+        "13": "clearInstall",
+        "14": "downloadRoot",
+        "15": "limits",
+        "16": "startDownloadUpdate",
+        "17": "resumeExisting",
+        "18": "observeCompletedHistory",
+        "19": "registerLibraryRoot"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.ui",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "openSteamGame",
+        "2": "openSteamPurchasePage",
+        "3": "openSteamDownloadPageInBrowser",
+        "4": "restoreSteamLaunch",
+        "5": "getNetworkAccelerationStatus",
+        "6": "showSlowLoadPrompt",
+        "7": "handleMemoryAction"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.community",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "observeCloudStatus",
+        "2": "getAchievements",
+        "3": "queryWorkshop",
+        "4": "subscribedWorkshop",
+        "5": "workshopDetails",
+        "6": "subscribeWorkshop",
+        "7": "unsubscribeWorkshop",
+        "8": "voteWorkshop",
+        "9": "readAchievements",
+        "10": "readWorkshopQuery",
+        "11": "readWorkshopSubscriptions",
+        "12": "readWorkshopDetails",
+        "13": "readSnapshotPage",
+        "14": "closeReadSnapshot"
+      },
+      "status": "active"
+    },
+    {
+      "id": "com.xiaoji.steamclient.app-query",
+      "major": 1,
+      "owner": "com.xiaoji.egggame.plugin.gamelibrary",
+      "methods": {
+        "1": "identity",
+        "2": "canUseClient",
+        "3": "launchContext",
+        "4": "launchFilePath",
+        "5": "launchInfo",
+        "6": "launchOptions",
+        "7": "appInfo",
+        "8": "dlcs",
+        "9": "downloadPlan",
+        "10": "branchPreference",
+        "11": "setBranchPreference",
+        "12": "clearBranchPreference",
+        "13": "branchProfile",
+        "14": "applyBranch",
+        "15": "addFreeLicense",
+        "16": "updateAvailability",
+        "17": "updatePreflight",
+        "18": "updatePreflightCurrent",
+        "19": "submitUpdate",
+        "20": "updateInfo",
+        "21": "uninstallTarget",
+        "22": "uninstallConfirmed",
+        "23": "uninstall",
+        "24": "uninstallNeedsPermission",
+        "25": "friendAvatar",
+        "26": "branchPreferenceChanges",
+        "27": "getGameInstallDirectory",
+        "28": "appDisplayName",
+        "29": "isFreeGame",
+        "30": "supportsCloud",
+        "31": "addFreePackageLicense"
+      },
+      "status": "active"
+    }
+  ],
+  "permissions": [
+    {
+      "id": "com.xiaoji.host.runtime-info.read",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "读取 Host Runtime Info 快照；生产授予面仅 PC 插件，Testing fixture 由隔离 policy 单独授予，运行时仍由 Host BridgePolicy 与 Broker-stamped origin chain 双重校验"
+    },
+    {
+      "id": "com.xiaoji.host.settings.read",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine",
+        "com.xiaoji.egggame.plugin.gamelibrary"
+      ],
+      "purpose": "读取受限 Host 设置（host-settings-capability-allowlist.json 定义的最小权限）"
+    },
+    {
+      "id": "com.xiaoji.host.settings.write",
+      "grantedTo": [],
+      "purpose": "写入受限 Host 设置（ACL 面已冻结；当前 allowlist 无写用例，写路径移至 PC 私有/Steam Owner 存储）"
+    },
+    {
+      "id": "com.xiaoji.host.navigation.open",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "PC 插件导航到受限 Host 目的地（host-navigation-capability-allowlist.json 定义）"
+    },
+    {
+      "id": "com.xiaoji.host.pc-settings.consume",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "PC 插件通过一次性 opaque requestId 获取 Host 创建的设置启动请求；业务载荷不再进入 Activity Intent"
+    },
+    {
+      "id": "com.xiaoji.host.invite.read",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "PC 插件读取 Host-owned 社交邀请渠道配置；只返回稳定渠道 ID，不读取 Steam Auth 或插件私有状态"
+    },
+    {
+      "id": "com.xiaoji.host.invite.create",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "PC 插件请求 Host 创建服务端签名邀请链接；Host 从自身登录/Steam 选择状态推导邀请人身份"
+    },
+    {
+      "id": "com.xiaoji.host.pc-engine-preparation.ensure",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.gamelibrary"
+      ],
+      "purpose": "Game Library 请求 MAIN 经既有 PC Provider 准备安装/进程；不创建游戏会话，不转移安装权限"
+    },
+    {
+      "id": "com.xiaoji.pcengine.runtime.read",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.gamelibrary"
+      ],
+      "purpose": "Host PC policy 允许 MAIN 只读调用；Game Library 仅允许 Steam 所需 getEngineInfo，不开放其他读取方法"
+    },
+    {
+      "id": "com.xiaoji.pcengine.runtime.control",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.gamelibrary"
+      ],
+      "purpose": "Host PC policy 允许 MAIN 控制；Game Library 仅开放 Steam 准备、命令执行、输入服务配置与停止，不开放通用启动、输入或 MOD 控制；非幂等禁止自动重试"
+    },
+    {
+      "id": "com.xiaoji.pcengine.mods.read",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "读取 PC MOD 能力与受限存储状态"
+    },
+    {
+      "id": "com.xiaoji.pcengine.mods.mutate",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "执行 MOD 安装、开关、卸载、恢复和事务提交/回滚"
+    },
+    {
+      "id": "com.xiaoji.epic.auth.read",
+      "grantedTo": [],
+      "purpose": "Epic 会话状态、账号列表与状态流只读"
+    },
+    {
+      "id": "com.xiaoji.epic.auth.manage",
+      "grantedTo": [],
+      "purpose": "Epic 登录、验证、切换、移除与清理；授权码和 refresh token 为 Secret"
+    },
+    {
+      "id": "com.xiaoji.epic.auth.desktop-transfer",
+      "grantedTo": [],
+      "purpose": "仅直接 Host 的桌面扫码授权；Game Library 内密封 Steam/Epic 凭据，只返回摘要与 HPKE 密文"
+    },
+    {
+      "id": "com.xiaoji.epic.library.read",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "Epic 资产、元数据、安装状态、Offer、Playtime、Manifest 与下载分析只读"
+    },
+    {
+      "id": "com.xiaoji.epic.library.manage",
+      "grantedTo": [],
+      "purpose": "Epic 元数据同步、安装状态移除与校验"
+    },
+    {
+      "id": "com.xiaoji.epic.download.read",
+      "grantedTo": [],
+      "purpose": "Epic Native 下载任务快照与有界事件流只读"
+    },
+    {
+      "id": "com.xiaoji.epic.download.manage",
+      "grantedTo": [],
+      "purpose": "Epic 下载限速、创建、启动、暂停、恢复、取消、清理与中断恢复"
+    },
+    {
+      "id": "com.xiaoji.epic.cloud.read",
+      "grantedTo": [],
+      "purpose": "Epic 云存档清单只读；文件仅通过受限资源标识交接"
+    },
+    {
+      "id": "com.xiaoji.epic.cloud.manage",
+      "grantedTo": [],
+      "purpose": "Epic 云存档上传、下载、同步与清理"
+    },
+    {
+      "id": "com.xiaoji.epic.launch.prepare",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "Epic 启动准备与 EOS Overlay 解析；不返回插件私有绝对路径"
+    },
+    {
+      "id": "com.xiaoji.epic.launch.manage",
+      "grantedTo": [],
+      "purpose": "Epic 第三方商店激活、EOS Overlay 变更与 Host 撤销 launch grant"
+    },
+    {
+      "id": "com.xiaoji.epic.launch.redeem",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "purpose": "PC 插件直接兑换或撤销短期单次 Epic launch grant；材料字段为 Secret"
+    },
+    {
+      "id": "com.xiaoji.gog.auth.read",
+      "grantedTo": [],
+      "purpose": "GOG 会话状态、persona 与登录/ Token 刷新事件流只读"
+    },
+    {
+      "id": "com.xiaoji.gog.auth.desktop-transfer",
+      "grantedTo": [],
+      "purpose": "仅直接 Host 的桌面扫码授权；Game Library 内读取 GOG 凭据并经既有 HPKE 传输，不向其他插件授权"
+    },
+    {
+      "id": "com.xiaoji.gog.auth.manage",
+      "grantedTo": [],
+      "purpose": "GOG Web 登录、授权码/refresh token 登录、登出与网络状态上报；凭证字段为 Secret"
+    },
+    {
+      "id": "com.xiaoji.gog.library.read",
+      "grantedTo": [],
+      "purpose": "GOG 拥有列表、Galaxy 库、商品详情与安装状态只读"
+    },
+    {
+      "id": "com.xiaoji.gog.download.read",
+      "grantedTo": [],
+      "purpose": "GOG 下载预检、任务快照与任务事件流只读"
+    },
+    {
+      "id": "com.xiaoji.gog.download.control",
+      "grantedTo": [],
+      "purpose": "GOG 下载任务创建、启动、暂停、恢复、取消、移除、恢复与内容卸载；非幂等禁止自动重试"
+    },
+    {
+      "id": "com.xiaoji.gog.launch.read",
+      "grantedTo": [],
+      "purpose": "GOG 启动参数解析只读；不返回插件私有绝对路径"
+    },
+    {
+      "id": "com.xiaoji.steamclient.profile.read",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only SteamSir profile projection; no native credentials or private paths"
+    },
+    {
+      "id": "com.xiaoji.steamclient.profile.control",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only expected-account logout; never automatically retried"
+    },
+    {
+      "id": "com.xiaoji.steamclient.product-keys.activate",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only single-attempt product-key activation for the explicitly confirmed Steam identity; code and transaction identity are Secret"
+    },
+    {
+      "id": "com.xiaoji.steamclient.session.read",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only bounded readiness for an expected Steam identity; no credentials or plugin exception objects cross the transport"
+    },
+    {
+      "id": "com.xiaoji.steamclient.account-transfer.read",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only current-account credentials for explicitly requested desktop login transfer; expected identity fenced, Secret payload, never granted to PC or other plugins"
+    },
+    {
+      "id": "com.xiaoji.steamclient.account-transfer.token-login",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only developer-page sign-in with an account name and refresh token the caller already holds; available in debug and release builds, Secret payload, never granted to PC or other plugins"
+    },
+    {
+      "id": "com.xiaoji.steamclient.content.read",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Read Native-owned local installation status and invalidations independently of account login; no content mutations"
+    },
+    {
+      "id": "com.xiaoji.host.steam-business.read",
+      "grantedTo": [
+        "host",
+        "com.xiaoji.egggame.plugin.gamelibrary"
+      ],
+      "purpose": "Game Library 通过 MAIN 读取当前用户、语言和游戏库投影；host 仅作为 lookupGame 嵌套查询的来源参与方，逐方法 ACL 与活动 Owner 会话仍限制实际访问，不直接打开宿主 Room"
+    },
+    {
+      "id": "com.xiaoji.host.steam-business.import",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.gamelibrary"
+      ],
+      "purpose": "Game Library 请求 MAIN 原子登记已安装的 Steam 游戏，不传凭据"
+    },
+    {
+      "id": "com.xiaoji.host.steam-business.navigate",
+      "grantedTo": [
+        "com.xiaoji.egggame.plugin.gamelibrary"
+      ],
+      "purpose": "Game Library 请求 MAIN 打开宿主 Home，或根据真实库记录打开 PC 设置并保留 Steam 返回目标"
+    },
+    {
+      "id": "com.xiaoji.steamclient.library.read",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only Native account library/status/metadata/ownership reads and cache refresh; no credentials, downloads or launch control; never granted to PC or other plugins"
+    },
+    {
+      "id": "com.xiaoji.steamclient.library.local-games.control",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only Steam shortcut sync, visibility and launch takeover for one explicitly selected imported GameHub game; never automatically retried"
+    },
+    {
+      "id": "com.xiaoji.steamclient.downloads.read",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Native download snapshots and stable content locations; unavailable mirrors never authorize deletion"
+    },
+    {
+      "id": "com.xiaoji.steamclient.downloads.control",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Single-submission Native task and content control fenced by exact Owner/account generation; never automatically retried"
+    },
+    {
+      "id": "com.xiaoji.steamclient.ui.control",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Host-only Native Steam presentation handoff and current network acceleration status; no arbitrary navigation payload or external caller"
+    },
+    {
+      "id": "com.xiaoji.steamclient.community.read",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Native cloud status, achievements and complete bounded Workshop projections; no filesystem inference"
+    },
+    {
+      "id": "com.xiaoji.steamclient.community.control",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Single-submission Native Workshop subscription and vote control; never automatically retried"
+    },
+    {
+      "id": "com.xiaoji.steamclient.app-query.read",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Exact Native app/branch/update/content queries and local preference reads with account-appropriate identity fencing"
+    },
+    {
+      "id": "com.xiaoji.steamclient.app-query.control",
+      "grantedTo": [
+        "host"
+      ],
+      "purpose": "Single-submission Native branch/license/update/uninstall operations with opaque confirmations and exact Owner/account fences"
+    }
+  ],
+  "tombstones": [
+    {
+      "id": "com.xiaoji.egggame.plugin.steam",
+      "kind": "plugin",
+      "reason": "Steam container replaced by Game Library"
+    },
+    {
+      "id": "com.xiaoji.host.steam-launch-grant",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.auth",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.session",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.library",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.apps",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.download",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.cloud",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.workshop",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.friends",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.profile",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.steam.launch-context",
+      "kind": "capability",
+      "reason": "SteamSir native client replaces SteamKit provider"
+    },
+    {
+      "id": "com.xiaoji.host.invite.steam-friends.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.host.invite.steam-friends.send",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.host.steam-launch-grant.reissue",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.auth.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.auth.manage",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.session.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.session.control",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.library.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.apps.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.apps.manage",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.apps.activate",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.download.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.download.control",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.cloud.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.cloud.sync",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.workshop.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.workshop.write",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.friends.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.friends.write",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.profile.read",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.steam.launch-context.grant",
+      "kind": "permission",
+      "reason": "Retired SteamKit bridge"
+    },
+    {
+      "id": "com.xiaoji.host.pc-engine-preparation#1",
+      "kind": "method",
+      "reason": "Retired unary ensureReady; replaced by the origin-aware prepare stream"
+    },
+    {
+      "id": "com.xiaoji.host.invite#3",
+      "kind": "method",
+      "reason": "Retired getSteamFriendsStatus; SteamSir replaces SteamKit ownership"
+    },
+    {
+      "id": "com.xiaoji.host.invite#4",
+      "kind": "method",
+      "reason": "Retired getSteamFriends; SteamSir replaces SteamKit ownership"
+    },
+    {
+      "id": "com.xiaoji.host.invite#5",
+      "kind": "method",
+      "reason": "Retired inviteSteamFriendToLobby; SteamSir replaces SteamKit ownership"
+    },
+    {
+      "id": "com.xiaoji.host.invite#6",
+      "kind": "method",
+      "reason": "Retired inviteSteamFriendToGame; SteamSir replaces SteamKit ownership"
+    },
+    {
+      "id": "com.xiaoji.epic.auth#12",
+      "kind": "method",
+      "reason": "Retired prepareDesktopTransferSnapshot; SteamSir replaces SteamKit ownership"
+    },
+    {
+      "id": "com.xiaoji.epic.auth#13",
+      "kind": "method",
+      "reason": "Retired validateDesktopTransferSnapshot; SteamSir replaces SteamKit ownership"
+    },
+    {
+      "id": "com.xiaoji.epic.auth#14",
+      "kind": "method",
+      "reason": "Retired sealDesktopTransfer; SteamSir replaces SteamKit ownership"
+    },
+    {
+      "id": "com.xiaoji.epic.auth#15",
+      "kind": "method",
+      "reason": "Retired readDesktopTransferChunk; SteamSir replaces SteamKit ownership"
+    },
+    {
+      "id": "com.xiaoji.epic.auth#16",
+      "kind": "method",
+      "reason": "Retired releaseDesktopTransfer; SteamSir replaces SteamKit ownership"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="22dp"
+    android:height="22dp"
+    android:viewportWidth="22"
+    android:viewportHeight="22">
+    <path
+        android:pathData="M13.6631,3.80078L13.8867,4.03027L14.208,4.02637L18.0186,3.98047L17.9736,7.79199L17.9697,8.11328L18.1992,8.33691L20.9258,11L18.1992,13.6631L17.9697,13.8867L17.9736,14.208L18.0186,18.0186L14.208,17.9736L13.8867,17.9697L13.6631,18.1992L11,20.9258L8.33691,18.1992L8.11328,17.9697L7.79199,17.9736L3.98047,18.0186L4.02637,14.208L4.03027,13.8867L3.80078,13.6631L1.07324,11L3.80078,8.33691L4.03027,8.11328L4.02637,7.79199L3.98047,3.98047L7.79199,4.02637L8.11328,4.03027L8.33691,3.80078L11,1.07324L13.6631,3.80078Z"
+        android:strokeWidth="1.5">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="11"
+                android:startY="0"
+                android:endX="11"
+                android:endY="22">
+                <item
+                    android:offset="0"
+                    android:color="#FFFFD68E" />
+                <item
+                    android:offset="1"
+                    android:color="#FFCB902A" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="11"
+                android:startY="0"
+                android:endX="11"
+                android:endY="22">
+                <item
+                    android:offset="0"
+                    android:color="#FFFFF5E8" />
+                <item
+                    android:offset="1"
+                    android:color="#FFFFC676" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10.1722,15V8.62092L8,9.52026V8.01438L10.5166,7H12V15H10.1722Z" />
+</vector>

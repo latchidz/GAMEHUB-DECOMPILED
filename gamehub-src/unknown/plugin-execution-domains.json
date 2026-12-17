@@ -1,0 +1,117 @@
+{
+  "formatVersion": 1,
+  "baselineId": "pc-bridge-2026-08-12-001",
+  "domains": [
+    {
+      "id": "MAIN",
+      "androidProcess": null,
+      "purpose": "宿主主进程：Broker、Host Provider、业务 UI 与编排",
+      "manifestComponent": "com.xiaoji.egggame",
+      "manifestState": "actual",
+      "supportsNative": false,
+      "sharedFailureDomain": false,
+      "allowsRegistryMutation": false,
+      "drainTimeoutSeconds": 10,
+      "maxPlugins": 0,
+      "allowedPluginIds": [],
+      "requiredStartupLevel": "app"
+    },
+    {
+      "id": "INSTALLER",
+      "androidProcess": ":plugininstaller",
+      "purpose": "唯一 Installation Authority：registry/journal/制品事务写入；不加载业务 Provider",
+      "manifestComponent": "com.xiaoji.egggame.plugin.manager.runtime.PluginInstallationAuthorityService",
+      "manifestState": "actual",
+      "supportsNative": false,
+      "sharedFailureDomain": false,
+      "allowsRegistryMutation": true,
+      "drainTimeoutSeconds": 10,
+      "maxPlugins": 0,
+      "allowedPluginIds": [],
+      "requiredStartupLevel": "installer"
+    },
+    {
+      "id": "PC_ENGINE",
+      "androidProcess": ":pcengine",
+      "purpose": "只加载 PC 插件：PC Loader/Endpoint、Wine/PC Native Owner；独立 PID/故障域",
+      "manifestComponent": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginHostService",
+      "manifestState": "actual",
+      "supportsNative": true,
+      "sharedFailureDomain": false,
+      "allowsRegistryMutation": false,
+      "drainTimeoutSeconds": 10,
+      "maxPlugins": 1,
+      "allowedPluginIds": [
+        "com.xiaoji.egggame.plugin.pcengine"
+      ],
+      "requiredStartupLevel": "plugin",
+      "processSlots": [
+        {
+          "slot": "A",
+          "androidProcess": ":pcengine",
+          "manifestComponent": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginHostService",
+          "activities": {
+            "primary": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginHostActivity",
+            "settings": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginSettingsHostActivity",
+            "extensionDetail": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginExtensionDetailHostActivity",
+            "recommendation": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginRecommendationHostActivity",
+            "dependencyInstall": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginDependencyInstallHostActivity"
+          }
+        },
+        {
+          "slot": "B",
+          "androidProcess": ":pcengine_b",
+          "manifestComponent": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginHostServiceB",
+          "activities": {
+            "primary": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginHostActivityB",
+            "settings": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginSettingsHostActivityB",
+            "extensionDetail": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginExtensionDetailHostActivityB",
+            "recommendation": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginRecommendationHostActivityB",
+            "dependencyInstall": "com.xiaoji.egggame.plugin.pcengine.host.PcEnginePluginDependencyInstallHostActivityB"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GAME_LIBRARY",
+      "androidProcess": ":gamelibrary",
+      "purpose": "只加载 Game Library 插件：Steam + Epic Loader/Endpoint、Native/会话/下载/Cloud/Workshop/Friends/Launch Owner；独立 PID/故障域",
+      "manifestComponent": "com.xiaoji.egggame.plugin.gamelibrary.host.GameLibraryPluginHostService",
+      "manifestState": "actual",
+      "supportsNative": true,
+      "sharedFailureDomain": false,
+      "allowsRegistryMutation": false,
+      "drainTimeoutSeconds": 10,
+      "maxPlugins": 1,
+      "allowedPluginIds": [
+        "com.xiaoji.egggame.plugin.gamelibrary"
+      ],
+      "requiredStartupLevel": "plugin",
+      "processSlots": [
+        {
+          "slot": "A",
+          "androidProcess": ":gamelibrary",
+          "manifestComponent": "com.xiaoji.egggame.plugin.gamelibrary.host.GameLibraryPluginHostService",
+          "activities": {
+            "primary": "com.xiaoji.egggame.plugin.gamelibrary.host.GameLibrarySteamHostActivity"
+          },
+          "nativeServices": {
+            "1": "com.xiaoji.egggame.plugin.gamelibrary.host.GameLibrarySteamRuntimeService",
+            "2": "com.xiaoji.egggame.plugin.gamelibrary.host.GameLibrarySteamOverlayRuntimeService",
+            "3": "com.xiaoji.egggame.plugin.gamelibrary.host.GameLibrarySteamOverlayControlService"
+          },
+          "ownerServices": {
+            "4": "com.xiaoji.egggame.plugin.gamelibrary.host.GameLibrarySteamOverlayHostService",
+            "5": "com.xiaoji.egggame.plugin.gamelibrary.host.GameLibrarySteamGameTransportService"
+          }
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "lifecyclePolicy": "PC_ENGINE 保持 A/B；GAME_LIBRARY 仅 A，冷加载选版，本轮固定。复用槽前确认 Owner 及 Native 子进程死亡，分配新 generation。两插件独立更新恢复。",
+    "allowlistDiscipline": "每个业务 Domain 只加载自身 allowlist 内的 plugin ID；registry 中任何域外 enabled plugin 必须在其 ClassLoader、资源或 Native 创建前拒绝；禁止无筛选 loadEnabledPlugins()（INV-13）。",
+    "mutations": "只有 INSTALLER 允许 registry/journal mutation，且必须是跨进程唯一 writer（OS lock + durable commit，INV-03/05）。"
+  },
+  "tombstones": []
+}

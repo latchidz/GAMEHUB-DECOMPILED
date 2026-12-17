@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  回复（评论气泡）。与同菜单的复制/删除/举报图标同规格：18×18 画布、描边 1.4、圆角 2.0，
+  描边中线 2.5~15.5（实绘范围 1.8~16.2，与复制图标逐像素对齐，两项相邻不会一粗一细）。
+  气泡尾巴沿用信息流评论图标的形制：左边线向下延伸出尖角，而不是另挂一个三角。
+  颜色由 Icon(tint=contentColor) 覆盖，此处取值仅为预览用；**不要加 fillAlpha** ——
+  信息流那版 16×16 图标带 fillAlpha=0.5（未选中态设计值），而 tint 不会覆盖 alpha，
+  放进菜单会比同排图标淡一档，这也是本图标单独存在的原因。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="18dp"
+    android:viewportWidth="18"
+    android:viewportHeight="18">
+    <path
+        android:pathData="M4.5,2.5 L13.5,2.5 A2,2 0 0 1 15.5,4.5 L15.5,9.5 A2,2 0 0 1 13.5,11.5 L6,11.5 L2.5,15.5 L2.5,4.5 A2,2 0 0 1 4.5,2.5 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#E6E6E6"
+        android:strokeWidth="1.4"
+        android:strokeLineJoin="round" />
+</vector>

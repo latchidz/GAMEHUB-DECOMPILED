@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 发帖挂载区「+」，转自 Figma 76296:2359。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#F2F2F2"
+        android:fillAlpha="0.5"
+        android:pathData="M13.5,10.5H22V13.5H13.5V22H10.5V13.5H2V10.5H10.5V2H13.5V10.5Z" />
+</vector>

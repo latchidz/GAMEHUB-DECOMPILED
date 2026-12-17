@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figma 110489:7705: glyph coordinates in the original 20x20 button. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:fillColor="#E6E6E6"
+        android:pathData="M12.9592 9.136V10.384H7.03919V9.136H12.9592Z" />
+</vector>

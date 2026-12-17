@@ -1,0 +1,14 @@
+version:0
+string|common_mediapreview_back|QmFjaw==
+string|common_mediapreview_image_error|RmFpbGVkIHRvIGxvYWQgaW1hZ2U=
+string|common_mediapreview_next|TmV4dA==
+string|common_mediapreview_original_load_failure|RmFpbGVkIHRvIGxvYWQgb3JpZ2luYWwgaW1hZ2UuIFBsZWFzZSB0cnkgYWdhaW4gbGF0ZXIu
+string|common_mediapreview_pause|UGF1c2U=
+string|common_mediapreview_play|UGxheQ==
+string|common_mediapreview_prev|UHJldmlvdXM=
+string|common_mediapreview_save_failure|RmFpbGVkIHRvIHNhdmU=
+string|common_mediapreview_save_success|U2F2ZWQgdG8gZ2FsbGVyeQ==
+string|common_mediapreview_save|U2F2ZQ==
+string|common_mediapreview_video_error|RmFpbGVkIHRvIGxvYWQgdmlkZW8uIFRhcCB0byByZXRyeS4=
+string|common_mediapreview_video_placeholder|VmlkZW8gcHJldmlldyBjb21pbmcgc29vbg==
+string|common_mediapreview_view_original|VmlldyBvcmlnaW5hbA==

@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="70dp"
+    android:height="50dp"
+    android:viewportWidth="70"
+    android:viewportHeight="50">
+    <!-- 上半区域 (LB) 按下态填充 -->
+    <path android:name="input_accent_fill"
+        android:fillColor="#1BA1E4"
+        android:strokeColor="#E6E6E6"
+        android:strokeWidth="0.5"
+        android:pathData="M47.7246 6.25H16.6094C13.5459 6.25017 11.0207 8.65224 10.8672 11.7119L10.3555 21.9121C10.3053 22.9117 11.1018 23.7498 12.1025 23.75H63.6182C64.7057 23.75 65.5299 22.7684 65.3418 21.6973L65.207 20.9297C63.7162 12.4411 56.3431 6.25005 47.7246 6.25Z"/>
+</vector>

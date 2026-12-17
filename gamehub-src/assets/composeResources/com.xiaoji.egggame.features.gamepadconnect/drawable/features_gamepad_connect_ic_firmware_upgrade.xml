@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 占位图标：固件升级（上传/升级箭头） -->
+    <path
+        android:fillColor="#E6E6E6"
+        android:pathData="M9,16H15V10H19L12,3L5,10H9V16ZM5,18H19V20H5V18Z" />
+</vector>

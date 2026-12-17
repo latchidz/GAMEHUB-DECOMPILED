@@ -1,0 +1,82 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="270dp"
+    android:height="122dp"
+    android:viewportWidth="270"
+    android:viewportHeight="122">
+
+    <!-- 手柄外轮廓 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M68.874,1H201.126C221.162,1.00017 238.784,14.2474 244.353,33.4941L256.864,76.7373C263.273,98.8886 246.651,121 223.592,121C216.07,121 208.752,118.552 202.745,114.024L183.613,99.6055C179.971,96.8607 175.534,95.376 170.974,95.376H99.0264C94.4659,95.376 90.0287,96.8607 86.3867,99.6055L67.2549,114.024C61.2479,118.552 53.9301,121 46.4082,121C23.3485,121 6.72717,98.8886 13.1357,76.7373L25.6475,33.4941C31.2158,14.2474 48.838,1.00018 68.874,1Z" />
+
+    <!-- 左摇杆外圈 r=16 stroke-width=2 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M55,36m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <!-- 左摇杆内圈 r=12 stroke-width=1 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M55,36m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+
+    <!-- 右摇杆外圈 r=16 stroke-width=2 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M205,78m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <!-- 右摇杆内圈 r=12 stroke-width=1 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M205,78m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+
+    <!-- ABXY: 下（A） cx=214 cy=48 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M214,42C217.314,42 220,44.6863 220,48C220,51.3137 217.314,54 214,54C210.686,54 208,51.3137 208,48C208,44.6863 210.686,42 214,42Z" />
+    <!-- ABXY: 左（X） cx=202 cy=36 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M202,30C205.314,30 208,32.6863 208,36C208,39.3137 205.314,42 202,42C198.686,42 196,39.3137 196,36C196,32.6863 198.686,30 202,30Z" />
+    <!-- ABXY: 右（B） cx=226 cy=36 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M226,30C229.314,30 232,32.6863 232,36C232,39.3137 229.314,42 226,42C222.686,42 220,39.3137 220,36C220,32.6863 222.686,30 226,30Z" />
+    <!-- ABXY: 上（Y） cx=214 cy=24 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M214,18C217.314,18 220,20.6863 220,24C220,27.3137 217.314,30 214,30C210.686,30 208,27.3137 208,24C208,20.6863 210.686,18 214,18Z" />
+
+    <!-- 十字键 -->
+    <path
+        android:strokeAlpha="0.15"
+        android:strokeColor="#F2F2F2"
+        android:strokeWidth="2"
+        android:strokeMiterLimit="4.13357"
+        android:fillColor="#00000000"
+        android:pathData="M71,72H78C79.6569,72 81,73.3431 81,75V81C81,82.6569 79.6569,84 78,84H71V91C71,92.6569 69.6569,94 68,94H62C60.3431,94 59,92.6569 59,91V84H52C50.3431,84 49,82.6569 49,81V75C49,73.3431 50.3431,72 52,72H59V65C59,63.3431 60.3431,62 62,62H68C69.6569,62 71,63.3431 71,65V72Z" />
+</vector>

@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="40dp"
+    android:viewportWidth="80"
+    android:viewportHeight="40">
+    <path android:name="input_accent_fill"
+        android:fillColor="#0073E6"
+        android:pathData="M0,16C0,7.163 7.163,0 16,0H72C76.418,0 80,3.582 80,8V32C80,36.418 76.418,40 72,40H8C3.582,40 0,36.418 0,32V16Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M16,1.5H72C75.59,1.5 78.5,4.41 78.5,8V32C78.5,35.59 75.59,38.5 72,38.5H8C4.41,38.5 1.5,35.59 1.5,32V16C1.5,7.992 7.992,1.5 16,1.5Z"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.7"
+        android:strokeColor="#F2F2F2" />
+    <path android:name="input_on_accent_fill"
+        android:fillColor="#E6E6E6"
+        android:pathData="M31.468,27V14.317H34.693V24.407H40.081V27H31.468ZM43.772,27V17.227H43.614L40.547,19.292V16.515L43.772,14.317H46.998V27H43.772Z" />
+</vector>

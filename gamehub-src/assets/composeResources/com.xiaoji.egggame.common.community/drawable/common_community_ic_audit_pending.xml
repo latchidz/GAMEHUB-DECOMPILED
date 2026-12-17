@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="42dp"
+    android:height="42dp"
+    android:viewportWidth="42"
+    android:viewportHeight="42">
+  <path
+      android:pathData="M28.0669 28.4707C29.0449 30.4557 28.979 32.7391 27.7593 34.7207H14.2368C13.0131 32.7391 12.9453 30.4559 13.9233 28.4707H28.0669ZM28.5386 12.2207C28.2072 13.5376 27.4623 14.7874 26.2847 15.8115L22.2222 19.3477C21.7846 19.7303 21.5292 20.2223 21.4663 20.7344H20.521C20.4581 20.2223 20.2026 19.7303 19.7651 19.3477H19.7642L15.7026 15.8115C14.525 14.7874 13.7802 13.5376 13.4487 12.2207H28.5386Z">
+    <aapt:attr name="android:fillColor">
+      <gradient android:type="linear"
+          android:startX="20.9956" android:startY="11.9707"
+          android:endX="20.9956" android:endY="34.9707">
+        <item android:offset="0" android:color="#66FFFFFF"/>
+        <item android:offset="1" android:color="#33FFFFFF"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+  <path
+      android:fillType="evenOdd"
+      android:pathData="M11.0623 6H8V3H34V6H30.9295C32.9479 9.88182 32.0683 14.4736 28.5636 17.5789L24.7359 20.9705L28.5636 24.3586C32.0866 27.4801 32.957 32.1008 30.8977 36H34V39H8V36H11.0932C9.03444 32.103 9.90492 27.4799 13.4277 24.3586L17.2554 20.9705L13.4277 17.5789C9.9227 14.4734 9.04329 9.884 11.0623 6ZM14.738 16.4262C11.578 13.6276 10.9503 9.4011 13.1355 6H28.8597C31.045 9.40134 30.4173 13.6311 27.2573 16.4297L23.1239 20.0911C22.5799 20.5711 22.5799 21.3594 23.1239 21.8499L27.2573 25.5078C30.4357 28.3227 31.0522 32.5855 28.8213 36H13.18C10.9467 32.5881 11.5626 28.3236 14.742 25.5078L18.8754 21.8394C19.4154 21.3524 19.4154 20.5676 18.8714 20.0876L14.738 16.4262Z">
+    <aapt:attr name="android:fillColor">
+      <gradient android:type="linear"
+          android:startX="21" android:startY="3"
+          android:endX="21" android:endY="39">
+        <item android:offset="0" android:color="#66FFFFFF"/>
+        <item android:offset="1" android:color="#33FFFFFF"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+</vector>

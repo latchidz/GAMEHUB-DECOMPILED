@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="37dp"
+    android:viewportWidth="32"
+    android:viewportHeight="37">
+    <group
+        android:translateX="-77"
+        android:translateY="-38">
+        <!-- L4 梯形主体 -->
+        <path
+            android:fillAlpha="0.3"
+            android:fillColor="#F2F2F2"
+            android:pathData="M77,41.9335C77,39.6843 79.3833,38.235 81.3803,39.2698L105.761,51.9036C107.751,52.9349 109,54.9894 109,57.2308V72.1528C109,74.3813 106.656,75.8318 104.662,74.8377L80.3235,62.7071C78.2871,61.6921 77,59.6125 77,57.3372V41.9335Z" />
+        <!-- "L4" 文字 -->
+        <path
+            android:fillColor="#E6E6E6"
+            android:pathData="M88.77,60.09H92.53V61.03H87.78V53.56H88.77V60.09ZM97.4627,61.03H96.4527V54.25H96.6727L94.1827,58.5H98.4027V59.41H92.9927V58.69L96.0327,53.56H97.4627V61.03Z" />
+    </group>
+</vector>

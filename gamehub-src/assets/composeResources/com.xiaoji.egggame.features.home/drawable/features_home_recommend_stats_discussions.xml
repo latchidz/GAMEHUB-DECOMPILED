@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp" android:height="16dp"
+    android:viewportWidth="16" android:viewportHeight="16">
+    <!-- Figma draws this outline as an inside stroke; clipping a 2-unit stroke to the shape reproduces it. -->
+    <group>
+        <clip-path android:pathData="M8.28571,13C11.4416,13 14,10.7614 14,8C14,5.23858 11.4416,3 8.28571,3C5.1298,3 2.57143,5.23858 2.57143,8C2.57143,8.91072 2.8497,9.76457 3.3359,10.5L2.48524,12.0919C2.28853,12.46 2.60278,12.8929 3.0137,12.8199L5.51714,12.375C6.33732,12.7732 7.28125,13 8.28571,13Z" />
+        <path android:pathData="M8.28571,13C11.4416,13 14,10.7614 14,8C14,5.23858 11.4416,3 8.28571,3C5.1298,3 2.57143,5.23858 2.57143,8C2.57143,8.91072 2.8497,9.76457 3.3359,10.5L2.48524,12.0919C2.28853,12.46 2.60278,12.8929 3.0137,12.8199L5.51714,12.375C6.33732,12.7732 7.28125,13 8.28571,13Z"
+            android:fillColor="#00000000" android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2" />
+    </group>
+    <path android:pathData="M6,8H6.00713M8.49643,8H8.50357M10.9929,8H11"
+        android:fillColor="#00000000" android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.7" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

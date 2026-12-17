@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <!-- 由设计稿 16×16 SVG 原样转换：保留图形自带的内边距，Icon 会按 tint 着色，这里的颜色与透明度仅保留设计值。 -->
+    <!-- 原 SVG 以 mask 实现内描边：填充环被气泡路径裁掉外半边，这里用 clip-path 表达同一语义。 -->
+    <group>
+        <clip-path android:pathData="M13 3C13.5523 3 14 3.44772 14 4V10C14 10.5523 13.5523 11 13 11H5L2 14V4C2 3.44772 2.44772 3 3 3H13Z" />
+        <path
+            android:pathData="M13 11V12.5V12.5V11ZM5 11V9.5H4.37868L3.93934 9.93934L5 11ZM2 14H0.5V17.6213L3.06066 15.0607L2 14ZM2 4H0.5H2ZM3 3V1.5H3L3 3ZM13 3V4.5C12.7239 4.5 12.5 4.27614 12.5 4H14H15.5C15.5 2.61929 14.3807 1.5 13 1.5V3ZM14 4H12.5V10H14H15.5V4H14ZM14 10H12.5C12.5 9.72386 12.7239 9.5 13 9.5V11V12.5C14.3807 12.5 15.5 11.3807 15.5 10H14ZM13 11V9.5H5V11V12.5H13V11ZM5 11L3.93934 9.93934L0.93934 12.9393L2 14L3.06066 15.0607L6.06066 12.0607L5 11ZM2 14H3.5V4H2H0.5V14H2ZM2 4H3.5C3.5 4.27614 3.27614 4.5 3 4.5V3L3 1.5C1.61929 1.5 0.5 2.61929 0.5 4H2ZM3 3V4.5H13V3V1.5H3V3Z"
+            android:fillColor="#F2F2F2"
+            android:fillAlpha="0.5" />
+    </group>
+</vector>

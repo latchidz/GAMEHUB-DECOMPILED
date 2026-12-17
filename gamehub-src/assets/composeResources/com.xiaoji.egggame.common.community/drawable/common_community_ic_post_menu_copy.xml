@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  复制。与同菜单的删除/举报图标同规格：18×18 画布、18 viewport，描边 1.4、圆角 1.6、
+  墨迹 2.5~15.5（占比 72%，与删除图标一致）。颜色由 Icon(tint=contentColor) 覆盖，此处取值仅为预览。
+  后层页只画露出的那一段（开放路径 + 平头端点），端点正好落在前层页描边中线上被其完全盖住，
+  避免两个矩形交叠出十字线，也不会像圆头端点那样在接缝处冒出小凸起。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="18dp"
+    android:viewportWidth="18"
+    android:viewportHeight="18">
+    <path
+        android:pathData="M6.5,6.5 L6.5,4.1 A1.6,1.6 0 0 1 8.1,2.5 L13.9,2.5 A1.6,1.6 0 0 1 15.5,4.1 L15.5,9.9 A1.6,1.6 0 0 1 13.9,11.5 L11.5,11.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#E6E6E6"
+        android:strokeWidth="1.4"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M4.1,6.5 L9.9,6.5 A1.6,1.6 0 0 1 11.5,8.1 L11.5,13.9 A1.6,1.6 0 0 1 9.9,15.5 L4.1,15.5 A1.6,1.6 0 0 1 2.5,13.9 L2.5,8.1 A1.6,1.6 0 0 1 4.1,6.5 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#E6E6E6"
+        android:strokeWidth="1.4"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 发帖 FAB「+」glyph，转自 Figma 75788-19781（SVG path 居中到 24×24）。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#E2FBFF"
+        android:pathData="M12 3C12.7101 3 13.2861 3.5761 13.2861 4.2861V10.7139H19.7139C20.4239 10.7139 21 11.2899 21 12C21 12.7101 20.4239 13.2861 19.7139 13.2861H13.2861V19.7139C13.2861 20.4239 12.7101 21 12 21C11.2899 21 10.7139 20.4239 10.7139 19.7139V13.2861H4.2861C3.5761 13.2861 3 12.7101 3 12C3 11.2899 3.5761 10.7139 4.2861 10.7139H10.7139V4.2861C10.7139 3.5761 11.2899 3 12 3Z" />
+</vector>

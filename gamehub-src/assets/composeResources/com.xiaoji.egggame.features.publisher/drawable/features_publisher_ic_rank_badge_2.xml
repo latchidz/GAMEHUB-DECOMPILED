@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="22dp"
+    android:height="22dp"
+    android:viewportWidth="22"
+    android:viewportHeight="22">
+    <path
+        android:pathData="M13.6631,3.80078L13.8867,4.03027L14.208,4.02637L18.0186,3.98047L17.9736,7.79199L17.9697,8.11328L18.1992,8.33691L20.9258,11L18.1992,13.6631L17.9697,13.8867L17.9736,14.208L18.0186,18.0186L14.208,17.9736L13.8867,17.9697L13.6631,18.1992L11,20.9258L8.33691,18.1992L8.11328,17.9697L7.79199,17.9736L3.98047,18.0186L4.02637,14.208L4.03027,13.8867L3.80078,13.6631L1.07324,11L3.80078,8.33691L4.03027,8.11328L4.02637,7.79199L3.98047,3.98047L7.79199,4.02637L8.11328,4.03027L8.33691,3.80078L11,1.07324L13.6631,3.80078Z"
+        android:strokeWidth="1.5">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="11"
+                android:startY="0"
+                android:endX="11"
+                android:endY="22">
+                <item
+                    android:offset="0"
+                    android:color="#FFDDDDDD" />
+                <item
+                    android:offset="1"
+                    android:color="#FF8D8D8D" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="11"
+                android:startY="0"
+                android:endX="11"
+                android:endY="22">
+                <item
+                    android:offset="0"
+                    android:color="#FFEFEFEF" />
+                <item
+                    android:offset="1"
+                    android:color="#FFB6B6B6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M9.94152,8.57125C10.2222,8.38639 10.5419,8.29397 10.9006,8.29397C11.2982,8.29397 11.6101,8.39324 11.8363,8.59178C12.0624,8.79033 12.1754,9.05734 12.1754,9.39281C12.1754,9.66667 12.0936,9.92683 11.9298,10.1733C11.7739,10.4129 11.4893,10.7279 11.076,11.1181L8,13.9936V15H14V13.6855H10.3845L12.3977,11.7959C12.8889,11.3372 13.2476,10.9161 13.4737,10.5327C13.7076,10.1493 13.8246,9.7454 13.8246,9.32092C13.8246,8.85537 13.7076,8.44801 13.4737,8.09884C13.2398,7.74283 12.9045,7.4724 12.4678,7.28755C12.039,7.09585 11.5361,7 10.9591,7C10.2261,7 9.60624,7.15404 9.09942,7.46213C8.60039,7.77022 8.23392,8.16046 8,8.63286L9.25146,9.39281C9.4386,9.02995 9.66862,8.7561 9.94152,8.57125Z" />
+</vector>
