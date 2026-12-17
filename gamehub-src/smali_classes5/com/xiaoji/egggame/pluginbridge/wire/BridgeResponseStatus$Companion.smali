@@ -1,0 +1,139 @@
+.class public final Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus$Companion;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0002\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0017\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0000\u00a2\u0006\u0002\u0008\u0008\u00a8\u0006\t"
+    }
+    d2 = {
+        "Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus$Companion;",
+        "",
+        "<init>",
+        "()V",
+        "fromWire",
+        "Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus;",
+        "wireCode",
+        "",
+        "fromWire$GameHubKMP_common_plugin_core",
+        "GameHubKMP.common:plugin_core"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus$Companion;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final fromWire$GameHubKMP_common_plugin_core(I)Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus;
+    .locals 2
+
+    .line 1
+    invoke-static {}, Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus;->getEntries()Lkotlin/enums/EnumEntries;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    :cond_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    move-object v1, v0
+
+    .line 20
+    check-cast v1, Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus;
+
+    .line 21
+    .line 22
+    invoke-virtual {v1}, Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus;->getWireCode()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    if-ne v1, p1, :cond_0
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 30
+    :goto_0
+    check-cast v0, Lcom/xiaoji/egggame/pluginbridge/wire/BridgeResponseStatus;
+
+    .line 31
+    .line 32
+    return-object v0
+.end method

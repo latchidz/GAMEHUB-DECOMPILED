@@ -1,0 +1,11 @@
+.class public interface abstract Lorg/hmwebrtc/RefCounted;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+
+# virtual methods
+.method public abstract release()V
+.end method
+
+.method public abstract retain()V
+.end method

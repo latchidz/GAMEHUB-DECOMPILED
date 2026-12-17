@@ -1,0 +1,19 @@
+.class public final Lnv50;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+
+# instance fields
+.field public a:Z
+
+.field public b:Z
+
+.field public c:I
+
+.field public d:Ljava/lang/String;
+
+.field public e:Z
+
+.field public f:J
+
+.field public g:J

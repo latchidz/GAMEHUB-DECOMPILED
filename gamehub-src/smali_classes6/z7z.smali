@@ -1,0 +1,448 @@
+.class public final Lz7z;
+.super Lbnb;
+
+
+# static fields
+.field public static final k:[Lt5u;
+
+
+# instance fields
+.field public final j:Lcob;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Ly7z;
+
+    .line 2
+    .line 3
+    sget-object v1, Lzmb;->Yo:Ljava/math/BigInteger;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ly7z;-><init>(Ljava/math/BigInteger;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    new-array v1, v1, [Lt5u;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    aput-object v0, v1, v2
+
+    .line 13
+    .line 14
+    sput-object v1, Lz7z;->k:[Lt5u;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x9e
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/16 v2, 0xef
+
+    .line 5
+    .line 6
+    invoke-direct {p0, v2, v0, v1, v1}, Lbnb;-><init>(IIII)V
+
+    .line 7
+    .line 8
+    .line 9
+    new-instance v0, Lcob;
+
+    .line 10
+    .line 11
+    const/4 v1, 0x0
+
+    .line 12
+    const/16 v2, 0xc
+
+    .line 13
+    .line 14
+    invoke-direct {v0, p0, v1, v1, v2}, Lcob;-><init>(Lgnb;Lt5u;Lt5u;B)V
+
+    .line 15
+    .line 16
+    .line 17
+    iput-object v0, p0, Lz7z;->j:Lcob;
+
+    .line 18
+    .line 19
+    const-wide/16 v0, 0x0
+
+    .line 20
+    .line 21
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    new-instance v1, Ly7z;
+
+    .line 26
+    .line 27
+    invoke-direct {v1, v0}, Ly7z;-><init>(Ljava/math/BigInteger;)V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object v1, p0, Lgnb;->b:Lt5u;
+
+    .line 31
+    .line 32
+    const-wide/16 v0, 0x1
+
+    .line 33
+    .line 34
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    new-instance v1, Ly7z;
+
+    .line 39
+    .line 40
+    invoke-direct {v1, v0}, Ly7z;-><init>(Ljava/math/BigInteger;)V
+
+    .line 41
+    .line 42
+    .line 43
+    iput-object v1, p0, Lgnb;->c:Lt5u;
+
+    .line 44
+    .line 45
+    new-instance v0, Ljava/math/BigInteger;
+
+    .line 46
+    .line 47
+    const-string v1, "2000000000000000000000000000005A79FEC67CB6E91F1C1DA800E478A5"
+
+    .line 48
+    .line 49
+    invoke-static {v1}, Lq2i;->c(Ljava/lang/String;)[B
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v1
+
+    .line 53
+    const/4 v2, 0x1
+
+    .line 54
+    invoke-direct {v0, v2, v1}, Ljava/math/BigInteger;-><init>(I[B)V
+
+    .line 55
+    .line 56
+    .line 57
+    iput-object v0, p0, Lgnb;->d:Ljava/math/BigInteger;
+
+    .line 58
+    .line 59
+    const-wide/16 v0, 0x4
+
+    .line 60
+    .line 61
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v0
+
+    .line 65
+    iput-object v0, p0, Lgnb;->e:Ljava/math/BigInteger;
+
+    .line 66
+    .line 67
+    const/4 v0, 0x6
+
+    .line 68
+    iput-byte v0, p0, Lgnb;->f:B
+
+    .line 69
+    .line 70
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Lgnb;
+    .locals 0
+
+    .line 1
+    new-instance p0, Lz7z;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Lz7z;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final b([Ldob;I)Lwm60;
+    .locals 5
+
+    .line 1
+    mul-int/lit8 v0, p2, 0x8
+
+    .line 2
+    .line 3
+    new-array v0, v0, [J
+
+    .line 4
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    move v2, v1
+
+    .line 7
+    :goto_0
+    if-ge v1, p2, :cond_0
+
+    .line 8
+    .line 9
+    aget-object v3, p1, v1
+
+    .line 10
+    .line 11
+    iget-object v4, v3, Ldob;->b:Lt5u;
+
+    .line 12
+    .line 13
+    check-cast v4, Ly7z;
+
+    .line 14
+    .line 15
+    iget-object v4, v4, Ly7z;->m:[J
+
+    .line 16
+    .line 17
+    invoke-static {v2, v4, v0}, Ltw3;->p(I[J[J)V
+
+    .line 18
+    .line 19
+    .line 20
+    add-int/lit8 v4, v2, 0x4
+
+    .line 21
+    .line 22
+    iget-object v3, v3, Ldob;->c:Lt5u;
+
+    .line 23
+    .line 24
+    check-cast v3, Ly7z;
+
+    .line 25
+    .line 26
+    iget-object v3, v3, Ly7z;->m:[J
+
+    .line 27
+    .line 28
+    invoke-static {v4, v3, v0}, Ltw3;->p(I[J[J)V
+
+    .line 29
+    .line 30
+    .line 31
+    add-int/lit8 v2, v2, 0x8
+
+    .line 32
+    .line 33
+    add-int/lit8 v1, v1, 0x1
+
+    .line 34
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_0
+    new-instance p1, Loj9;
+
+    .line 37
+    .line 38
+    const/16 v1, 0x19
+
+    .line 39
+    .line 40
+    invoke-direct {p1, p0, p2, v0, v1}, Loj9;-><init>(Lgnb;ILjava/lang/Object;B)V
+
+    .line 41
+    .line 42
+    .line 43
+    return-object p1
+.end method
+
+.method public final c()Lwn60;
+    .locals 1
+
+    .line 1
+    new-instance p0, Lqcd;
+
+    .line 2
+    .line 3
+    const/4 v0, 0x2
+
+    .line 4
+    invoke-direct {p0, v0}, Lqcd;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-object p0
+.end method
+
+.method public final e(Lt5u;Lt5u;)Ldob;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lcob;
+
+    .line 2
+    .line 3
+    const/16 v1, 0xc
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, p1, p2, v1}, Lcob;-><init>(Lgnb;Lt5u;Lt5u;B)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-object v0
+.end method
+
+.method public final f(Lt5u;Lt5u;[Lt5u;)Ldob;
+    .locals 6
+
+    .line 1
+    new-instance v0, Lcob;
+
+    .line 2
+    .line 3
+    const/16 v5, 0xc
+
+    .line 4
+    .line 5
+    move-object v1, p0
+
+    .line 6
+    move-object v2, p1
+
+    .line 7
+    move-object v3, p2
+
+    .line 8
+    move-object v4, p3
+
+    .line 9
+    invoke-direct/range {v0 .. v5}, Lcob;-><init>(Lgnb;Lt5u;Lt5u;[Lt5u;B)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object v0
+.end method
+
+.method public final j(Ljava/math/BigInteger;)Lt5u;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ly7z;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p1}, Ly7z;-><init>(Ljava/math/BigInteger;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final k()I
+    .locals 0
+
+    .line 1
+    const/16 p0, 0xef
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final l()Ldob;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lz7z;->j:Lcob;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final r(I)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x6
+
+    .line 2
+    if-eq p1, p0, :cond_0
+
+    .line 3
+    .line 4
+    const/4 p0, 0x0
+
+    .line 5
+    return p0
+
+    .line 6
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 7
+    return p0
+.end method
+
+.method public final t()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method

@@ -1,0 +1,148 @@
+.class public final Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+# interfaces
+.implements Lcom/xiaoji/egggame/pluginbridge/api/generated/BridgeProviderContribution;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/xiaoji/egggame/pluginbridge/api/generated/BridgeProviderContribution<",
+        "Lcom/xiaoji/egggame/steamclientcontract/content/SteamClientContentCapability;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0008\u00c6\u0002\u0018\u00002\u0008\u0012\u0004\u0012\u00020\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0003\u0010\u0004J\u0010\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\u0002H\u0016R\u0014\u0010\u0005\u001a\u00020\u0006X\u0096\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0007\u0010\u0008\u00a8\u0006\u000c"
+    }
+    d2 = {
+        "Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;",
+        "Lcom/xiaoji/egggame/pluginbridge/api/generated/BridgeProviderContribution;",
+        "Lcom/xiaoji/egggame/steamclientcontract/content/SteamClientContentCapability;",
+        "<init>",
+        "()V",
+        "descriptor",
+        "Lcom/xiaoji/egggame/pluginbridge/api/descriptor/CapabilityDescriptor;",
+        "getDescriptor",
+        "()Lcom/xiaoji/egggame/pluginbridge/api/descriptor/CapabilityDescriptor;",
+        "createDispatcher",
+        "Lcom/xiaoji/egggame/pluginbridge/api/generated/BridgeDispatcher;",
+        "provider",
+        "GameHubKMP.common:steam_client_capability_contract"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x4,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;
+
+.field private static final descriptor:Lcom/xiaoji/egggame/pluginbridge/api/descriptor/CapabilityDescriptor;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;->INSTANCE:Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;
+
+    .line 7
+    .line 8
+    sget-object v0, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityDescriptor;->INSTANCE:Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityDescriptor;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityDescriptor;->getDescriptor()Lcom/xiaoji/egggame/pluginbridge/api/descriptor/CapabilityDescriptor;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    sput-object v0, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;->descriptor:Lcom/xiaoji/egggame/pluginbridge/api/descriptor/CapabilityDescriptor;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public createDispatcher(Lcom/xiaoji/egggame/steamclientcontract/content/SteamClientContentCapability;)Lcom/xiaoji/egggame/pluginbridge/api/generated/BridgeDispatcher;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance p0, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityDispatcher;
+
+    .line 5
+    .line 6
+    invoke-direct {p0, p1}, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityDispatcher;-><init>(Lcom/xiaoji/egggame/steamclientcontract/content/SteamClientContentCapability;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public bridge synthetic createDispatcher(Ljava/lang/Object;)Lcom/xiaoji/egggame/pluginbridge/api/generated/BridgeDispatcher;
+    .locals 0
+
+    .line 10
+    check-cast p1, Lcom/xiaoji/egggame/steamclientcontract/content/SteamClientContentCapability;
+
+    invoke-virtual {p0, p1}, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;->createDispatcher(Lcom/xiaoji/egggame/steamclientcontract/content/SteamClientContentCapability;)Lcom/xiaoji/egggame/pluginbridge/api/generated/BridgeDispatcher;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getDescriptor()Lcom/xiaoji/egggame/pluginbridge/api/descriptor/CapabilityDescriptor;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lcom/xiaoji/egggame/steamclientcontract/content/generated/SteamClientContentCapabilityProviderModule;->descriptor:Lcom/xiaoji/egggame/pluginbridge/api/descriptor/CapabilityDescriptor;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method

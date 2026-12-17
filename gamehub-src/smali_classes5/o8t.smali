@@ -1,0 +1,287 @@
+.class public final synthetic Lo8t;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Ljava/util/List;
+
+.field public final synthetic c:Z
+
+.field public final synthetic d:Z
+
+.field public final synthetic e:Z
+
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:Lkotlin/jvm/functions/Function1;
+
+.field public final synthetic h:Lkotlin/jvm/functions/Function0;
+
+.field public final synthetic i:Lkotlin/jvm/functions/Function1;
+
+.field public final synthetic j:Lkotlin/jvm/functions/Function1;
+
+.field public final synthetic k:Z
+
+.field public final synthetic l:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/util/List;ZZZLjava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ZIB)V
+    .locals 0
+
+    .line 1
+    iput-byte p12, p0, Lo8t;->a:B
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lo8t;->b:Ljava/util/List;
+
+    .line 4
+    .line 5
+    iput-boolean p2, p0, Lo8t;->c:Z
+
+    .line 6
+    .line 7
+    iput-boolean p3, p0, Lo8t;->d:Z
+
+    .line 8
+    .line 9
+    iput-boolean p4, p0, Lo8t;->e:Z
+
+    .line 10
+    .line 11
+    iput-object p5, p0, Lo8t;->f:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    iput-object p6, p0, Lo8t;->g:Lkotlin/jvm/functions/Function1;
+
+    .line 14
+    .line 15
+    iput-object p7, p0, Lo8t;->h:Lkotlin/jvm/functions/Function0;
+
+    .line 16
+    .line 17
+    iput-object p8, p0, Lo8t;->i:Lkotlin/jvm/functions/Function1;
+
+    .line 18
+    .line 19
+    iput-object p9, p0, Lo8t;->j:Lkotlin/jvm/functions/Function1;
+
+    .line 20
+    .line 21
+    iput-boolean p10, p0, Lo8t;->k:Z
+
+    .line 22
+    .line 23
+    iput p11, p0, Lo8t;->l:I
+
+    .line 24
+    .line 25
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 13
+
+    .line 1
+    iget-byte v0, p0, Lo8t;->a:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    move-object v11, p1
+
+    .line 7
+    check-cast v11, Landroidx/compose/runtime/Composer;
+
+    .line 8
+    .line 9
+    check-cast p2, Ljava/lang/Integer;
+
+    .line 10
+    .line 11
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 12
+    .line 13
+    .line 14
+    iget p1, p0, Lo8t;->l:I
+
+    .line 15
+    .line 16
+    or-int/lit8 p1, p1, 0x1
+
+    .line 17
+    .line 18
+    invoke-static {p1}, Landroidx/compose/runtime/RecomposeScopeImplKt;->updateChangedFlags(I)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v12
+
+    .line 22
+    iget-object v1, p0, Lo8t;->b:Ljava/util/List;
+
+    .line 23
+    .line 24
+    iget-boolean v2, p0, Lo8t;->c:Z
+
+    .line 25
+    .line 26
+    iget-boolean v3, p0, Lo8t;->d:Z
+
+    .line 27
+    .line 28
+    iget-boolean v4, p0, Lo8t;->e:Z
+
+    .line 29
+    .line 30
+    iget-object v5, p0, Lo8t;->f:Ljava/lang/String;
+
+    .line 31
+    .line 32
+    iget-object v6, p0, Lo8t;->g:Lkotlin/jvm/functions/Function1;
+
+    .line 33
+    .line 34
+    iget-object v7, p0, Lo8t;->h:Lkotlin/jvm/functions/Function0;
+
+    .line 35
+    .line 36
+    iget-object v8, p0, Lo8t;->i:Lkotlin/jvm/functions/Function1;
+
+    .line 37
+    .line 38
+    iget-object v9, p0, Lo8t;->j:Lkotlin/jvm/functions/Function1;
+
+    .line 39
+    .line 40
+    iget-boolean v10, p0, Lo8t;->k:Z
+
+    .line 41
+    .line 42
+    invoke-static/range {v1 .. v12}, Lt8t;->g(Ljava/util/List;ZZZLjava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ZLandroidx/compose/runtime/Composer;I)V
+
+    .line 43
+    .line 44
+    .line 45
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 46
+    .line 47
+    return-object p0
+
+    .line 48
+    :pswitch_0
+    move-object v10, p1
+
+    .line 49
+    check-cast v10, Landroidx/compose/runtime/Composer;
+
+    .line 50
+    .line 51
+    check-cast p2, Ljava/lang/Integer;
+
+    .line 52
+    .line 53
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 54
+    .line 55
+    .line 56
+    iget p1, p0, Lo8t;->l:I
+
+    .line 57
+    .line 58
+    or-int/lit8 p1, p1, 0x1
+
+    .line 59
+    .line 60
+    invoke-static {p1}, Landroidx/compose/runtime/RecomposeScopeImplKt;->updateChangedFlags(I)I
+
+    .line 61
+    .line 62
+    .line 63
+    move-result v11
+
+    .line 64
+    iget-object v0, p0, Lo8t;->b:Ljava/util/List;
+
+    .line 65
+    .line 66
+    iget-boolean v1, p0, Lo8t;->c:Z
+
+    .line 67
+    .line 68
+    iget-boolean v2, p0, Lo8t;->d:Z
+
+    .line 69
+    .line 70
+    iget-boolean v3, p0, Lo8t;->e:Z
+
+    .line 71
+    .line 72
+    iget-object v4, p0, Lo8t;->f:Ljava/lang/String;
+
+    .line 73
+    .line 74
+    iget-object v5, p0, Lo8t;->g:Lkotlin/jvm/functions/Function1;
+
+    .line 75
+    .line 76
+    iget-object v6, p0, Lo8t;->h:Lkotlin/jvm/functions/Function0;
+
+    .line 77
+    .line 78
+    iget-object v7, p0, Lo8t;->i:Lkotlin/jvm/functions/Function1;
+
+    .line 79
+    .line 80
+    iget-object v8, p0, Lo8t;->j:Lkotlin/jvm/functions/Function1;
+
+    .line 81
+    .line 82
+    iget-boolean v9, p0, Lo8t;->k:Z
+
+    .line 83
+    .line 84
+    invoke-static/range {v0 .. v11}, Lt8t;->g(Ljava/util/List;ZZZLjava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ZLandroidx/compose/runtime/Composer;I)V
+
+    .line 85
+    .line 86
+    .line 87
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 88
+    .line 89
+    return-object p0
+
+    .line 90
+    nop
+
+    .line 91
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

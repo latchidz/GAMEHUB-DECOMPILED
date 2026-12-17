@@ -1,0 +1,666 @@
+.class public final synthetic Lbpj;
+.super Ljava/lang/Object;
+.source "r8-map-id-5bf8ba8a322869d6c229658cf1201c8cbfeabc1f9eb53ee03870af76a5acb8cc"
+
+# interfaces
+.implements Lkotlinx/serialization/internal/GeneratedSerializer;
+
+
+# static fields
+.field public static final a:Lbpj;
+
+.field private static final descriptor:Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    new-instance v0, Lbpj;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lbpj;->a:Lbpj;
+
+    .line 7
+    .line 8
+    new-instance v1, Lkotlinx/serialization/internal/PluginGeneratedSerialDescriptor;
+
+    .line 9
+    .line 10
+    const-string v2, "com.xiaoji.egggame.home.ui.tabs.home.IndexListPostBody"
+
+    .line 11
+    .line 12
+    const/4 v3, 0x5
+
+    .line 13
+    invoke-direct {v1, v2, v0, v3}, Lkotlinx/serialization/internal/PluginGeneratedSerialDescriptor;-><init>(Ljava/lang/String;Lkotlinx/serialization/internal/GeneratedSerializer;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    const-string v0, "id"
+
+    .line 17
+    .line 18
+    const/4 v2, 0x0
+
+    .line 19
+    invoke-virtual {v1, v0, v2}, Lkotlinx/serialization/internal/PluginGeneratedSerialDescriptor;->addElement(Ljava/lang/String;Z)V
+
+    .line 20
+    .line 21
+    .line 22
+    const-string v0, "classify_group_id"
+
+    .line 23
+    .line 24
+    invoke-virtual {v1, v0, v2}, Lkotlinx/serialization/internal/PluginGeneratedSerialDescriptor;->addElement(Ljava/lang/String;Z)V
+
+    .line 25
+    .line 26
+    .line 27
+    const-string v0, "topic_type"
+
+    .line 28
+    .line 29
+    invoke-virtual {v1, v0, v2}, Lkotlinx/serialization/internal/PluginGeneratedSerialDescriptor;->addElement(Ljava/lang/String;Z)V
+
+    .line 30
+    .line 31
+    .line 32
+    const-string v0, "screen_orientation"
+
+    .line 33
+    .line 34
+    invoke-virtual {v1, v0, v2}, Lkotlinx/serialization/internal/PluginGeneratedSerialDescriptor;->addElement(Ljava/lang/String;Z)V
+
+    .line 35
+    .line 36
+    .line 37
+    const-string v0, "exclude_game_ids"
+
+    .line 38
+    .line 39
+    const/4 v2, 0x1
+
+    .line 40
+    invoke-virtual {v1, v0, v2}, Lkotlinx/serialization/internal/PluginGeneratedSerialDescriptor;->addElement(Ljava/lang/String;Z)V
+
+    .line 41
+    .line 42
+    .line 43
+    sput-object v1, Lbpj;->descriptor:Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+    .line 44
+    .line 45
+    return-void
+.end method
+
+
+# virtual methods
+.method public final childSerializers()[Lkotlinx/serialization/KSerializer;
+    .locals 3
+
+    .line 1
+    sget-object p0, Lkotlinx/serialization/internal/StringSerializer;->INSTANCE:Lkotlinx/serialization/internal/StringSerializer;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Lkotlinx/serialization/builtins/BuiltinSerializersKt;->getNullable(Lkotlinx/serialization/KSerializer;)Lkotlinx/serialization/KSerializer;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    const/4 v0, 0x5
+
+    .line 8
+    new-array v0, v0, [Lkotlinx/serialization/KSerializer;
+
+    .line 9
+    .line 10
+    sget-object v1, Lkotlinx/serialization/internal/IntSerializer;->INSTANCE:Lkotlinx/serialization/internal/IntSerializer;
+
+    .line 11
+    .line 12
+    const/4 v2, 0x0
+
+    .line 13
+    aput-object v1, v0, v2
+
+    .line 14
+    .line 15
+    const/4 v2, 0x1
+
+    .line 16
+    aput-object v1, v0, v2
+
+    .line 17
+    .line 18
+    const/4 v2, 0x2
+
+    .line 19
+    aput-object v1, v0, v2
+
+    .line 20
+    .line 21
+    const/4 v2, 0x3
+
+    .line 22
+    aput-object v1, v0, v2
+
+    .line 23
+    .line 24
+    const/4 v1, 0x4
+
+    .line 25
+    aput-object p0, v0, v1
+
+    .line 26
+    .line 27
+    return-object v0
+.end method
+
+.method public final deserialize(Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+    .locals 22
+
+    .line 1
+    invoke-virtual/range {p1 .. p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lbpj;->descriptor:Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+    .line 5
+    .line 6
+    move-object/from16 v1, p1
+
+    .line 7
+    .line 8
+    invoke-interface {v1, v0}, Lkotlinx/serialization/encoding/Decoder;->beginStructure(Lkotlinx/serialization/descriptors/SerialDescriptor;)Lkotlinx/serialization/encoding/CompositeDecoder;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    invoke-interface {v1}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeSequentially()Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    const/4 v3, 0x3
+
+    .line 17
+    const/4 v4, 0x4
+
+    .line 18
+    const/4 v5, 0x2
+
+    .line 19
+    const/4 v6, 0x1
+
+    .line 20
+    const/4 v7, 0x0
+
+    .line 21
+    const/4 v8, 0x0
+
+    .line 22
+    if-eqz v2, :cond_0
+
+    .line 23
+    .line 24
+    invoke-interface {v1, v0, v7}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;I)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v2
+
+    .line 28
+    invoke-interface {v1, v0, v6}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;I)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v6
+
+    .line 32
+    invoke-interface {v1, v0, v5}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;I)I
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v5
+
+    .line 36
+    invoke-interface {v1, v0, v3}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;I)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v3
+
+    .line 40
+    sget-object v7, Lkotlinx/serialization/internal/StringSerializer;->INSTANCE:Lkotlinx/serialization/internal/StringSerializer;
+
+    .line 41
+    .line 42
+    invoke-interface {v1, v0, v4, v7, v8}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeNullableSerializableElement(Lkotlinx/serialization/descriptors/SerialDescriptor;ILkotlinx/serialization/DeserializationStrategy;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v4
+
+    .line 46
+    check-cast v4, Ljava/lang/String;
+
+    .line 47
+    .line 48
+    const/16 v7, 0x1f
+
+    .line 49
+    .line 50
+    move/from16 v21, v3
+
+    .line 51
+    .line 52
+    move-object/from16 v16, v4
+
+    .line 53
+    .line 54
+    move/from16 v20, v5
+
+    .line 55
+    .line 56
+    move/from16 v19, v6
+
+    .line 57
+    .line 58
+    move/from16 v17, v7
+
+    .line 59
+    .line 60
+    :goto_0
+    move/from16 v18, v2
+
+    .line 61
+    .line 62
+    goto/16 :goto_3
+
+    .line 63
+    .line 64
+    :cond_0
+    move v14, v6
+
+    .line 65
+    move v2, v7
+
+    .line 66
+    move v9, v2
+
+    .line 67
+    move v11, v9
+
+    .line 68
+    move v12, v11
+
+    .line 69
+    move v13, v12
+
+    .line 70
+    move-object v10, v8
+
+    .line 71
+    :goto_1
+    if-eqz v14, :cond_7
+
+    .line 72
+    .line 73
+    invoke-interface {v1, v0}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeElementIndex(Lkotlinx/serialization/descriptors/SerialDescriptor;)I
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v15
+
+    .line 77
+    move-object/from16 p0, v8
+
+    .line 78
+    .line 79
+    const/4 v8, -0x1
+
+    .line 80
+    if-eq v15, v8, :cond_6
+
+    .line 81
+    .line 82
+    if-eqz v15, :cond_5
+
+    .line 83
+    .line 84
+    if-eq v15, v6, :cond_4
+
+    .line 85
+    .line 86
+    if-eq v15, v5, :cond_3
+
+    .line 87
+    .line 88
+    if-eq v15, v3, :cond_2
+
+    .line 89
+    .line 90
+    if-ne v15, v4, :cond_1
+
+    .line 91
+    .line 92
+    sget-object v8, Lkotlinx/serialization/internal/StringSerializer;->INSTANCE:Lkotlinx/serialization/internal/StringSerializer;
+
+    .line 93
+    .line 94
+    invoke-interface {v1, v0, v4, v8, v10}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeNullableSerializableElement(Lkotlinx/serialization/descriptors/SerialDescriptor;ILkotlinx/serialization/DeserializationStrategy;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object v8
+
+    .line 98
+    move-object v10, v8
+
+    .line 99
+    check-cast v10, Ljava/lang/String;
+
+    .line 100
+    .line 101
+    or-int/lit8 v13, v13, 0x10
+
+    .line 102
+    .line 103
+    :goto_2
+    move-object/from16 v8, p0
+
+    .line 104
+    .line 105
+    goto :goto_1
+
+    .line 106
+    :cond_1
+    invoke-static {v15}, Lbtb;->a(I)V
+
+    .line 107
+    .line 108
+    .line 109
+    return-object p0
+
+    .line 110
+    :cond_2
+    invoke-interface {v1, v0, v3}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;I)I
+
+    .line 111
+    .line 112
+    .line 113
+    move-result v9
+
+    .line 114
+    or-int/lit8 v13, v13, 0x8
+
+    .line 115
+    .line 116
+    goto :goto_2
+
+    .line 117
+    :cond_3
+    invoke-interface {v1, v0, v5}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;I)I
+
+    .line 118
+    .line 119
+    .line 120
+    move-result v11
+
+    .line 121
+    or-int/lit8 v13, v13, 0x4
+
+    .line 122
+    .line 123
+    goto :goto_2
+
+    .line 124
+    :cond_4
+    invoke-interface {v1, v0, v6}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;I)I
+
+    .line 125
+    .line 126
+    .line 127
+    move-result v12
+
+    .line 128
+    or-int/lit8 v13, v13, 0x2
+
+    .line 129
+    .line 130
+    goto :goto_2
+
+    .line 131
+    :cond_5
+    invoke-interface {v1, v0, v7}, Lkotlinx/serialization/encoding/CompositeDecoder;->decodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;I)I
+
+    .line 132
+    .line 133
+    .line 134
+    move-result v2
+
+    .line 135
+    or-int/lit8 v13, v13, 0x1
+
+    .line 136
+    .line 137
+    goto :goto_2
+
+    .line 138
+    :cond_6
+    move-object/from16 v8, p0
+
+    .line 139
+    .line 140
+    move v14, v7
+
+    .line 141
+    goto :goto_1
+
+    .line 142
+    :cond_7
+    move/from16 v21, v9
+
+    .line 143
+    .line 144
+    move-object/from16 v16, v10
+
+    .line 145
+    .line 146
+    move/from16 v20, v11
+
+    .line 147
+    .line 148
+    move/from16 v19, v12
+
+    .line 149
+    .line 150
+    move/from16 v17, v13
+
+    .line 151
+    .line 152
+    goto :goto_0
+
+    .line 153
+    :goto_3
+    invoke-interface {v1, v0}, Lkotlinx/serialization/encoding/CompositeDecoder;->endStructure(Lkotlinx/serialization/descriptors/SerialDescriptor;)V
+
+    .line 154
+    .line 155
+    .line 156
+    new-instance v15, Ldpj;
+
+    .line 157
+    .line 158
+    invoke-direct/range {v15 .. v21}, Ldpj;-><init>(Ljava/lang/String;IIIII)V
+
+    .line 159
+    .line 160
+    .line 161
+    return-object v15
+.end method
+
+.method public final getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lbpj;->descriptor:Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serialize(Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+    .locals 3
+
+    .line 1
+    check-cast p2, Ldpj;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 7
+    .line 8
+    .line 9
+    sget-object p0, Lbpj;->descriptor:Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+    .line 10
+    .line 11
+    invoke-interface {p1, p0}, Lkotlinx/serialization/encoding/Encoder;->beginStructure(Lkotlinx/serialization/descriptors/SerialDescriptor;)Lkotlinx/serialization/encoding/CompositeEncoder;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    iget v0, p2, Ldpj;->a:I
+
+    .line 16
+    .line 17
+    iget-object v1, p2, Ldpj;->e:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    const/4 v2, 0x0
+
+    .line 20
+    invoke-interface {p1, p0, v2, v0}, Lkotlinx/serialization/encoding/CompositeEncoder;->encodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;II)V
+
+    .line 21
+    .line 22
+    .line 23
+    const/4 v0, 0x1
+
+    .line 24
+    iget v2, p2, Ldpj;->b:I
+
+    .line 25
+    .line 26
+    invoke-interface {p1, p0, v0, v2}, Lkotlinx/serialization/encoding/CompositeEncoder;->encodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;II)V
+
+    .line 27
+    .line 28
+    .line 29
+    const/4 v0, 0x2
+
+    .line 30
+    iget v2, p2, Ldpj;->c:I
+
+    .line 31
+    .line 32
+    invoke-interface {p1, p0, v0, v2}, Lkotlinx/serialization/encoding/CompositeEncoder;->encodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;II)V
+
+    .line 33
+    .line 34
+    .line 35
+    const/4 v0, 0x3
+
+    .line 36
+    iget p2, p2, Ldpj;->d:I
+
+    .line 37
+    .line 38
+    invoke-interface {p1, p0, v0, p2}, Lkotlinx/serialization/encoding/CompositeEncoder;->encodeIntElement(Lkotlinx/serialization/descriptors/SerialDescriptor;II)V
+
+    .line 39
+    .line 40
+    .line 41
+    const/4 p2, 0x4
+
+    .line 42
+    invoke-interface {p1, p0, p2}, Lkotlinx/serialization/encoding/CompositeEncoder;->shouldEncodeElementDefault(Lkotlinx/serialization/descriptors/SerialDescriptor;I)Z
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v0
+
+    .line 46
+    if-eqz v0, :cond_0
+
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_0
+    if-eqz v1, :cond_1
+
+    .line 50
+    .line 51
+    :goto_0
+    sget-object v0, Lkotlinx/serialization/internal/StringSerializer;->INSTANCE:Lkotlinx/serialization/internal/StringSerializer;
+
+    .line 52
+    .line 53
+    invoke-interface {p1, p0, p2, v0, v1}, Lkotlinx/serialization/encoding/CompositeEncoder;->encodeNullableSerializableElement(Lkotlinx/serialization/descriptors/SerialDescriptor;ILkotlinx/serialization/SerializationStrategy;Ljava/lang/Object;)V
+
+    .line 54
+    .line 55
+    .line 56
+    :cond_1
+    invoke-interface {p1, p0}, Lkotlinx/serialization/encoding/CompositeEncoder;->endStructure(Lkotlinx/serialization/descriptors/SerialDescriptor;)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
+.end method
